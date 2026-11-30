@@ -1,5 +1,7 @@
 {
-    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.latex.outDir": "%DIR%",
+    "latex-workshop.latex.auxDir": "%DIR%/build",
+    "latex-workshop.view.pdf.viewer": "tab",
     "latex-workshop.latex.recipe.default": "first",
     "latex-workshop.latex.recipes": [
         {
@@ -19,6 +21,7 @@
                 "-halt-on-error",
                 "-file-line-error",
                 "-outdir=%OUTDIR%",
+                "-auxdir=%AUXDIR%",
                 "%DOC%"
             ]
         }

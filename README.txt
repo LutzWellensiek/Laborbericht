@@ -29,7 +29,7 @@ WERKSTOFFKUNDE — LABORBERICHT, VERSION 9 — FHV-VORLAGE
 
 Dieses Projekt enthält den überarbeiteten Bericht und nachvollziehbare
 Auswertungsunterlagen. Die Kapitel sind nach Messverfahren gegliedert:
-Zugversuch, Härteprüfung, metallografische Probenpräparation, Lichtmikroskopie,
+Metallografische Probenpräparation, Zugversuch, Härteprüfung, Lichtmikroskopie,
 Funkenspektrometrie (OES) und Röntgenfluoreszenzanalyse (RFA/XRF).
 Übergreifender Werkstoffvergleich und Fazit folgen als eigene Kapitel.
 Einzelne Proben können in mehreren Kapiteln vorkommen; ihre Zuordnung ist
@@ -43,7 +43,9 @@ Den gesamten Projektordner in VS Code öffnen, main.tex auswählen und mit
 Strg+Alt+B bauen (LaTeX Workshop). Die Projekteinstellungen unter
 .vscode/settings.json verwenden pdfLaTeX aus der installierten MiKTeX-
 Distribution. latexmk wiederholt den Lauf bei Bedarf automatisch.
-Das Ergebnis liegt unter build/main.pdf; Strg+Alt+V öffnet die PDF-Vorschau.
+Das Ergebnis ist main.pdf direkt im Projektordner; Strg+Alt+V öffnet die
+PDF-Vorschau. Diese Datei wird bei jedem erforderlichen Build aktualisiert.
+Hilfsdateien liegen getrennt im Ordner build/.
 Fehlende LaTeX-Pakete werden beim Build durch MiKTeX nachinstalliert.
 Die Compilerpfade gelten für die lokale Installation dieses Rechners.
 
