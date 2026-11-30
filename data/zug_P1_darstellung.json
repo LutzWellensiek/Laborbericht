@@ -1,0 +1,22 @@
+{
+  "probe": "P1",
+  "source_report": "Z-061.pdf",
+  "source_csv": "zug_P1_grafikpunkte.csv",
+  "source_csv_sha256": "36a1e00e5e6f5be0275e8fbc7e6306256646650fa3aecb6d813e579c8b276cb9",
+  "pdf_path_index": 109,
+  "mode": "continuous",
+  "method": "Mittelpunkte der horizontalen PDF-Stufen linear verbunden; Anfang und Ende erhalten.",
+  "source_point_count": 36,
+  "display_point_count": 19,
+  "xlabel": "Dehnung in %",
+  "ylabel": "Kraft in N",
+  "xlim": [
+    0,
+    0.38
+  ],
+  "ylim": [
+    0,
+    350
+  ],
+  "note": "Grafisch vereinfachte PDF-Kurve, keine zusätzlichen Messpunkte oder Maschinenrohdaten. Die Achse entspricht der Prozentachse des Softwareexports; Tabellenwerte haben Vorrang."
+}
