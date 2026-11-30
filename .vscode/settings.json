@@ -5,17 +5,32 @@
     "latex-workshop.latex.recipe.default": "first",
     "latex-workshop.latex.recipes": [
         {
-            "name": "pdfLaTeX (MiKTeX, latexmk)",
-            "tools": ["miktex-latexmk"]
+            "name": "pdfLaTeX x2 (ohne Perl)",
+            "tools": ["pdflatex", "pdflatex"]
+        },
+        {
+            "name": "pdfLaTeX (latexmk, braucht Perl)",
+            "tools": ["latexmk"]
         }
     ],
     "latex-workshop.latex.tools": [
         {
-            "name": "miktex-latexmk",
-            "command": "C:/Users/lutz/AppData/Local/Programs/MiKTeX/miktex/bin/x64/latexmk.exe",
+            "name": "pdflatex",
+            "command": "pdflatex",
+            "args": [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-halt-on-error",
+                "-file-line-error",
+                "-output-directory=%OUTDIR%",
+                "%DOC%"
+            ]
+        },
+        {
+            "name": "latexmk",
+            "command": "latexmk",
             "args": [
                 "-pdf",
-                "-pdflatex=C:/Users/lutz/AppData/Local/Programs/MiKTeX/miktex/bin/x64/pdflatex.exe -enable-installer %O %S",
                 "-synctex=1",
                 "-interaction=nonstopmode",
                 "-halt-on-error",
