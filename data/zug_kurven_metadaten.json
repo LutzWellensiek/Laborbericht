@@ -1,0 +1,79 @@
+[
+  {
+    "probe": "P1",
+    "source": "Z-061",
+    "pdf_paths": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "points": 64,
+    "transformation_x": [
+      0.07036652964963468,
+      -7.136429661023042
+    ],
+    "transformation_y": [
+      -2.0557708309312126,
+      1224.2147906190912
+    ],
+    "display_max_force": 321.02735957732773,
+    "display_max_strain": 0.34335603050330477,
+    "note": "Software-axis coordinates reconstructed from original vector figure; not raw machine records; printed tabular maxima take precedence."
+  },
+  {
+    "probe": "P2",
+    "source": "Z-060",
+    "pdf_paths": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "points": 1965,
+    "transformation_x": [
+      0.18386741333385667,
+      -19.737283512837656
+    ],
+    "transformation_y": [
+      -12.855842610823172,
+      7862.879482096552
+    ],
+    "display_max_force": 2006.4966583171317,
+    "display_max_strain": 76.53384915010562,
+    "note": "Software-axis coordinates reconstructed from original vector figure; not raw machine records; printed tabular maxima take precedence."
+  },
+  {
+    "probe": "P3",
+    "source": "Z-062",
+    "pdf_paths": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "points": 139,
+    "transformation_x": [
+      0.18386741333385667,
+      -19.737283512837656
+    ],
+    "transformation_y": [
+      -13.620707664800904,
+      8331.441169256777
+    ],
+    "display_max_force": 2126.630213893658,
+    "display_max_strain": 3.195580737465246,
+    "note": "Software-axis coordinates reconstructed from original vector figure; not raw machine records; printed tabular maxima take precedence."
+  }
+]

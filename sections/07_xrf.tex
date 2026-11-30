@@ -1,0 +1,90 @@
+\chapter{Röntgenfluoreszenzanalyse (XRF)}
+\label{sec:xrf}
+\section{Ziel, Aufbau und Messbedingungen}
+Die XRF-Station diente der Elementanalyse eines Referenzstahls, der Rohproben P4\_S2 und P4\_S3, eines als Al6061 bezeichneten Pulvers und eines Rollkontakts. Röntgenstrahlung regt charakteristische Fluoreszenzlinien an. Die Linienlage hilft bei der Elementzuordnung; für Konzentrationen werden zusätzlich ein geeignetes Elementmodell, Kalibrierung und Matrixkorrekturen benötigt. Die Messung bezieht sich auf den bestrahlten Bereich der Probe. \src{I-X}
+
+Das Gerät ist als \textbf{FISCHERSCOPE X-RAY XAN} beschriftet und wird mit \textbf{WinFTM} bedient. Der Messraum besitzt eine verschließbare Haube; die Lage der Messstelle lässt sich im Kamerabild kontrollieren. Die Fotos zeigen die Rohkörper S2 und S3 in beschrifteten Beuteln. Das Pulver wurde im Beutel auf die Öffnung gelegt, der Rollkontakt seitlich versetzt positioniert. Damit unterscheiden sich die Probengeometrien deutlich. \src{X-003, X-006, X-019, X-023, X-035}
+
+Für einen separat gespeicherten Ti-Scan sind \textbf{50 kV, 146 $\mu$A, 60 s, Primärfilter Al1000 und ein Kollimator von 2,00 mm} im Ausdruck angegeben. Die Zählrate beträgt $526{,}6\,\mathrm{cps}$. Der Scan enthält Ti- und V-Linienmarkierungen, aber keine quantitative Elementtabelle; die Markierungen allein beweisen keine bestimmte Ti-V-Legierung. Beim Referenzlauf F1 zeigt der Dialog dieselben Spannungs-, Strom- und Filterwerte sowie 60 s Sollzeit; das ausgewertete Spektrum weist 58 s aus. Weitere Fotos zeigen 50 kV und einen Anodenstromwert 128 bei ausgewähltem \glqq --\grqq{} statt Primärfilter. Dieser Einstellzustand ist keinem einzelnen tabellarischen Ergebnis sicher zuzuordnen. \src{X-020, X-027, X-031, X-032, X-036, X-037/F1}
+
+Die Bezeichnungen \textbf{F1--F11} stehen im Folgenden für die elf Auswertungsfolien der Originaldatei \texttt{screenshots.ppt}. Die Schreibweisen P4\_52 und P4\_53 werden entsprechend der bestätigten Korrektur als P4\_S2 und P4\_S3 geführt. Filterangaben außerhalb des sichtbaren Dialogs F1 beruhen auf den Folientiteln. Alle Foliennotizen enthalten dagegen denselben Text \glqq Alufilter\grqq{}, auch wenn der Titel Ni nennt. Diese Notizen bestätigen daher keine individuelle Filterwahl.~\src{X-034, X-037; K-0}
+
+\section{Referenzstahl TAZ-006}
+Die Verpackung und das Zertifikat bezeichnen \textbf{TAZ-006, X6CrNiMoTi17-12-2, 1.4571}. Das Zertifikat enthält zertifizierte Massenanteile mit $C_{95}$, der halben Breite des Vertrauensbereichs bei 95\,\%. Diese Angaben gehören zum Referenzmaterial und sind nicht die Messunsicherheit der Labor-XRF. Tabelle~\ref{tab:xrf-ref} enthält sämtliche in F1 oder F2 ausgegebenen Elemente. Für Fe ist auf der fotografierten Zertifikatsseite kein eigener zertifizierter Wert angegeben. \src{X-008, X-015, X-024}
+
+\begin{table}[htbp]
+\centering\small
+\caption[XRF-Referenzvergleich mit TAZ-006]{Referenzvergleich TAZ-006. Gehalte und $C_{95}$ in Massen-\%, Differenzen $\Delta=\text{Anzeige}-\text{Zertifikat}$ in Prozentpunkten. F1: 58 s/1141 cps, Al1000 im Dialog bestätigt. F2: 42 s/4803 cps, Ni laut Folientitel. Die Differenzen sind Rechenwerte aus gerundeten Anzeigen. \src{X-008, X-037/F1--F2}}
+\input{tables/xrf_reference.tex}
+\label{tab:xrf-ref}
+\end{table}
+
+Im Al-Filter-Lauf liegt Cr um $1{,}67$ Prozentpunkte beziehungsweise rund $10{,}0\,\%$ relativ über dem Zertifikatswert. Ni liegt um $0{,}16$, Ti um $0{,}037$ Prozentpunkte darunter. Mo stimmt mit $2{,}11\,\%$ gegenüber $2{,}112\,\%$ bis auf die Anzeigerundung überein. Im zweiten Lauf ist Ni nicht in der Elementtabelle enthalten, während Fe auf $77{,}54\,\%$ steigt. Ein fehlender Tabelleneintrag ist kein Nullgehalt. Die Referenzkontrolle belegt somit keine gleichmäßige Richtigkeit aller Elemente und liefert keinen übertragbaren Korrekturfaktor für Messing. \src{X-008, X-037/F1--F2}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[t]{.45\linewidth}\centering
+\includegraphics[height=5.4cm,width=\linewidth,keepaspectratio]{figures/xrf_s2_rohprobe.jpg}\\
+\small Rohkörper P4\_S2
+\end{minipage}\hfill
+\begin{minipage}[t]{.45\linewidth}\centering
+\includegraphics[height=5.4cm,width=\linewidth,keepaspectratio]{figures/xrf_s3_rohprobe.jpg}\\
+\small Rohkörper P4\_S3
+\end{minipage}
+\caption[Rohkörper der Proben S2 und S3]{Probenzuordnung über die Beutelbeschriftungen. Die vorhandenen dunklen Funkenstellen stammen nicht von der XRF-Messung; ihre genaue Entstehung ist in dieser Bildfolge nicht festgehalten. \src{X-019, X-023}}
+\end{figure}
+\FloatBarrier
+
+\section{P4\_S2: Einfluss der Auswertung}
+\begin{table}[H]
+\centering\small
+\caption[Vollständige XRF-Auswertungen von S2]{S2: alle angezeigten Elementwerte in ppm. F3/F6 sind im Titel mit Ni-, F4/F5 mit Al-Filter bezeichnet. Ein Strich bedeutet: Element nicht in der jeweiligen Tabelle enthalten. \src{X-029, X-030, X-037/F3--F6}}
+\input{tables/xrf_s2.tex}
+\label{tab:xrf-s2}
+\end{table}
+Für die Umrechnung gilt $1\,\mathrm{Massen\mbox{-}\%}=10000\,\mathrm{ppm}$. F4 und F5 besitzen dieselbe Zeit und Zählrate, liefern aber stark unterschiedliche Zahlen: F4 enthält $1{,}57964\,\%$ Cu und $98{,}39916\,\%$ Al, F5 dagegen $97{,}04488\,\%$ Cu bei ausgelassenem Al. Das spricht für verschiedene Auswertungsstände desselben Spektrums. Die Werte werden deshalb nicht gemittelt und nicht als unabhängige Wiederholungen behandelt.
+
+F5 ergibt zusätzlich $0{,}89600\,\%$ Sn, $0{,}59838\,\%$ Pb, $1{,}00969\,\%$ Ni und $0{,}45105\,\%$ Fe. Diese vollständige Anzeige ist dokumentiert, aber kein validierter Werkstoffnachweis: Zn ist nicht Bestandteil dieser Tabelle, und andere Modelle ergeben für denselben als Kupfer-Rohmaterial bezeichneten Körper fast ausschließlich Al. Die negativen Spurenwerte in F3 und F6 zeigen weitere Grenzen der Auswertung. Die nachträgliche Auswahl der scheinbar passendsten Zahlen allein wäre keine ausreichende Qualitätskontrolle. \src{X-037/F3--F6}
+
+\section{P4\_S3: Cu-Zn-Modell und erweitertes Elementmodell}
+\begin{table}[H]
+\centering\small
+\caption[Vollständige XRF-Auswertungen von S3]{S3: vollständige Anzeigen in ppm. Beide Folien sind im Titel mit Ni-Filter bezeichnet; die Bildfolge und die wiederholte Al-Notiz erlauben keine unabhängige Bestätigung dieser Filterangabe. \src{X-034, X-037/F7--F8}}
+\input{tables/xrf_s3.tex}
+\label{tab:xrf-s3}
+\end{table}
+Das Zweielementmodell F7 ergibt $59{,}68203\,\%$ Cu und $40{,}31797\,\%$ Zn. Die Summe ist exakt 100\,\%. Die Werte beschreiben deshalb die auf Cu und Zn normierte Auswertung; ein nicht berücksichtigter Pb-Anteil wird dadurch nicht ausgeschlossen. F8 zeigt bei ebenfalls 2 s und 7714 cps einen Cu-Anteil von nur $2{,}37434\,\%$ und einen Al-Anteil von $96{,}10381\,\%$. Der negative Sn-Wert von $-7{,}68\,\mathrm{ppm}$ ist kein physikalischer negativer Gehalt. Diese zweite Auswertung bestätigt die starke Abhängigkeit vom Elementmodell. \src{X-037/F7--F8}
+
+Das Cu-Zn-Spektrum stützt die Einordnung von S3 als Messingkandidat. Für einen sicheren Abgleich mit CW510L-DW reichen zwei Sekunden Aufnahmezeit, ein auf zwei Elemente beschränktes Modell und die widersprüchlichen weiteren Auswertungen jedoch nicht aus. Insbesondere bleibt die für das Zeugnis entscheidende Pb-Frage offen.
+
+\section{Pulverprobe und Rollkontakt}
+\begin{table}[htbp]
+\centering\small
+\caption[XRF-Auswertungen der Pulverprobe Al6061]{Pulverbeutel mit Aufschrift Al6061: vollständige Anzeigen in Massen-\%. F9 und F10 weisen dieselbe Zeit und Zählrate auf. \src{X-016, X-037/F9--F10}}
+\input{tables/xrf_pulver.tex}
+\label{tab:xrf-pulver}
+\end{table}
+Die Pulverauswertungen sind quantitativ nicht brauchbar: F9 weist $112{,}3\,\%$ Si und $-13{,}10\,\%$ Mg aus. F10 enthält $95{,}58\,\%$ Mg, während Al gar nicht in der Tabelle steht. Die fotografierte Vergleichstabelle für eine Aluminiumlegierung nennt unter anderem $0{,}40$--$0{,}80\,\%$ Si, $0{,}80$--$1{,}2\,\%$ Mg und Al als Rest. Die Ausgaben bestätigen daher die Beutelkennzeichnung Al6061 nicht. Neben der unpassenden Elementauswahl kommen die Folie und die ungleichmäßige Pulverpackung als Einflüsse in Betracht; ihr jeweiliger Anteil wurde nicht durch Kontrollmessungen getrennt. \src{X-001, X-003, X-016, X-021, X-037/F9--F10}
+
+Beim \textbf{Rollkontakt} zeigt F11 bei \textbf{12 s und 6042 cps} die zwei Werte \textbf{Ag $97{,}97\,\%$ und Cu $2{,}03\,\%$}. Das belegt eine silberreiche Auswertung der gewählten Messstelle unter dem Ag-Cu-Modell. Die Fotos zeigen einen kupferfarbenen inneren Bereich und einen silbrigen Rand sowie die seitlich versetzte Position auf der Messöffnung. Daraus lässt sich weder die Zusammensetzung des gesamten Bauteils noch eine Schichtdicke bestimmen. \src{X-011, X-014, X-018, X-035, X-037/F11}
+
+\section{Messqualität und Unsicherheitsbeiträge}
+Die dokumentierten Ergebnisse zeigen vor allem den Einfluss der Auswerteannahmen. Die Auswertungspaare F4/F5, F7/F8 und F9/F10 zeigen jeweils dasselbe Spektrum bei veränderter Elementauswahl. Ihre Unterschiede dürfen nicht zu einer Streuung des Materials umgedeutet werden. Auch die Statusgröße \texttt{mq} wird mangels dokumentierter Definition nicht als Messunsicherheit verwendet.
+
+\begin{table}[htbp]
+\centering\small
+\caption[Unsicherheitsbeiträge der XRF-Auswertung]{Bewertung der wesentlichen XRF-Unsicherheitsbeiträge.}
+\begin{tabularx}{\linewidth}{@{}L{.25\linewidth}Y@{}}
+\toprule
+Beitrag & Vorliegende Grundlage und Grenze\\
+\midrule
+Referenzrichtigkeit & TAZ-006 mit zertifizierten Werten vorhanden; elementabhängige Abweichungen, etwa Cr $+1{,}67$ Prozentpunkte in F1. Keine universelle Korrektur.\\
+Element-/Matrixmodell & Für S2 und S3 verändern andere Modelle die Cu-Anzeige um viele Prozentpunkte; dominierender, nicht statistisch quantifizierter Einfluss.\\
+Zählstatistik & Zeiten von 2 bis 60 s dokumentiert. Bei gleicher Zählrate reduziert längeres Messen die statistische Streuung; Total-cps ersetzen keine elementspezifische Unsicherheit.\\
+Geometrie / Oberfläche & Schleifriefen, vorhandene Funkenstellen, Pulverfolie und Randposition des Kontakts dokumentiert; keine Kontrollserie zur Trennung dieser Einflüsse.\\
+Wiederholbarkeit & Mehrere Auswertungsstände sind erkennbar, aber keine gesicherte Serie unabhängiger Wiederholungen desselben Messrezepts.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+Ein numerisches Gesamtbudget ist aus den gespeicherten Anzeigen nicht berechenbar. Referenzabweichungen und Modellwechsel zeigen bereits konkrete Qualitätsprobleme. Für eine erneute Prüfung sind gespeicherte Messrezepte, geeignete Cu-Zn-Pb-Referenzen und Wiederholungen an sauber vorbereiteten Messstellen nötig.
+

@@ -1,0 +1,622 @@
+[
+  {
+    "id": "Z-001",
+    "reviewed": true,
+    "observation": "Bedienperson richtet oberen Probenhalter an Zugprüfmaschine aus; Probe teilweise verdeckt. Keine auswertbaren Messwerte.",
+    "read_values": "",
+    "new_vs_v7": "Keine neue Kennzahl.",
+    "certainty": "hoch",
+    "report_action": "Beleg im Quellenverzeichnis; keine redundante Abbildung.",
+    "filename": "02_Fotos/01_Zugversuch/20261125_140736259_iOS.heic"
+  },
+  {
+    "id": "Z-002",
+    "reviewed": true,
+    "observation": "Transparente Flachprobe zwischen Zugspannbacken; Seitenansicht, Schultern und schmaler Prüfbereich erkennbar. Keine sichere Probenkennung oder Maßablesung.",
+    "read_values": "",
+    "new_vs_v7": "Einspannung zusätzlich dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Beleg im Quellenverzeichnis; keine redundante Abbildung.",
+    "filename": "02_Fotos/01_Zugversuch/20261125_140800837_iOS.heic"
+  },
+  {
+    "id": "Z-003",
+    "reviewed": true,
+    "observation": "Drei noch ungebrochene taillierte Proben nebeneinander: links milchig, Mitte klar mit dunkler angeschmorter Zone an einem Ende/Übergang, rechts blaue Schutzfolie. Keine P-Kennungen auf diesem Foto.",
+    "read_values": "3 ungebrochene Proben",
+    "new_vs_v7": "Das in V7 fehlende Gruppenfoto ist vorhanden. Blaufolie allein ist kein eindeutiger P1-Nachweis.",
+    "certainty": "hoch für Bildbefund; Zuordnung links P2/Mitte P1/rechts P3 aus Nutzerbericht und Bildfolge",
+    "report_action": "Gruppenfoto im Kapitel; Zuordnung nachvollziehbar erläutern.",
+    "filename": "02_Fotos/01_Zugversuch/3 Proben.heic"
+  },
+  {
+    "id": "Z-004",
+    "reviewed": true,
+    "observation": "Gesamtansicht der Zugmaschine mit transparentem Schutzraum und Flachspannbacken.",
+    "read_values": "Zwick/Roell Z250",
+    "new_vs_v7": "Gerät bestätigt; Typbezeichnung belegt nicht den verwendeten Kraftaufnehmerbereich.",
+    "certainty": "hoch",
+    "report_action": "Gerät benennen; keine Kraftaufnehmerkapazität aus Rahmenname ableiten.",
+    "filename": "02_Fotos/01_Zugversuch/60009292-9D62-4D79-AF5B-5122F700A230.heic"
+  },
+  {
+    "id": "Z-005",
+    "reviewed": true,
+    "observation": "Messschieber misst die Breite des schmaleren Bereichs der klaren, teilweise angeschmorten Probe.",
+    "read_values": "16,13 mm",
+    "new_vs_v7": "Bestätigt Breite statt Dicke.",
+    "certainty": "hoch",
+    "report_action": "Breite b0=16,13 mm; Näherungsquerschnitt mit Z-024.",
+    "filename": "02_Fotos/01_Zugversuch/angeprante p1 probe vermessen.heic"
+  },
+  {
+    "id": "Z-006",
+    "reviewed": true,
+    "observation": "Zwei zusätzliche längliche Vergleichsstücke: milchiges und mit blauer Folie versehenes Stück. Andere Geometrie als die taillierten Zugproben.",
+    "read_values": "",
+    "new_vs_v7": "Handreferenzstücke sind von Zugproben zu unterscheiden.",
+    "certainty": "hoch",
+    "report_action": "Handversuch als separaten qualitativen Zusatzversuch beschreiben.",
+    "filename": "02_Fotos/01_Zugversuch/extraproben die wir versucht haben zu brechen .heic"
+  },
+  {
+    "id": "Z-007",
+    "reviewed": true,
+    "observation": "Handschriftliche Notiz: 1 weiß bricht nicht, 2 blau bricht. Ziffern beziehen sich auf Handstücke, nicht Zug-P1/P2.",
+    "read_values": "weiß: bricht nicht; blau: bricht",
+    "new_vs_v7": "Nummerierungswechsel explizit auflösen.",
+    "certainty": "hoch",
+    "report_action": "weißes Handstück zu P2, blaues laut Nutzer zu P1; nicht Notiznummern übernehmen.",
+    "filename": "02_Fotos/01_Zugversuch/hand bruch.png"
+  },
+  {
+    "id": "Z-008",
+    "reviewed": true,
+    "observation": "FHV-Ackers-Handbuchseiten 3/4 mit Solltabelle zum Handbruch und Brandverhalten; kein Protokoll eigener Brennversuche.",
+    "read_values": "PE bricht nicht; PS bricht; PA bricht nicht; PMMA bricht; PVC Weißbruch; PC bricht nicht. Flammen: PE/PA/PMMA bläulich mit gelbem Rand; PS/PVC/PC orange.",
+    "new_vs_v7": "Lehrtabelle vollständig lesbar; sie begrenzt Kandidaten, identifiziert keine unbekannte Probe.",
+    "certainty": "hoch",
+    "report_action": "Kandidaten und Abgrenzung zum tatsächlich beobachteten Handversuch tabellieren.",
+    "filename": "02_Fotos/01_Zugversuch/handbuch 2.heic"
+  },
+  {
+    "id": "Z-009",
+    "reviewed": true,
+    "observation": "Zweite Aufnahme derselben FHV-Ackers-Handbuchseiten; Brennmerkmale im unteren Bereich zusätzlich lesbar.",
+    "read_values": "PE/PA tropft brennend ab; PS/PMMA schmilzt brennend ab; PVC brennt nur in der Flamme; PC brennt weiter. Glasig beim Brand: PE; Ruß: PVC/PC; starker Ruß: PS; Fadenziehen: PA; Bläschen: PMMA.",
+    "new_vs_v7": "Brandmerkmale sind Referenzwissen, keine beobachteten Ergebnisse an P1-P3.",
+    "certainty": "hoch",
+    "report_action": "Keine Materialidentifikation aus dunklem P1-Fleck allein; ergänzende Prüfmerkmale nennen.",
+    "filename": "02_Fotos/01_Zugversuch/handbuch.heic"
+  },
+  {
+    "id": "Z-010",
+    "reviewed": true,
+    "observation": "Textnotiz Zugprobe bei relativer Raumfeuchte; keine Zahl angegeben.",
+    "read_values": "keine gemessene Luftfeuchte",
+    "new_vs_v7": "Stützt Raumklima, nicht 50% als Messwert.",
+    "certainty": "hoch",
+    "report_action": "20°C/50% ausschließlich Nutzerannahme.",
+    "filename": "02_Fotos/01_Zugversuch/Info.txt"
+  },
+  {
+    "id": "Z-011",
+    "reviewed": true,
+    "observation": "Textnotiz Prüfung unter Raumtemperatur und -feuchtigkeit; bei P3 Folie noch vorhanden.",
+    "read_values": "P3: Folie drauf",
+    "new_vs_v7": "Bestätigt Folienabweichung.",
+    "certainty": "hoch",
+    "report_action": "Folie dokumentieren; numerischen Einfluss nicht behaupten.",
+    "filename": "02_Fotos/01_Zugversuch/Infos.md"
+  },
+  {
+    "id": "Z-012",
+    "reviewed": true,
+    "observation": "Weitere unbeschriftete Aufnahme aller drei ungebrochenen Proben, gleiche Anordnung wie Z-003.",
+    "read_values": "",
+    "new_vs_v7": "Auch Ordner nicht brauchbar enthält brauchbares Gruppenfoto.",
+    "certainty": "hoch",
+    "report_action": "Reserveabbildung; Z-003 bevorzugen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_130923325_iOS.heic"
+  },
+  {
+    "id": "Z-013",
+    "reviewed": true,
+    "observation": "Programm-Auswahlliste in testXpert III; verschiedene gespeicherte Prüfverfahren und DIN-ISO-527-Dateinamen sichtbar.",
+    "read_values": "",
+    "new_vs_v7": "Die Existenz genormter Vorlagen beweist nicht deren Anwendung im Versuch.",
+    "certainty": "hoch",
+    "report_action": "Keine Prüfnorm aus Auswahlliste übernehmen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140127254_iOS.heic"
+  },
+  {
+    "id": "Z-014",
+    "reviewed": true,
+    "observation": "Konfigurationsansicht zur Vorkraft.",
+    "read_values": "Vorkraft 1 N; Geschwindigkeit Vorkraft 20 mm/min; Prüfplatz ohne Wegaufnehmer",
+    "new_vs_v7": "Bestätigt Unterscheidung Vorkraftfahrt/Prüfgeschwindigkeit.",
+    "certainty": "hoch",
+    "report_action": "Vorkraftparameter getrennt von 2/100/2 mm/min nennen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140235520_iOS.heic"
+  },
+  {
+    "id": "Z-015",
+    "reviewed": true,
+    "observation": "Konfigurationsansicht wie Z-014 ohne verdeckende Hand.",
+    "read_values": "Vorkraft 1 N; Geschwindigkeit Vorkraft 20 mm/min; Einspannlänge 138,300 mm; ohne Wegaufnehmer",
+    "new_vs_v7": "138,300 mm ist aktuelle Einspannlänge in Einrichtung, kein für alle Proben festgelegtes L0.",
+    "certainty": "hoch",
+    "report_action": "Keine einheitliche Messlänge aus dieser Momentaufnahme ableiten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140236802_iOS.heic"
+  },
+  {
+    "id": "Z-016",
+    "reviewed": true,
+    "observation": "Früher Konfigurationszustand der Querschnittseingabe, Flachprobe.",
+    "read_values": "3 mm; 15,7 mm",
+    "new_vs_v7": "Später durch 2,5/16,1 mm ersetzt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als endgültige Abmessungen verwenden.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140307770_iOS.heic"
+  },
+  {
+    "id": "Z-017",
+    "reviewed": true,
+    "observation": "Blau foliertes Vergleichsstück wird mit Händen gebogen/gehalten; lokale Knick-/Trennstelle sichtbar.",
+    "read_values": "",
+    "new_vs_v7": "Zusatzbeleg Handversuch.",
+    "certainty": "mittel für genauen Bruchzeitpunkt",
+    "report_action": "Mit Z-019 und Z-048 auswerten, keine Kraft bestimmen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140335028_iOS.heic"
+  },
+  {
+    "id": "Z-018",
+    "reviewed": true,
+    "observation": "Milchiges Vergleichsstück wird mit Händen gebogen; keine vollständige Trennung sichtbar.",
+    "read_values": "",
+    "new_vs_v7": "Zusatzbeleg Handversuch.",
+    "certainty": "hoch",
+    "report_action": "Stützt P2-artiges zähes Verhalten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140336964_iOS.heic"
+  },
+  {
+    "id": "Z-019",
+    "reviewed": true,
+    "observation": "15,132 s Video als Stichprobe bei 0/3,03/6,05/9,08/12,11/14,83 s visuell geprüft. Blaufoliertes Handstück mehrfach gebogen, gegen Ende mehrere getrennte Stücke sichtbar. Weiße Handprobe liegt im Hintergrund. Keine Audioauswertung.",
+    "read_values": "Dauer15,132 s",
+    "new_vs_v7": "Zusätzlicher unmittelbarer Beleg Handbruch; quantitativ keine Biegekraft oder Bruchzeit.",
+    "certainty": "hoch für Fragmente, Stichprobe",
+    "report_action": "Stichprobenprüfung im Audit kennzeichnen; qualitative Handbruchaussage.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140521000_iOS.MOV"
+  },
+  {
+    "id": "Z-020",
+    "reviewed": true,
+    "observation": "Milchiges Handstück zeigt nach Biegen deutliche Krümmung ohne vollständige Trennung. Handbuch im Hintergrund.",
+    "read_values": "",
+    "new_vs_v7": "Biegung ohne Bruch bildlich bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Alternative Abbildung zur Videostichprobe.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140542684_iOS.heic"
+  },
+  {
+    "id": "Z-021",
+    "reviewed": true,
+    "observation": "Ansicht Probe 1 vor erstem Lauf.",
+    "read_values": "Probendicke 2,5 mm; Probenbreite 16,1 mm; FMAX Zug.zp2; testXpert III; n=0",
+    "new_vs_v7": "Endgültige Softwaremaße gegenüber Z-016 korrigiert.",
+    "certainty": "hoch",
+    "report_action": "Softwareeingabe von tatsächlicher Schieblehrenablesung trennen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140548624_iOS.heic"
+  },
+  {
+    "id": "Z-022",
+    "reviewed": true,
+    "observation": "Dialog zur Umbenennung der Serienbezeichnung.",
+    "read_values": "Serienbezeichnung P1",
+    "new_vs_v7": "Belegt Entstehung unzureichender Serienbenennung.",
+    "certainty": "hoch",
+    "report_action": "Nicht jede spätere Zeile der Serie als P1 bezeichnen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140557563_iOS.heic"
+  },
+  {
+    "id": "Z-023",
+    "reviewed": true,
+    "observation": "Klare Probe wird am verbreiterten Ende mit P1 beschriftet, Messschieberanzeige verdeckt.",
+    "read_values": "P1",
+    "new_vs_v7": "Sichere P1-Beschriftung.",
+    "certainty": "hoch",
+    "report_action": "Identitätskette für P1.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140602083_iOS.heic"
+  },
+  {
+    "id": "Z-024",
+    "reviewed": true,
+    "observation": "P1 liegt neben abgelegtem Messschieber, dessen Anzeige klar lesbar ist. Messschieber liegt nicht an der Probe.",
+    "read_values": "2,52 mm; P1",
+    "new_vs_v7": "Dickenwert eindeutig lesbar, Messkontakt in diesem Bild nicht erfasst.",
+    "certainty": "hoch für Anzeige; mittel für Messort",
+    "report_action": "Mit Nutzerannahme für a0 verwenden; keine vollständige Wiederholmessung vortäuschen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140603339_iOS.heic"
+  },
+  {
+    "id": "Z-025",
+    "reviewed": true,
+    "observation": "P1-Kennung auf dem Ende der klaren Probe; dunkler Bereich sichtbar.",
+    "read_values": "P1",
+    "new_vs_v7": "Verknüpft klare Probe mit P1.",
+    "certainty": "hoch",
+    "report_action": "Zuordnung belegen; dunkle Stelle als beobachtet/nutzerseits angeschmort benennen.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140613947_iOS.heic"
+  },
+  {
+    "id": "Z-026",
+    "reviewed": true,
+    "observation": "Serienname wird zu P1_transparent geändert.",
+    "read_values": "P1_transparent; testXpert III",
+    "new_vs_v7": "Spätere Mischserie trägt weiter denselben Namen.",
+    "certainty": "hoch",
+    "report_action": "Erklärt irreführende PDF-Titel ohne neue Probe.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140623234_iOS.heic"
+  },
+  {
+    "id": "Z-027",
+    "reviewed": true,
+    "observation": "Vorbereitete Probe 1 in Serie P1_transparent, noch keine Prüfergebnisse.",
+    "read_values": "2,5 mm Dicke; 16,1 mm Breite; n=0",
+    "new_vs_v7": "Endgültige Eingabe bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Werte konsistent mit Screenshot Z-049.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140644902_iOS.heic"
+  },
+  {
+    "id": "Z-028",
+    "reviewed": true,
+    "observation": "Person hält ungebrochene klare taillierte Probe mit handschriftlicher P1-Kennung vor Zugmaschine.",
+    "read_values": "P1",
+    "new_vs_v7": "P1 vor Prüfung bildlich belegt.",
+    "certainty": "hoch",
+    "report_action": "Kein zusätzliches Personenfoto im Bericht nötig.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140647580_iOS.heic"
+  },
+  {
+    "id": "Z-029",
+    "reviewed": true,
+    "observation": "Klare Probe seitlich zwischen Backen, unterer breiter Bereich nur teilweise eingefasst.",
+    "read_values": "",
+    "new_vs_v7": "Einspannbeobachtung, keine bewiesene Bruchursache.",
+    "certainty": "hoch",
+    "report_action": "Nur beschreiben, keine kausale Erklärung für 321 N daraus konstruieren.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140805571_iOS.heic"
+  },
+  {
+    "id": "Z-030",
+    "reviewed": true,
+    "observation": "Startbereite P1-Ansicht ohne Prüfergebnisse, aktuelle Einspannlänge angezeigt.",
+    "read_values": "2,5 mm; 16,1 mm; Einspannlänge 110,605 mm; Kraft 1 N",
+    "new_vs_v7": "Software zeigt Griffabstand; nicht optisch gemessene parallele Messlänge.",
+    "certainty": "hoch",
+    "report_action": "Kein normgerechtes L0 daraus ableiten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140918810_iOS.heic"
+  },
+  {
+    "id": "Z-031",
+    "reviewed": true,
+    "observation": "Zweite Aufnahme unmittelbar vor Start wie Z-030.",
+    "read_values": "Einspannlänge 110,605 mm; Kraft −0 N; 2,5 mm; 16,1 mm",
+    "new_vs_v7": "Bestätigung Startzustand.",
+    "certainty": "hoch",
+    "report_action": "Keine zusätzliche Kennzahl.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140919705_iOS.heic"
+  },
+  {
+    "id": "Z-032",
+    "reviewed": true,
+    "observation": "23,532 s Video des klaren P1-Laufs, Stichproben 0/4,71/9,41/14,12/18,83/23,06 s. Letzte Stichproben zeigen quer/leicht schräg laufende Trennlinie in schmaler Zone, ohne große sichtbare Längung. Reflexionen verhindern genaue quantitative Wegmessung. Keine Audioauswertung.",
+    "read_values": "Dauer23,532 s",
+    "new_vs_v7": "P1-Bruchbild jetzt als Video belegt.",
+    "certainty": "mittel bis hoch; Stichprobe",
+    "report_action": "Sprödes Erscheinungsbild; keine filmgenaue Bruchgeschwindigkeit.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_140921000_iOS.MOV"
+  },
+  {
+    "id": "Z-033",
+    "reviewed": true,
+    "observation": "Transparentes Probenstück für qualitative Betrachtung im kleinen Schraubstock unter Mikroskop fixiert. Keine Kalibrierung oder Vergrößerung ablesbar.",
+    "read_values": "",
+    "new_vs_v7": "Aufbau der P1-Bruchflächenbetrachtung.",
+    "certainty": "hoch",
+    "report_action": "Mikrobild im Zugkapitel qualitativ behandeln.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141139242_iOS.heic"
+  },
+  {
+    "id": "Z-034",
+    "reviewed": true,
+    "observation": "Milchige Probe zwischen Zugbacken vor Versuch.",
+    "read_values": "",
+    "new_vs_v7": "P2-Einspannung vor Belastung.",
+    "certainty": "hoch",
+    "report_action": "Mit Dateinamen/Filmzuordnung.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141300652_iOS.heic"
+  },
+  {
+    "id": "Z-035",
+    "reviewed": true,
+    "observation": "Nähere Aufnahme der milchigen eingespannten Probe. Keine sichtbare Trennung.",
+    "read_values": "",
+    "new_vs_v7": "Bestätigt P2-Vorherzustand.",
+    "certainty": "hoch",
+    "report_action": "Reserveabbildung.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141303642_iOS.heic"
+  },
+  {
+    "id": "Z-036",
+    "reviewed": true,
+    "observation": "Durch Okular aufgenommenes Bild einer klaren Bruchfläche mit bogenförmigen Rillen und streifigem Relief; Fadenkreuz, aber kein Maßstab.",
+    "read_values": "",
+    "new_vs_v7": "Keine normgerechte Morphometrie möglich.",
+    "certainty": "hoch",
+    "report_action": "Rillen/Relief beschreiben; keine sichtbaren Molekülketten oder quantitative Rauheit behaupten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141442966_iOS.heic"
+  },
+  {
+    "id": "Z-037",
+    "reviewed": true,
+    "observation": "Milchige Bruchstücke auf Tisch werden beschriftet; eine lange und eine kurze Hälfte.",
+    "read_values": "",
+    "new_vs_v7": "P2 nach Zugversuch.",
+    "certainty": "hoch",
+    "report_action": "Mit Z-038/050 auswerten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141749621_iOS.heic"
+  },
+  {
+    "id": "Z-038",
+    "reviewed": true,
+    "observation": "Zwei milchige Bruchstücke, oben P2 OBEN und unten P2 beschriftet; Einschnürung am kurzen Stück nahe Schulter sichtbar.",
+    "read_values": "P2; OBEN",
+    "new_vs_v7": "Zuordnung und asymmetrische Bruchstücke bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Zwei Hauptstücke und lokale Verjüngung, keine vollständige elastische Rückstellung behaupten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_141801476_iOS.heic"
+  },
+  {
+    "id": "Z-039",
+    "reviewed": true,
+    "observation": "Transparente Probe nach Mehrfachbruch noch in Maschine, obere Zone mit mehreren scharfkantigen Fragmenten; Film hält Teile.",
+    "read_values": "",
+    "new_vs_v7": "P3-Bruchbild; durch Z-055/056 zugeordnet.",
+    "certainty": "hoch",
+    "report_action": "Mehrfachbruch und Folie berichten.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_142031471_iOS.heic"
+  },
+  {
+    "id": "Z-040",
+    "reviewed": true,
+    "observation": "Unscharfe Nahaufnahme derselben oberen fragmentierten Bruchzone wie Z-039.",
+    "read_values": "",
+    "new_vs_v7": "Keine weitere sichere Morphologie.",
+    "certainty": "mittel",
+    "report_action": "Für Bericht schärferes Z-056 verwenden.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_142055646_iOS.heic"
+  },
+  {
+    "id": "Z-041",
+    "reviewed": true,
+    "observation": "Gesamtbild nach Prüfung: oben P2 in zwei Hauptteilen; Mitte P1 in zwei Teilen; unten P3 mit mehreren Brüchen; rechts unten zusätzliches Stück getrocknet PA.",
+    "read_values": "P2; P1; P3; getrocknet PA",
+    "new_vs_v7": "Zusatzstück PA ist nicht automatisch P2 und hat keine belegte Verbindung zu den drei Exportläufen.",
+    "certainty": "hoch",
+    "report_action": "Nachherübersicht mit Crop ohne zusätzliche PA-Probe; getrennte Identitäten bewahren.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/20261125_153004824_iOS.heic"
+  },
+  {
+    "id": "Z-042",
+    "reviewed": true,
+    "observation": "Frontansicht durch reflektierende Schutzscheibe; Spannbacken sichtbar, Probendetails kaum sicher.",
+    "read_values": "",
+    "new_vs_v7": "Keine auswertbaren Parameter.",
+    "certainty": "hoch für Einschränkung",
+    "report_action": "Nicht als Hauptabbildung.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/362CB495-1988-4BD5-8155-3321462D14D1.heic"
+  },
+  {
+    "id": "Z-043",
+    "reviewed": true,
+    "observation": "Mehrere Probenstücke in beschriftbarer Kunststofftüte; weiß, klar, bläulich; keine eindeutigen P-Nummern.",
+    "read_values": "Beutel Recyclingkennzeichnung 04 LD-PE",
+    "new_vs_v7": "LD-PE bezeichnet Verpackung, nicht Prüfmaterial.",
+    "certainty": "hoch",
+    "report_action": "Keine Materialidentifikation aus Tütenaufdruck.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/5C08E8F0-744A-4ACB-B6B7-5396EEEB1BA9_1_105_c.jpeg"
+  },
+  {
+    "id": "Z-044",
+    "reviewed": true,
+    "observation": "Kleine unscharfe Aufnahme von Spannbacken durch Schutzscheibe; Reflexion der fotografierenden Person.",
+    "read_values": "",
+    "new_vs_v7": "Keine neuen Messwerte.",
+    "certainty": "hoch",
+    "report_action": "Dokumentiert, aber nicht in Bericht.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/8EC48B79-20AA-4E61-A02C-F2EC56DBBD7F_4_5005_c.jpeg"
+  },
+  {
+    "id": "Z-045",
+    "reviewed": true,
+    "observation": "Maschinenbedienleiste mit Start/Stopp/Traversen- und Not-Aus-Tastern sowie Computerdesktop.",
+    "read_values": "",
+    "new_vs_v7": "Keine Prüfergebnisse.",
+    "certainty": "hoch",
+    "report_action": "Keine zusätzliche Abbildung.",
+    "filename": "02_Fotos/01_Zugversuch/nicht brauchbar/E6AB3644-4318-48CD-813E-1E0350BB6CAC.heic"
+  },
+  {
+    "id": "Z-046",
+    "reviewed": true,
+    "observation": "P1 in Maschine, breites unteres Ende teilweise außerhalb der Backen; klare taillierte Geometrie.",
+    "read_values": "",
+    "new_vs_v7": "Direkter Bildbeleg zum Einspannhinweis des Nutzers.",
+    "certainty": "hoch",
+    "report_action": "Beobachtung knapp dokumentieren; gestrichene allgemeine Bruchort-Spekulation nicht wiederholen.",
+    "filename": "02_Fotos/01_Zugversuch/p1 in maschine beachte unten nicht kompletter dicker bereich.heic"
+  },
+  {
+    "id": "Z-047",
+    "reviewed": true,
+    "observation": "P1-Okularaufnahme wie Z-036, bogenförmiges Relief/Rillen, kein metrischer Maßstab.",
+    "read_values": "",
+    "new_vs_v7": "Wiederaufnahme bestätigt qualitative Bruchflächenbeschreibung.",
+    "certainty": "hoch",
+    "report_action": "Qualitative Abbildung möglich; keine Größenauswertung.",
+    "filename": "02_Fotos/01_Zugversuch/p1 microskop.heic"
+  },
+  {
+    "id": "Z-048",
+    "reviewed": true,
+    "observation": "Manuell zerbrochenes blau foliertes Vergleichsstück mit mehreren scharfkantigen Segmenten; Handsituation und Handbuch.",
+    "read_values": "Handbuch Kunststoffkürzel PA, PMMA, PS, PVC-U, PC, PE im Hintergrund",
+    "new_vs_v7": "Dateiname p1 sehr plötzlich bruch bezieht sich auf Handstück, nicht maschinellen P1-Lauf.",
+    "certainty": "hoch",
+    "report_action": "Bildunterschrift explizit Handbiegeversuch; nicht als Zugbruch von P1 ausgeben.",
+    "filename": "02_Fotos/01_Zugversuch/p1 sehr plötzlich bruch.heic"
+  },
+  {
+    "id": "Z-049",
+    "reviewed": true,
+    "observation": "Native Softwareaufnahme nach P1; die orange Kurve erscheint wegen der sehr weiten Prozentachse fast senkrecht.",
+    "read_values": "321 N; 0,4 mm; 321 N; 0,4 mm; Dicke 2,5 mm; Breite 16,1 mm; Einspannlänge 111,002 mm; Traverse absolut 775,100 mm; ohne Wegaufnehmer",
+    "new_vs_v7": "Originalkurve vorhanden; die Endpunktgrafik in V7 kann ersetzt werden.",
+    "certainty": "hoch",
+    "report_action": "P1-Daten bestätigen; separate Kurve aus PDF Z-061.",
+    "filename": "02_Fotos/01_Zugversuch/P1.png"
+  },
+  {
+    "id": "Z-050",
+    "reviewed": true,
+    "observation": "Scharfe Nachheraufnahme von P2 wie Z-038; zwei Hauptstücke mit lokaler Einschnürung.",
+    "read_values": "P2 OBEN; P2",
+    "new_vs_v7": "Belegt duktile Verformung; keine vollständige elastische Rückstellung nachgewiesen.",
+    "certainty": "hoch",
+    "report_action": "P2-Bruchabbildung.",
+    "filename": "02_Fotos/01_Zugversuch/p2 nach versuch.heic"
+  },
+  {
+    "id": "Z-051",
+    "reviewed": true,
+    "observation": "Kurzvideo mit sechs Frames; alle sechs bei 0 / 0,032 / 0,064 / 0,096 / 0,128 / 0,160 s visuell geprüft. Die milchige Probe liegt ungebrochen zwischen den Backen; nur minimale Kamerabewegung. Keine Audioauswertung.",
+    "read_values": "Dauer 0,200 s; 6 Frames",
+    "new_vs_v7": "Kein vollständiger P2-Zugablauf im Video, nur der Vorherzustand.",
+    "certainty": "hoch",
+    "report_action": "Keinen gefilmten P2-Bruch behaupten.",
+    "filename": "02_Fotos/01_Zugversuch/p2 vor zugversuch eingespannt.MOV"
+  },
+  {
+    "id": "Z-052",
+    "reviewed": true,
+    "observation": "Video mit Stichproben bei 0 / 4,149 / 8,298 / 12,447 / 16,596 / 20,745 / 25,7 s: Das milchige Handstück wird zu einer engen U-Form gebogen, ohne sichtbare Trennung; am Ende wird es abgelegt. Keine Audioauswertung.",
+    "read_values": "Dauer 25,932 s",
+    "new_vs_v7": "Anschaulicher Beleg starker Biegbarkeit ohne Bruch.",
+    "certainty": "hoch; Videostichprobe",
+    "report_action": "Qualitativer Handvergleich; kein quantitatives Biegemoment.",
+    "filename": "02_Fotos/01_Zugversuch/p2 zerbricht nicht.MOV"
+  },
+  {
+    "id": "Z-053",
+    "reviewed": true,
+    "observation": "Softwareaufnahme mit türkisfarbener P2-Kurve: Anstieg, breites Maximum, Abfall, flaches Minimum, kleiner Wiederanstieg und abrupter Endabfall. Die alte P1-Zeile ist weiterhin enthalten.",
+    "read_values": "P2 Milchig; 2010 N; 27,1 mm; 854 N; 68,5 mm; Dicke 2,5 mm; Breite 16,1 mm; Einspannlänge 158,239 mm; Traverse absolut 822,337 mm",
+    "new_vs_v7": "Der echte Kurvenverlauf und die lokale Plateau- beziehungsweise Wiederanstiegsphase sind neu nutzbar; n=2 mischt P1 und P2.",
+    "certainty": "hoch",
+    "report_action": "P2 separat darstellen; Mischstatistik nicht übernehmen.",
+    "filename": "02_Fotos/01_Zugversuch/p2.png"
+  },
+  {
+    "id": "Z-054",
+    "reviewed": true,
+    "observation": "P3-Endfragment mit Handschrift und abgezogener beziehungsweise aufstehender transparenter Folie; zusätzlicher kleiner Splitter.",
+    "read_values": "P3 / oben teilweise lesbar",
+    "new_vs_v7": "Die Folie hält Fragmente; Klemmprägung am Ende sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Folieneinfluss qualitativ beschreiben; keine Wegkorrektur.",
+    "filename": "02_Fotos/01_Zugversuch/p3 nach bruch folie hält noch zusammen.heic"
+  },
+  {
+    "id": "Z-055",
+    "reviewed": true,
+    "observation": "Ausgelegte P3-Bruchstücke: lange Schmalzone, separates Zwischenstück, verzweigter Bruch am oberen Ende und zusätzliche querlaufende Brüche im anderen Klemmbereich.",
+    "read_values": "P3; Oben P3",
+    "new_vs_v7": "Mehrere Bruchstellen sind sicher zu erkennen; nicht nur zwei Hälften.",
+    "certainty": "hoch",
+    "report_action": "P3-Hauptabbildung; keine exakte Anzahl aller Splitter aus dem Foto bestimmen.",
+    "filename": "02_Fotos/01_Zugversuch/p3 nach versuch.heic"
+  },
+  {
+    "id": "Z-056",
+    "reviewed": true,
+    "observation": "Scharfes P3-Bruchbild in der Maschine mit mehreren kantigen Fragmenten und einem Rissfächer unter der oberen Backe.",
+    "read_values": "",
+    "new_vs_v7": "Direkter Bildbeleg des Mehrfachbruchs von P3.",
+    "certainty": "hoch",
+    "report_action": "Bruchmorphologie im Kapitel anhand des Fotos beschreiben.",
+    "filename": "02_Fotos/01_Zugversuch/p3 nach zugvrsuch kaput in maschine.heic"
+  },
+  {
+    "id": "Z-057",
+    "reviewed": true,
+    "observation": "Softwareaufnahme nach dem dritten Lauf: Zeile 1 enthält nun 2130 N, die alte P2-Zeile mit 2010 N bleibt. Unausgeführter Eintrag P3 Klar im Baum; Serienname weiterhin P1_transparent.",
+    "read_values": "2130 N; 3,2 mm; 2130 N; 3,2 mm; Dicke 2,5 mm; Breite 16,1 mm; Einspannlänge 102,549 mm; Traverse absolut 766,647 mm",
+    "new_vs_v7": "Belegt den überschriebenen Lauf 1; der Dateiname benennt P3. Der Mittelwert 2070 N mischt P3 und P2.",
+    "certainty": "hoch für die Werte; Zuordnung über Dateiname und Nutzererläuterung",
+    "report_action": "Die Zuordnung von 2130 N zu P3 erklären; keine Wiederholungsstatistik.",
+    "filename": "02_Fotos/01_Zugversuch/p3 nicht p2.png"
+  },
+  {
+    "id": "Z-058",
+    "reviewed": true,
+    "observation": "Tüte mit mehreren ungebrochenen Proben, teils blau foliert, teils milchig; Fragezeichen auf dem Etikett.",
+    "read_values": "Recyclingkennzeichnung 04 LD-PE am Beutel",
+    "new_vs_v7": "Die Verpackungskennzeichnung beschreibt nicht den Probenwerkstoff.",
+    "certainty": "hoch",
+    "report_action": "Ohne Schluss auf das Probenmaterial auswerten.",
+    "filename": "02_Fotos/01_Zugversuch/proben in tüte.jpeg"
+  },
+  {
+    "id": "Z-059",
+    "reviewed": true,
+    "observation": "Milchige Probe in der Maschine vollständig getrennt; die untere Hälfte ist seitlich gebogen. Keine Vielzahl klarer Splitter.",
+    "read_values": "",
+    "new_vs_v7": "Der Dateiname ps gerisen ist kein Nachweis für Polystyrol. Das Bild gehört zur milchigen P2.",
+    "certainty": "hoch für die milchige Erscheinung; Zuordnung der Probennummer über Begleitbilder",
+    "report_action": "Mit den Begleitbildern als P2 einordnen; PS nicht aus dem Dateinamen ableiten.",
+    "filename": "02_Fotos/01_Zugversuch/ps gerisen in zugversuch machhin.heic"
+  },
+  {
+    "id": "Z-060",
+    "reviewed": true,
+    "observation": "Zweiseitiges Originalprüfprotokoll mit P2-Kurve, alter P1-Ergebniszeile und Mischstatistik. Beide Seiten visuell und als Text geprüft.",
+    "read_values": "25.11.26; Vorkraft 1 N; Prüfgeschwindigkeit 100 mm/min; P2: Fmax 2010 N, ΔLmax 27,1 mm, FBruch 854 N, ΔLBruch 68,5 mm; alte P1-Zeile: 321 N / 0,4 mm; Grafik Kraft in N gegen Dehnung in %; Normfeld leer",
+    "new_vs_v7": "Die Originalkurve liegt als Vektorpfad vor. n=2 ist keine Wiederholungsserie von P2.",
+    "certainty": "hoch",
+    "report_action": "Daten und separate P2-Kurve verwenden; Mischstatistik nicht interpretieren.",
+    "filename": "02_Fotos/01_Zugversuch/zu p2 milchig.pdf"
+  },
+  {
+    "id": "Z-061",
+    "reviewed": true,
+    "observation": "Einseitiges Originalprüfprotokoll von P1 mit vollständiger orangefarbener Kurve und Einzelwertstatistik. Visuell und als Text geprüft.",
+    "read_values": "25.11.26; Vorkraft 1 N; Prüfgeschwindigkeit 2 mm/min; Fmax 321 N; ΔLmax 0,4 mm; FBruch 321 N; ΔLBruch 0,4 mm; Grafik Kraft in N gegen Dehnung in %; Normfeld leer",
+    "new_vs_v7": "Die echte Kurve ist vorhanden und neu skaliert darstellbar.",
+    "certainty": "hoch",
+    "report_action": "Originalkurve von P1 mit geeigneter Skalierung statt Endpunktgrafik verwenden.",
+    "filename": "02_Fotos/01_Zugversuch/zug p1.pdf"
+  },
+  {
+    "id": "Z-062",
+    "reviewed": true,
+    "observation": "Zweiseitiges Originalprüfprotokoll mit P3 in Zeile 1 und der alten P2-Zeile 2; orangefarbene P3-Kurve und türkisfarbene P2-Kurve sowie Mischstatistik. Beide Seiten visuell und als Text geprüft.",
+    "read_values": "25.11.26; Vorkraft 1 N; Prüfgeschwindigkeit 2 mm/min; P3: Fmax 2130 N, ΔLmax 3,2 mm, FBruch 2130 N, ΔLBruch 3,2 mm; alte P2-Zeile: 2010 N / 27,1 mm / 854 N / 68,5 mm; Normfeld leer",
+    "new_vs_v7": "Der korrigierte Dateiname ordnet die erste Zeile P3 zu; die vollständige Vektorkurve von P3 ist extrahierbar.",
+    "certainty": "hoch",
+    "report_action": "P3-Kurve separieren; Mischstatistik mit n=2 verwerfen.",
+    "filename": "02_Fotos/01_Zugversuch/zug p3 nicht p1 wie es drin steht.pdf"
+  }
+]

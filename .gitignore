@@ -1,0 +1,19 @@
+# LaTeX build output (source PDFs and the supplied main.pdf stay tracked).
+/build/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.xmpi
+
+# Python and operating-system caches.
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

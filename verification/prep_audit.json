@@ -1,0 +1,431 @@
+[
+  {
+    "id": "P-001",
+    "reviewed": true,
+    "name": "068F499E-1DF5-4D30-A512-924A5FE15C45.heic",
+    "observation": "Deckblatt des Lehrbuchs Praktikum in Werkstoffkunde von Eckard Macherauch und Hans-Werner Zoch, 13. Auflage, Springer Vieweg. Angeheftete Kapitelbezeichnung Zugversuch.",
+    "read_values": {
+      "Titel": "Praktikum in Werkstoffkunde",
+      "Autoren": "Eckard Macherauch; Hans-Werner Zoch",
+      "Auflage": 13
+    },
+    "new_vs_v7": "Bibliografischer Originalbeleg.",
+    "certainty": "hoch",
+    "report_action": "Als Quelle für den Zugversuch verwenden; kein Präparationsbild."
+  },
+  {
+    "id": "P-002",
+    "reviewed": true,
+    "name": "1486A5B4-0A61-4CC2-9C77-DA39953C44AC_1_105_c.jpeg",
+    "observation": "Zwei helle beziehungsweise transluzente zylindrische Einbettkörper mit gelben Metallteilen nach Entnahme aus den Formen. Ein unregelmäßiger Harzrand und feine Bläschen oder Trübungen im Harz sind sichtbar. Eine Zange liegt daneben; ihre tatsächliche Verwendung ist nicht belegt.",
+    "read_values": {},
+    "new_vs_v7": "Ergebnis der Einbettung sichtbar; Rand und Trübungen zusätzlich beschreibbar.",
+    "certainty": "hoch",
+    "report_action": "Für eine Abbildung eng auf die beiden Körper zuschneiden; Blasen oder Poren nicht quantifizieren."
+  },
+  {
+    "id": "P-003",
+    "reviewed": true,
+    "name": "187D2501-8A0A-4DEB-BCE1-4E92233915A2.heic",
+    "observation": "FHV–Ackers, Laborübung, Seiten 1 und 2: Kunststoffidentifikation über Aussehen, Kristallinität, Oberfläche und Klang. Keine Messwerte der eigenen Proben.",
+    "read_values": {
+      "teilkristallin": [
+        "PE",
+        "PA"
+      ],
+      "amorph": [
+        "PS",
+        "PMMA",
+        "PVC",
+        "PC"
+      ],
+      "Klang": "PE/PA/PMMA/PVC dumpf; PS hell/klirrend; PC hell",
+      "Oberfläche": "PE wachsartig/ritzbar, übrige glatt"
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle zur Kunststoffeinordnung.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet; keine zusätzlich durchgeführten Prüfungen daraus ableiten."
+  },
+  {
+    "id": "P-004",
+    "reviewed": true,
+    "name": "1886F347-A864-401F-857B-D2AD069F1944.heic",
+    "observation": "Lehrbuchseiten 203/204 über Nennspannung, wahre Spannung, Traversenweg und Maschinennachgiebigkeit; dazu eine Symboltabelle. Keine Versuchseinstellungen oder Messergebnisse.",
+    "read_values": {
+      "Lehrbuchseiten": [
+        203,
+        204
+      ],
+      "Kernaussage": "Traversenweg enthält Probenverlängerung und Nachgiebigkeit von Maschine/Probenfassungen."
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle für die Grenzen einer Dehnungsbestimmung aus dem Traversenweg.",
+    "certainty": "hoch",
+    "report_action": "Als methodischen Beleg im Zugkapitel verwenden."
+  },
+  {
+    "id": "P-005",
+    "reviewed": true,
+    "name": "2185ED23-2A8D-4C36-8F7D-8D49E090B6E2_1_105_c.jpeg",
+    "observation": "Zwei gelbe runde Metallstücke unterschiedlicher Größe liegen flach in zwei hellen Einbettformen auf einem Metalltablett. Die Metallflächen zeigen Bearbeitungsspuren, keine Beschriftungen oder Maßstäbe.",
+    "read_values": {
+      "Anzahl Metallteile": 2,
+      "Anzahl Formen": 2
+    },
+    "new_vs_v7": "Originalbeleg des Zustands vor dem Vergießen.",
+    "certainty": "hoch",
+    "report_action": "Engen Ausschnitt als Präparationsschritt verwenden; keine unbelegte Zuordnung zu P4_S2 oder P4_S3."
+  },
+  {
+    "id": "P-006",
+    "reviewed": true,
+    "name": "3F98BD8A-FB5D-430C-8311-6AA47E8FB9EC_1_105_c.jpeg",
+    "observation": "Flüssigkeitsflasche im roten Schutznetz, Metallmesslöffel über dem Mischbecher, blauer Pulverdosierlöffel und Holzspatel. Dosier- und Mischvorbereitung dokumentiert; keine exakten eingesetzten Mengen oder Mischverhältnisse.",
+    "read_values": {
+      "Hilfsmittel": [
+        "Mischbecher",
+        "Metallmesslöffel",
+        "blauerDosierlöffel",
+        "Holzspatel"
+      ]
+    },
+    "new_vs_v7": "Konkrete Hilfsmittel ergänzt; keine Mengenrekonstruktion aus dem Standbild.",
+    "certainty": "hoch",
+    "report_action": "Mischen und Dosierhilfen beschreiben; exaktes Mischverhältnis als nicht dokumentiert kennzeichnen."
+  },
+  {
+    "id": "P-007",
+    "reviewed": true,
+    "name": "4B28D8AD-6483-469C-A96B-DEC4340A6FA5_1_105_c.jpeg",
+    "observation": "Beide Einbettformen sind mit milchig heller Masse gefüllt; die Metallflächen sind weitgehend verdeckt. Tropfen auf dem Metalltablett. Kein Zeit- oder Temperaturprotokoll.",
+    "read_values": {
+      "Anzahl gefüllter Formen": 2
+    },
+    "new_vs_v7": "Vergusszustand bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Als Zwischenschritt im Audit erhalten; nicht alle ähnlichen Gießbilder abdrucken."
+  },
+  {
+    "id": "P-008",
+    "reviewed": true,
+    "name": "5C6015FC-3B5D-4022-B795-061398EFA353.heic",
+    "observation": "Lehrbuchseite 205 mit Symboltabelle und weiterführender Literatur. Daneben FHV-Laborübung zu Aussehen und Klang wie in P-003.",
+    "read_values": {
+      "Lehrbuchseite": 205,
+      "Symbole": "Rm, Rp0,2, Z, A, vc, ΔZ, Δs; Einheiten der Traversenbewegung"
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle für den Zugversuch.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet; kein Präparationsbild."
+  },
+  {
+    "id": "P-009",
+    "reviewed": true,
+    "name": "5CAF952B-185B-486C-BB45-3AC226B5FC81.heic",
+    "observation": "FHV–Ackers, Laborübung, Seiten 5/6 über Geruch beim Brennen und Schwimmverhalten. Der linke Rand zeigt Teile der Bruch- und Brandtabelle. Kein Beleg eines selbst durchgeführten Brenn- oder Schwimmversuchs.",
+    "read_values": {
+      "Geruch": "PA Horn/Wolle; PMMA intensiv fruchtig; PS süßlich/blumig; PVC-U stechend/brenzlig; PC phenolartig; PE paraffinartig",
+      "Wasser": "PE schwimmt; PS/PA sinken langsam; PMMA/PVC/PC sinken schnell"
+    },
+    "new_vs_v7": "Zusätzliche Vergleichsmerkmale für eine vorsichtige Kunststoffhypothese.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet; Literaturmerkmale und eigene Beobachtungen trennen."
+  },
+  {
+    "id": "P-010",
+    "reviewed": true,
+    "name": "62377B1A-86CC-4F96-B756-303E0206B0BD_1_105_c.jpeg",
+    "observation": "Pulverentnahme mit blauem Löffel aus dem großen Behälter; zwei noch ungefüllte Formen mit Metallscheiben stehen bereit. Flüssigkeitsflasche, Mischbecher, Löffel und Spatel auf dem Tisch. Keine Wägung oder Skalenablesung.",
+    "read_values": {},
+    "new_vs_v7": "Pulverdosierung visuell belegt; Rezeptur bleibt offen.",
+    "certainty": "hoch",
+    "report_action": "Ablauf aus Einlegen, Mischen von Pulver und Flüssigkeit sowie Vergießen beschreiben."
+  },
+  {
+    "id": "P-011",
+    "reviewed": true,
+    "name": "625D2F1E-5D96-4635-B827-DA1902B996B4_1_105_c.jpeg",
+    "observation": "Milchige Mischung wird sichtbar aus dem Mischbecher in die linke Form gegossen; die rechte Form ist bereits gefüllt. Keine Dosier- oder Zeitangabe.",
+    "read_values": {},
+    "new_vs_v7": "Tatsächlicher Verguss belegt.",
+    "certainty": "hoch",
+    "report_action": "Geeigneter Gießbeleg; eng zugeschnitten als Ablaufabbildung verwendbar."
+  },
+  {
+    "id": "P-012",
+    "reviewed": true,
+    "name": "7A6FDACF-4EC9-4FC0-ACBD-2A412DB4ACCB_1_105_c.jpeg",
+    "observation": "Rück- beziehungsweise Seitenetikett des flüssigen Einbettmittels mit Flammen- und Ausrufezeichenpiktogramm. Methylmethacrylat ist lesbar; ein zweiter Bestandteil als Tetram...dimethacrylate ist unvollständig und wird nicht ausgeschrieben übernommen.",
+    "read_values": {
+      "Gesichert lesbarer Bestandteil": "Methyl methacrylate",
+      "H-Sätze": [
+        "H225",
+        "H315",
+        "H317",
+        "H335"
+      ],
+      "P-Sätze lesbar": [
+        "P210",
+        "P240",
+        "P243",
+        "P280"
+      ]
+    },
+    "new_vs_v7": "Zusätzliche chemische Einordnung des Acrylatsystems; kein Nachweis des Mischungsverhältnisses.",
+    "certainty": "hoch für Methylmethacrylat und Kennzeichnung; unvollständig für den zweiten Bestandteil",
+    "report_action": "Produkt als Acrylat-Kalteinbettmittel erklären; unnötige Gefahrstoffliste im Hauptbericht vermeiden."
+  },
+  {
+    "id": "P-013",
+    "reviewed": true,
+    "name": "807AF7E1-7EDB-485F-9726-01A3A51D6762.heic",
+    "observation": "Lehrbuchseite 200 mit Lüdersbändern und Verfestigungstypen III–VI an Metallen. Daneben angeschnittene Typenskizzen von Seite 199. Keine Polymermessung.",
+    "read_values": {
+      "Lehrbuchseite": 200,
+      "Thema": "Lüdersdehnung und charakteristische Verfestigungskurven metallischer Werkstoffe"
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle zu metallischen Verfestigungskurven.",
+    "certainty": "hoch",
+    "report_action": "Nur als Lehrbuchquelle einordnen; nicht unmittelbar auf die Kunststoffproben übertragen."
+  },
+  {
+    "id": "P-014",
+    "reviewed": true,
+    "name": "80E64FC3-72B5-49A3-8D25-E36324B42879.heic",
+    "observation": "Lehrbuchseite 197 und teilweise Seite 198 mit elastischer und plastischer Dehnung, Streckgrenze, Zugfestigkeit und 0,2-%-Dehngrenze. Keine eigenen Messdaten.",
+    "read_values": {
+      "Lehrbuchseite": 197,
+      "Gleichungen": "εt=εe+εp; Rm=Fm/S0; Rp0,2 als Spannung bei 0,2% plastischer Dehnung"
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle für Begriffe des Zugversuchs.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet."
+  },
+  {
+    "id": "P-015",
+    "reviewed": true,
+    "name": "8106519B-DDE7-43DD-AF4D-CD7990349B5F_1_105_c.jpeg",
+    "observation": "Front- beziehungsweise Seitenetikett der Flüssigkomponente: KM-U, Cold Resin, Acrylic Catalyst, 0.5 L Liquid Catalyst beziehungsweise 0,5 L Härter KM/U. Die Flaschengröße ist eine Vorratsmenge, keine eingesetzte Versuchsmenge.",
+    "read_values": {
+      "Produkt": "PRESI KM-U Flüssighärter / Acrylic Catalyst",
+      "Gebinde": "0,5 L / 500 cc",
+      "System": "Cold Resin / Acrylat"
+    },
+    "new_vs_v7": "Produktfamilie und Gebinde exakt abgesichert.",
+    "certainty": "hoch",
+    "report_action": "Materialangaben im Präparationskapitel ergänzen; nicht 0,5 L als verbrauchte Menge angeben."
+  },
+  {
+    "id": "P-016",
+    "reviewed": true,
+    "name": "889E98C3-EB9B-4DD4-BFD3-6CC2AB1DF42A.heic",
+    "observation": "Lehrbuchseiten 201/202: Aufgabenstellung zu Metallstäben und Darstellung einer INSTRON-Zugprüfmaschine mit 50 kN. Das Lehrfoto belegt nicht das im eigenen Praktikum verwendete Gerät.",
+    "read_values": {
+      "Lehrbuchseiten": [
+        201,
+        202
+      ],
+      "Abgebildetes Lehrgerät": "INSTRON 50 kN",
+      "Lehrproben": "X2CrNiMo18-8-2, C10, CuZn28, AlMg5"
+    },
+    "new_vs_v7": "Zusätzliche Originalquelle; Lehrversuch von eigener Durchführung abgegrenzt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als Nachweis des verwendeten Geräts oder eigener Prüfparameter nutzen."
+  },
+  {
+    "id": "P-017",
+    "reviewed": true,
+    "name": "8A0A3311-65CE-433A-8B96-CDAB4A9C3044.heic",
+    "observation": "Lehrbuchkapitel 23, Grundtypen von Zugverfestigungskurven, Seiten 195/196. Allgemeine Grundlagen des Zugversuchs; DOI und Jahr 2019 sichtbar.",
+    "read_values": {
+      "Jahr": 2019,
+      "Kapitel": 23,
+      "DOI": "10.1007/978-3-658-25374-5_23",
+      "Lehrbuchseiten": [
+        195,
+        196
+      ]
+    },
+    "new_vs_v7": "Bibliografische Quelle für die Zugversuchsgrundlagen bestätigt.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet."
+  },
+  {
+    "id": "P-018",
+    "reviewed": true,
+    "name": "8ED0E201-C75D-418E-BF00-58867F1D0C03.heic",
+    "observation": "FHV–Ackers, Laborübung, Seiten 3/4 mit Handbruch- und Brandmerkmalen; rechts Teile zu Geruch und Schwimmverhalten. Direkte Quelle zur Handbruchhypothese, aber kein Beleg für die Durchführung sämtlicher Zusatzprüfungen.",
+    "read_values": {
+      "Handbruch": "PS und PMMA brechen; PE, PA und PC brechen nicht; PVC zeigt Weißbruch",
+      "Lehrhinweis": "Mehrere Prüfungen für genaue Kunststoffidentifikation"
+    },
+    "new_vs_v7": "Originalquelle zur vorsichtigen Kunststoffzuordnung ergänzt.",
+    "certainty": "hoch",
+    "report_action": "Handbruchmerkmale mit den eigenen Beobachtungen vergleichen; Identität nicht allein daraus ableiten."
+  },
+  {
+    "id": "P-019",
+    "reviewed": true,
+    "name": "92C62BCB-6968-4503-A8ED-0A682D77F3A1.heic",
+    "observation": "Lehrbuchseite 204 mit Traversenweg-Zeit-Gleichung und Symboltabelle. Allgemeiner Hinweis auf die Nachgiebigkeitskorrektur, kein ablesbarer Prüfgeschwindigkeitswert des eigenen Versuchs.",
+    "read_values": {
+      "Lehrbuchseite": 204,
+      "Kernaussage": "ΔZt=vc·t; tatsächliche Gesamtdehnung benötigt bekannte Maschinennachgiebigkeit."
+    },
+    "new_vs_v7": "Zusätzlicher methodischer Beleg für Dehnungsgrenzen.",
+    "certainty": "hoch",
+    "report_action": "Für die Zugauswertung verwenden; keine Geschwindigkeit aus dem Lehrbuch übernehmen."
+  },
+  {
+    "id": "P-020",
+    "reviewed": true,
+    "name": "A068CA44-C2D6-4752-94FD-45647F533008_1_105_c.jpeg",
+    "observation": "Milchige Mischung wird sichtbar in die rechte Form gegossen; die linke Metallscheibe liegt noch frei. Dokumentiert die Gießfolge, keine Mengen oder Reaktionszeit.",
+    "read_values": {},
+    "new_vs_v7": "Vergussvorgang durch zusätzliche Ansicht belegt.",
+    "certainty": "hoch",
+    "report_action": "Redundanz im Audit festhalten; eine Ablaufabbildung genügt."
+  },
+  {
+    "id": "P-021",
+    "reviewed": true,
+    "name": "A20B9E31-880B-424C-98FE-4812797EFD8F_1_105_c.jpeg",
+    "observation": "Der Mischbecher wird über die rechte Einbettform geneigt; das Metallteil ist noch am Formboden sichtbar. Die linke Form ist ungefüllt. Das zusätzliche Foto belegt keinen zweiten unabhängigen Ansatz.",
+    "read_values": {},
+    "new_vs_v7": "Früher Gießzeitpunkt innerhalb derselben Bildfolge.",
+    "certainty": "hoch",
+    "report_action": "Nicht als zusätzlichen Versuch zählen."
+  },
+  {
+    "id": "P-022",
+    "reviewed": true,
+    "name": "A454A37E-4CDC-4B71-A12E-AFBF98BAC0D1_1_105_c.jpeg",
+    "observation": "Verguss der linken Form aus einem PRESI-Becher; die rechte Form ist bereits hell gefüllt. Nahezu identisches Motiv wie P-011, keine neuen Parameter.",
+    "read_values": {},
+    "new_vs_v7": "Gießvorgang bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Redundante Abbildung weglassen und im Audit dokumentieren."
+  },
+  {
+    "id": "P-023",
+    "reviewed": true,
+    "name": "B2BCC0A7-3542-4934-AA80-5296F06419AA.heic",
+    "observation": "Lehrbuchseite 198 über Brucheinschnürung, Bruchdehnung und den Einfluss der Probengeometrie. Metallische Verfestigungsbeschreibung, keine eigene Prüfung.",
+    "read_values": {
+      "Lehrbuchseite": 198,
+      "Gleichungen": "Z=(S0−Su)/S0; A=(Lu−L0)/L0"
+    },
+    "new_vs_v7": "Zusätzliche Lehrbuchquelle zum Zugversuch.",
+    "certainty": "hoch",
+    "report_action": "Nur als methodischen Bezug verwenden; keine eigenen Metallzugversuche behaupten."
+  },
+  {
+    "id": "P-024",
+    "reviewed": true,
+    "name": "BBD2AF03-FC1F-423F-9767-2CFEC911A2B3.heic",
+    "observation": "Lehrbuchseite 199 mit charakteristischen Verfestigungskurven metallischer Werkstoffe und Typen I–VI; teilweise Seite 200.",
+    "read_values": {
+      "Lehrbuchseite": 199,
+      "Abbildung": "23.2, charakteristische Verfestigungskurven metallischer Werkstoffe"
+    },
+    "new_vs_v7": "Zusätzliche Lehrbuchquelle zum Zugversuch.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet."
+  },
+  {
+    "id": "P-025",
+    "reviewed": true,
+    "name": "BDE6A657-7100-4D4D-870A-4316C0A2E733_1_105_c.jpeg",
+    "observation": "Gut lesbares Pulvergebinde: PRESI KM-U, Cold Resin, Acrylic Resin, 1 kg, Produktreferenz 00041410, Lot 392351, Best Before 10/07/2027. Kein Mischverhältnis auf dem fotografierten Etikett.",
+    "read_values": {
+      "Produkt": "PRESI KM-U Acrylat-Kalteinbettpulver",
+      "Referenz": "00041410",
+      "Gebinde": "1 kg",
+      "Lot": "392351",
+      "Best Before": "10/07/2027"
+    },
+    "new_vs_v7": "Lotnummer und Haltbarkeitsdatum neu gewonnen; Produktnummer bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Materialtabelle um die Produktreferenz ergänzen; Chargenangaben im Audit erhalten."
+  },
+  {
+    "id": "P-026",
+    "reviewed": true,
+    "name": "D42AB1CB-5C25-40BE-9205-4EB7CAE1FD8A.heic",
+    "observation": "Lehrbuchseite 196 mit Kraft-Verlängerungs- und Nennspannungs-Dehnungsdiagramm; Definitionen der bezogenen Größen.",
+    "read_values": {
+      "Lehrbuchseite": 196,
+      "Gleichungen": "σn=F/S0; σ=F/S; εt=ΔLt/L0"
+    },
+    "new_vs_v7": "Zusätzlicher Originalbeleg für Definitionen.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet."
+  },
+  {
+    "id": "P-027",
+    "reviewed": true,
+    "name": "E3D14A0D-4E7C-44D1-9E32-65D81B726AB9_1_105_c.jpeg",
+    "observation": "Flüssige Komponente wird sichtbar aus der Flasche zum Pulver im Mischbecher gegossen. Daneben Pulver- und Metallmesslöffel. Auf dem Metallgriff erscheint 1 Tbsp / 15 ml; die Auflösung begrenzt die Lesbarkeit. Selbst eine sichere Aufschrift würde nur die Nennkapazität, keine tatsächlich zugegebene Gesamtmenge belegen.",
+    "read_values": {
+      "Vorgang": "Flüssigkeit zum Pulver im Mischbecher",
+      "Messlöffelaufschrift unsicher": "1 Tbsp / 15 ml"
+    },
+    "new_vs_v7": "Realer Mischansatz belegt; keine verlässliche Rekonstruktion der Rezeptur.",
+    "certainty": "hoch für den Vorgang; mittel für die kleine Löffelaufschrift",
+    "report_action": "Mischen im Text beschreiben; keine 15 ml als gemessenen Verbrauch behaupten."
+  },
+  {
+    "id": "P-028",
+    "reviewed": true,
+    "name": "E448F815-4967-4899-A0FC-B386ED5BF108_1_105_c.jpeg",
+    "observation": "Draufsicht auf zwei helle Einbettkörper mit gelben Metallstücken unterschiedlicher Größe nach dem Entformen. Seitliche Harzgrate sowie kleine Bläschen oder Trübungen sind sichtbar. Die Zange im Randbereich ist für die Befunddarstellung entbehrlich.",
+    "read_values": {
+      "Anzahl Einbettkörper": 2
+    },
+    "new_vs_v7": "Bestes Foto zur Umsetzung des Nutzerkommentars Zuschneiden.",
+    "certainty": "hoch",
+    "report_action": "Auf beide Einbettkörper zuschneiden und die Zange entfernen; als Ergebnisbild der Präparation verwenden."
+  },
+  {
+    "id": "P-029",
+    "reviewed": true,
+    "name": "EB2DA577-7A08-41F7-8268-D0487A25868E_1_105_c.jpeg",
+    "observation": "Weiterer Verguss in die rechte Form; die linke Form ist bereits hell gefüllt. Der Mischbecher verdeckt den Formrand. Kein Hinweis auf eine neue Charge oder weitere Proben.",
+    "read_values": {},
+    "new_vs_v7": "Ablaufdetail bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Redundant zum Gießbeleg; im Audit belassen."
+  },
+  {
+    "id": "P-030",
+    "reviewed": true,
+    "name": "EDA8E2D4-1A0F-4BA8-9581-DC9B8168E947.heic",
+    "observation": "Lehrbuchseite 202 mit Registrierdiagrammen F–ΔL, F–ΔZ und F–t sowie Skalierungsfaktoren. Keine Daten der eigenen Prüfung.",
+    "read_values": {
+      "Lehrbuchseite": 202,
+      "Abbildung": "23.5, schematisches Registrierdiagramm"
+    },
+    "new_vs_v7": "Zusätzliche Lehrbuchquelle zur Messwertaufzeichnung.",
+    "certainty": "hoch",
+    "report_action": "An die Zugversuchsauswertung weitergeleitet."
+  },
+  {
+    "id": "P-031",
+    "reviewed": true,
+    "name": "EFC93534-11FF-47DC-90DE-7E87EB1FBD9C_1_105_c.jpeg",
+    "observation": "Der Mischbecher enthält eine helle Pulver-Flüssigkeitsmischung; die Flasche wird wegbewegt. Messlöffel und Pulverdosierlöffel liegen neben dem Becher. Keine ablesbare Menge, Temperatur oder Zeit.",
+    "read_values": {},
+    "new_vs_v7": "Zustand nach der Flüssigkeitszugabe bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als Mengenbeleg verwenden."
+  },
+  {
+    "id": "P-032",
+    "reviewed": true,
+    "name": "FF2D3CFC-F6C7-48FC-9D15-18AE3B680FB8_1_105_c.jpeg",
+    "observation": "Pulver mit blauem Dosierlöffel im Mischbecher; offener Pulverbehälter, Flüssigkeitsflasche und Metallmesslöffel nebeneinander. Ein Metallstück liegt bereits in einer Form. Keine Waage oder abgelesene Dosierskala.",
+    "read_values": {},
+    "new_vs_v7": "Pulverentnahme und Bereitstellung belegt.",
+    "certainty": "hoch",
+    "report_action": "Ablaufschritt bestätigen; Mischungsverhältnis und Aushärtezeiten weiterhin als nicht dokumentiert kennzeichnen."
+  }
+]

@@ -1,0 +1,597 @@
+[
+  {
+    "id": "M-001",
+    "reviewed": true,
+    "observation": "Detail eines fotografierten Monitorbilds; polygonal wirkende helle Zonen mit dunkleren Grenzlinien. Dasselbe Feld wie M-004/M-013/M-019/M-020, keine Probenkennung.",
+    "read_values": {
+      "software_objective": "20x",
+      "software": "Olympus Stream Essentials"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Nicht als eigenständiges weiteres Messfeld zählen."
+  },
+  {
+    "id": "M-002",
+    "reviewed": true,
+    "observation": "Frontansicht des Olympus-Mikroskops am zweiten Versuchstag. Original-HEIC dekodiert, Kamerakopf zusätzlich im Ausschnitt gelesen.",
+    "read_values": {
+      "instrument": "OLYMPUS MEASURING MICROSCOPE STM-UM",
+      "camera": "OLYMPUS DP28",
+      "station_label": "6300"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Gerät und Kamera benennen; keine Zuordnung eines Bildfelds allein aus Gerätefoto."
+  },
+  {
+    "id": "M-003",
+    "reviewed": true,
+    "observation": "Okulare, Objektivrevolver, eingelegte schwarze Einbettprobe und XYZ-Anzeige. Probe ohne lesbare Kennung.",
+    "read_values": {
+      "eyepiece": "MMOC10X",
+      "X": -2.442,
+      "Y": 3.898,
+      "Z": -2.6845,
+      "coordinate_units": "im Ausschnitt nicht angegeben"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "XYZ-Werte sind Tisch-/Fokuspositionen, keine Strukturabmessungen."
+  },
+  {
+    "id": "M-004",
+    "reviewed": true,
+    "observation": "Ausschnitt desselben Monitorfelds wie M-001/M-013. Linke Bildskala sichtbar, fotografische Perspektive.",
+    "read_values": {
+      "software_objective": "20x",
+      "ruler_unit": "µm"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Original-PNGs für Messungen bevorzugen; keine unabhängige Wiederholung."
+  },
+  {
+    "id": "M-005",
+    "reviewed": true,
+    "observation": "Gerät von vorn, weißer Einbettkörper auf dem Tisch, Teil des Monitorbilds. Keine lesbare Probenkennung.",
+    "read_values": {
+      "instrument": "Olympus STM-UM"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Dokumentiert Aufbau."
+  },
+  {
+    "id": "M-006",
+    "reviewed": true,
+    "observation": "Nahaufnahme des Objektivrevolvers und IN/OUT-Bedienelements. Kein Gefügebild.",
+    "read_values": {
+      "objective_marking": "50; IC50",
+      "maker": "OLYMPUS JAPAN",
+      "module": "T-2"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Objektivsystem belegen, keine Probenwerte."
+  },
+  {
+    "id": "M-007",
+    "reviewed": true,
+    "observation": "Bedienung/Fokussierung am Mikroskop; weißer Einbettkörper mit sechseckigem dunklem Ring und hellem Zentrum. Keine Kennung im Bild.",
+    "read_values": {},
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch für sichtbare Form; Probenzuordnung nur im Kontext",
+    "report_action": "Form entspricht eingebetteter Mutter; nur zusammen mit M-008/M-038 zuordnen."
+  },
+  {
+    "id": "M-008",
+    "reviewed": true,
+    "observation": "Beschrifteter Beutel auf Werkbank; Kennung P4_S4 und M8 deutlich lesbar.",
+    "read_values": {
+      "bag_label": "M8; P4_S4"
+    },
+    "new_vs_v7": "Zusätzlicher klarer Zuordnungsbeleg.",
+    "certainty": "hoch",
+    "report_action": "P4_S4 als M8-beschriftete eingebettete Mutter dokumentieren; dicke Mutter bleibt separat."
+  },
+  {
+    "id": "M-009",
+    "reviewed": true,
+    "observation": "Objektivrevolver über weißem Einbettkörper mit sechseckigem dunklem Ring. Keine Kennung.",
+    "read_values": {
+      "objective_marking": "20; IC20"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Aufbau dokumentieren, Zuordnung nur mit eindeutigem Beutelfoto."
+  },
+  {
+    "id": "M-010",
+    "reviewed": true,
+    "observation": "Monitorfoto eines dunklen annähernd quadratischen Merkmals/Eindrucks in hellem Bildfeld. Keine Probenkennung oder Prüfkraft sichtbar.",
+    "read_values": {
+      "software_objective": "50x",
+      "display_zoom": "79,3 %",
+      "tabs": [
+        "Prozess_01.vsi",
+        "Prozess_02",
+        "Prozess_03"
+      ]
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch für Erscheinung; Deutung als Härteeindruck nur plausibel",
+    "report_action": "Keine Härtemessung oder Kornmessung daraus rekonstruieren."
+  },
+  {
+    "id": "M-011",
+    "reviewed": true,
+    "observation": "Nahaufnahme des blau markierten IC50 über weißem Einbettkörper, benachbartes 20er-Objektiv.",
+    "read_values": {
+      "objective_markings": [
+        "IC50",
+        "Neo SPlan20",
+        "0.40"
+      ]
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Optik dokumentieren."
+  },
+  {
+    "id": "M-012",
+    "reviewed": true,
+    "observation": "Nahaufnahme des Revolvers, wieder Objektiv/Modul 50 und IN/OUT. Kein neues Gefügebild.",
+    "read_values": {
+      "objective_marking": "50",
+      "maker": "OLYMPUS JAPAN",
+      "module": "T-2"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Aufbau; kein unabhängiges Messfeld."
+  },
+  {
+    "id": "M-013",
+    "reviewed": true,
+    "observation": "Gesamtes Monitorfoto, dasselbe Feld wie M-001/M-004/M-019/M-020. Kreisförmiges Feld mit hellen polygonalen Zonen, dunkleren Konturen und feinem Oberflächenrelief.",
+    "read_values": {
+      "software": "Olympus Stream Essentials",
+      "software_objective": "20x",
+      "scale_bar_um": 100,
+      "HDR": "deaktiviert"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Unzugeordnetes Vergleichsbild; nicht als S4-Nachweis verwenden."
+  },
+  {
+    "id": "M-014",
+    "reviewed": true,
+    "observation": "Hände bedienen Revolver/Objektiv am Mikroskop; weiß eingebettete Probe. Keine Messzahl oder sichere Kennung.",
+    "read_values": {},
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Nur Durchführungskontext."
+  },
+  {
+    "id": "M-015",
+    "reviewed": true,
+    "observation": "Detail des Objektivrevolvers mit Modul 5 und IN/OUT.",
+    "read_values": {
+      "objective_marking": "5",
+      "module": "T-2"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Dokumentiert vorhandene Objektivstufe, nicht Einstellung eines bestimmten Screenshots."
+  },
+  {
+    "id": "M-016",
+    "reviewed": true,
+    "observation": "Frontansicht STM-UM, weißer Einbettkörper. XYZ-Anzeige lesbar.",
+    "read_values": {
+      "instrument": "STM-UM",
+      "X": 32.8785,
+      "Y": 2.805,
+      "Z": -5.1075,
+      "station_label": "6300"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Koordinaten nicht mit Probenmaßen verwechseln."
+  },
+  {
+    "id": "M-017",
+    "reviewed": true,
+    "observation": "Hochaufgelöste Nahaufnahme des Typenschriftzugs, kein Gefügebild.",
+    "read_values": {
+      "instrument": "OLYMPUS MEASURING MICROSCOPE STM-UM"
+    },
+    "new_vs_v7": "Deutlichster Typenbeleg.",
+    "certainty": "hoch",
+    "report_action": "Gerätebezeichnung sicher übernehmen."
+  },
+  {
+    "id": "M-018",
+    "reviewed": true,
+    "observation": "Hochaufgelöstes Foto eines anderen Geräts, nicht des Olympus-Mikroskops.",
+    "read_values": {
+      "front_label": "morphologi G3 S",
+      "inventory_label": "Morphologi G3SE System"
+    },
+    "new_vs_v7": "Verhindert falsche Zuordnung aller Gerätefotos zum STM-UM.",
+    "certainty": "hoch",
+    "report_action": "Nicht als tatsächlich für die Gefügebilder verwendetes Gerät behaupten."
+  },
+  {
+    "id": "M-019",
+    "reviewed": true,
+    "observation": "Hochaufgelöstes Monitorfoto desselben Felds wie M-020 und kleinere Fotos M-001/M-004/M-013. Breite polygonal wirkende helle Zonen; erhebliche feine Oberflächenstruktur; keine Probenkennung.",
+    "read_values": {
+      "software_objective": "20x",
+      "scale_bar_um": 100,
+      "display_zoom_percent": 79.3,
+      "exposure_ms": 14.15,
+      "camera_resolution": "4104 x 2174",
+      "live_resolution": "2052 x 1086",
+      "style": "HQ-Farbe",
+      "HDR": "deaktiviert"
+    },
+    "new_vs_v7": "Kamera- und Anzeigeparameter besser lesbar; kein zusätzliches unabhängiges Bildfeld.",
+    "certainty": "hoch",
+    "report_action": "Keine korngenaue Auswertung des perspektivischen Monitorfotos; ungesicherte Probenzuordnung."
+  },
+  {
+    "id": "M-020",
+    "reviewed": true,
+    "observation": "Zweites hochaufgelöstes Foto desselben Monitorfelds wie M-019, leicht anderer Blickwinkel. Kein unabhängiges Messfeld.",
+    "read_values": {
+      "software_objective": "20x",
+      "scale_bar_um": 100,
+      "display_zoom_percent": 79.3,
+      "exposure_ms": 14.15,
+      "camera_resolution": "4104 x 2174",
+      "live_resolution": "2052 x 1086"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "In Bildprüfung berücksichtigen, nicht als Wiederholmessung zählen."
+  },
+  {
+    "id": "M-021",
+    "reviewed": true,
+    "observation": "XYZ-Anzeige neben dem Monitor, Ausschnitt desselben polygonalen Felds wie M-019/M-020.",
+    "read_values": {
+      "X": 32.8785,
+      "Y": 2.805,
+      "Z": -5.1065
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Z-Abweichung zu M-016 dokumentiert nur andere Fokuseinstellung."
+  },
+  {
+    "id": "M-022",
+    "reviewed": true,
+    "observation": "Hochaufgelöste Ansicht des weiß eingebetteten Präparats auf dem Glastisch; blau markiertes Objektiv über Probe. Im rechten Monitorausschnitt steht 20x.",
+    "read_values": {
+      "software_objective": "20x",
+      "optical_marking": "blauer Ring; Detail IC50 eindeutig in M-023"
+    },
+    "new_vs_v7": "Optik-/Softwarezuordnung nicht rückwirkend gesichert.",
+    "certainty": "hoch für sichtbare Beschriftungen, keine bestätigte Kalibrierung",
+    "report_action": "Längen nur unter Annahme des eingeblendeten Maßstabs; keine Normkalibrierung behaupten."
+  },
+  {
+    "id": "M-023",
+    "reviewed": true,
+    "observation": "Hochaufgelöste Nahaufnahme eines Objektivs IC50 direkt über weißem Einbettkörper; sehr kleiner Abstand, keine Probenkennung.",
+    "read_values": {
+      "objective_marking": "IC50"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Zusammen mit M-022 Einschränkung bei Zuordnung von Softwarestufe und Optik erwähnen, kein quantifizierter Kalibrierfehler."
+  },
+  {
+    "id": "M-024",
+    "reviewed": true,
+    "observation": "Video mit 14,198 s Dauer. Visuell ausgewertete Einzelbilder bei 0,3,6,9,12,14 s: am Beginn Mikroskop mit weiß eingebetteter Probe, danach Personen und Laborumgebung. In diesen Stichproben keine zusätzlichen ablesbaren Versuchswerte. Audio nicht ausgewertet.",
+    "read_values": {
+      "duration_s": 14.198333,
+      "sampled_frame_times_s": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        14
+      ],
+      "video_resolution": "1920 x 1080, gedreht",
+      "full_video_frame_review": false,
+      "audio_reviewed": false
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch für die sechs geprüften Frames, keine Aussage über jedes Einzelbild",
+    "report_action": "Video als Stichprobe kennzeichnen; keine Vollsichtung behaupten."
+  },
+  {
+    "id": "M-025",
+    "reviewed": true,
+    "observation": "Wandposter „Härteprüfung im Überblick“ mit Rockwell, Brinell, Vickers, Knoop. Kein Versuchsprotokoll und keine Mikroskopie-Anleitung.",
+    "read_values": {
+      "poster": "Qness / HAHN+KOLB",
+      "standards": [
+        "Rockwell EN ISO6508",
+        "Brinell EN ISO6506",
+        "Vickers EN ISO6507",
+        "Knoop EN ISO4545"
+      ]
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "An Härteprüfung weitergegeben; Posterwerte nicht als gemessene Parameter ausgeben."
+  },
+  {
+    "id": "M-026",
+    "reviewed": "leer; Dateigröße geprüft",
+    "observation": "Datei lichtmicros.pptx hat 0 Bytes; kein auswertbarer Präsentationsinhalt.",
+    "read_values": {
+      "bytes": 0
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Leere Datei im Vollständigkeitsnachweis ausweisen."
+  },
+  {
+    "id": "M-027",
+    "reviewed": true,
+    "observation": "Nahaufnahme des Revolvers über kleiner rechteckiger Probe auf dunkler Unterlage; keine Probenkennung.",
+    "read_values": {
+      "objective_markings": [
+        "Neo SPlan20 NIC 0.40 ∞/0 f=180",
+        "10 NIC 0.25",
+        "5 NIC 0.13"
+      ]
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Vorhandene Objektive dokumentieren; keine Verknüpfung mit S6 ohne Kennungsbeleg."
+  },
+  {
+    "id": "M-028",
+    "reviewed": true,
+    "observation": "Native PNG mit 50x-Softwarestufe. Viele unregelmäßige Konturen, schwacher Kontrast und Relief; insbesondere rechte Seite unscharf. Name „p4 4 2.png“ weicht von S4-Schreibweise ab.",
+    "read_values": {
+      "filename": "p4 4 2.png",
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "exposure_ms": 112.8,
+      "display_zoom_percent": 79.3
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch für Bildwerte, mittel für vermutetes S4",
+    "report_action": "Als mutmaßliches S4-Detail explizit kennzeichnen, nicht für abgesicherte Korngröße verwenden."
+  },
+  {
+    "id": "M-029",
+    "reviewed": true,
+    "observation": "P4_S2-Detail: helle unregelmäßige, teils langgestreckte Zonen in dunklerer Umgebung; mehrere Kratzer und großes dunkles unregelmäßiges Oberflächenmerkmal im Zentrum. Native PNG einzeln betrachtet und für drei beispielhafte Zonen mit je zwei Achsenstrecken verwendet.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "scale_bar_black_endpoints_px": [
+        [
+          1490,
+          977
+        ],
+        [
+          1632,
+          977
+        ]
+      ],
+      "scale_bar_length_px": 142,
+      "exposure_ms": 137.7,
+      "display_zoom_percent": 79.3,
+      "native_resolution": "1920 x 1080"
+    },
+    "new_vs_v7": "Neue nachvollziehbare Messkoordinaten; drei S2-Zonen statt einer V7-Zone, neue Maßstabsablesung mit 142 px.",
+    "certainty": "hoch",
+    "report_action": "Annotierte Abbildung und Tabelle; als Strukturstrecken, nicht Korngrößen, berichten."
+  },
+  {
+    "id": "M-030",
+    "reviewed": true,
+    "observation": "P4_S2-Übersicht mit 20x: grobe Heterogenität des Bildfelds; schlanke helle langgestreckte Bündel neben kompakteren hellen Zonen. Kein einfach gleichförmiges Gefüge.",
+    "read_values": {
+      "software_objective": "20x",
+      "scale_bar_um": 100,
+      "exposure_ms": 63.24,
+      "display_zoom_percent": 79.3,
+      "native_resolution": "1920 x 1080"
+    },
+    "new_vs_v7": "Breiterer Kontext zur punktuellen S2-Messung.",
+    "certainty": "hoch",
+    "report_action": "Übersichtsbild zur Heterogenität und Beschränkung selektiver Größenmessungen."
+  },
+  {
+    "id": "M-031",
+    "reviewed": true,
+    "observation": "P4_S2-Detail an anderem Feld mit ausgeprägten länglichen Zonen. Rote, bereits in der Laborsoftware eingetragene Messstrecke und beschrifteter Längenwert. Enden ungefähr bei (543, 835) und (930, 412) im Original; die Strecke liegt schräg über der Struktur und ist kein nachgewiesener Korndurchmesser.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "exposure_ms": 128.1,
+      "display_zoom_percent": 79.3,
+      "software_length_um": 201.49,
+      "annotation_text": "(1): Länge 201,49 µm",
+      "approx_line_endpoints_px": [
+        [
+          543,
+          835
+        ],
+        [
+          930,
+          412
+        ]
+      ]
+    },
+    "new_vs_v7": "Wichtiger zuvor fehlender Originalmesswert von 201,49 µm.",
+    "certainty": "hoch",
+    "report_action": "Originalwert als ausgewählte Softwarestrecke übernehmen; keine mittlere Korngröße oder neue unabhängige Wiederholung."
+  },
+  {
+    "id": "M-032",
+    "reviewed": true,
+    "observation": "P4_S3-Detail mit kompakten bis polygonalen hellen Zonen im dunklen Netzwerk; lange Kratzer durchs Bild. Praktisch gleiches Feld wie M-033 bei anderer Belichtung/Fokuswirkung.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "exposure_ms": 120.4,
+      "display_zoom_percent": 79.3
+    },
+    "new_vs_v7": "Doppeltes Bildfeld erkannt.",
+    "certainty": "hoch",
+    "report_action": "M-032/M-033 nicht als zwei unabhängige Gesichtsfelder zählen."
+  },
+  {
+    "id": "M-033",
+    "reviewed": true,
+    "observation": "P4_S3, gleiches Feld wie M-032; etwas andere Helligkeit/Reliefzeichnung. Drei beispielhafte helle Zonen für je horizontale/vertikale Bildstrecke ausgewählt. Dunkle Flecken innerhalb solcher Zonen nicht als Korngrenzen interpretiert.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "scale_bar_black_endpoints_px": [
+        [
+          1490,
+          977
+        ],
+        [
+          1632,
+          977
+        ]
+      ],
+      "scale_bar_length_px": 142,
+      "exposure_ms": 115.8,
+      "display_zoom_percent": 79.3,
+      "native_resolution": "1920 x 1080"
+    },
+    "new_vs_v7": "Zweiachsige Vergleichsgrößen mit Rohkoordinaten statt ungesicherter Mittelwert einer Korngröße.",
+    "certainty": "hoch",
+    "report_action": "Annotierte Abbildung und Tabelle; keine Phasen-/Kornidentifikation."
+  },
+  {
+    "id": "M-034",
+    "reviewed": true,
+    "observation": "P4_S4-Übersicht mit dichtem Netz feiner unregelmäßiger Konturen. Linke und rechte Bildhälfte unterschiedlich scharf. Keine gesicherten vollständig nachverfolgbaren Korngrenzen im gesamten Feld.",
+    "read_values": {
+      "software_objective": "20x",
+      "scale_bar_um": 100,
+      "exposure_ms": 243.3,
+      "display_zoom_percent": 79.3
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Qualitatives Erscheinungsbild; keine Korngrößenstatistik."
+  },
+  {
+    "id": "M-035",
+    "reviewed": true,
+    "observation": "P4_S5-Detail, rötlich helle Grundfläche, viele kleine dunkle Merkmale und ausgeprägte nahezu vertikale Polier-/Schleifriefen. Gleicher Bereich wie M-036 bei anderem Bildkontrast.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "exposure_ms": 109.1,
+      "display_zoom_percent": 79.3
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Oberflächenartefakte sichtbar machen; nicht als unabhängiges weiteres Feld zählen."
+  },
+  {
+    "id": "M-036",
+    "reviewed": true,
+    "observation": "P4_S5-Detail desselben Bereichs wie M-035, heller und kontrastreicher. Dunkle Flecken mit teils blauhellen Säumen und feine Riefen. Bild allein unterscheidet Poren, Ausbrüche, Einschlüsse und Phasen nicht sicher.",
+    "read_values": {
+      "software_objective": "50x",
+      "scale_bar_um": 50,
+      "exposure_ms": 125.8,
+      "display_zoom_percent": 79.3
+    },
+    "new_vs_v7": "Kontrast-/Fokusänderung bei gleichem Feld; keine zusätzliche Wiederholung.",
+    "certainty": "hoch",
+    "report_action": "Qualitativ auswerten; keine Poren- oder Phasenanteile aus Schwellenwertsegmentierung."
+  },
+  {
+    "id": "M-037",
+    "reviewed": true,
+    "observation": "Beutel eindeutig P4_S3 beschriftet; dunkler kreisförmiger Einbettkörper mit annähernd rund/oval erscheinender heller Metallfläche.",
+    "read_values": {
+      "bag_label": "P4_S3"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Probenübersicht und Zuordnung; kein Maßstab."
+  },
+  {
+    "id": "M-038",
+    "reviewed": true,
+    "observation": "Weiße Einbettprobe mit sechseckigem dunklem Ring und hellem Zentrum unter Objektivrevolver, Dateiname explizit P4_S4. Vorderes blau markiertes 50er-Objektiv im Original gut lesbar.",
+    "read_values": {
+      "filename_label": "P4_S4",
+      "objective_marking": "Neo SPlan50 NIC; 0.70; ∞/0; f=180"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Zusammen mit M-008/M-039 sichere Einbettprobenzuordnung; keine Gleichsetzung mit dicker Mutter."
+  },
+  {
+    "id": "M-039",
+    "reviewed": true,
+    "observation": "Beutel mit M8 und P4_S4; sichtbarer heller/transluzenter kreisförmiger Einbettkörper mit eingebettetem sechseckigem Ring.",
+    "read_values": {
+      "bag_label": "M8; P4_S4"
+    },
+    "new_vs_v7": "Starker fotografischer Zuordnungsbeleg für S4.",
+    "certainty": "hoch",
+    "report_action": "P4_S4 als M8-beschriftete Probe abbilden."
+  },
+  {
+    "id": "M-040",
+    "reviewed": true,
+    "observation": "Beutel P4_S6; schwarzer Einbettkörper mit rechteckiger heller Metallfläche. Kein gekoppeltes Mikroskopbild oder Maßstab.",
+    "read_values": {
+      "bag_label": "P4_S6"
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Nur Probenfoto; für S6 kein eigenständig gesichertes Gefügebild."
+  },
+  {
+    "id": "M-041",
+    "reviewed": true,
+    "observation": "Schwarzer Einbettkörper unter blau markiertem Objektiv, keine lesbare Probenkennung. Objektiv20 und10 benachbart.",
+    "read_values": {
+      "objective_markings": [
+        "IC10",
+        "Neo SPlan20;0.40;∞/0;f=180",
+        "IC50"
+      ]
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Nicht allein anhand Farbe/Form S3 oder S6 zuordnen."
+  },
+  {
+    "id": "M-042",
+    "reviewed": "leer; Dateigröße geprüft",
+    "observation": "Datei Zeug.md hat 0 Bytes; kein Textinhalt.",
+    "read_values": {
+      "bytes": 0
+    },
+    "new_vs_v7": "Ergänzt bzw. gegen Original geprüft.",
+    "certainty": "hoch",
+    "report_action": "Leere Datei im Vollständigkeitsnachweis ausweisen."
+  }
+]

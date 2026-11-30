@@ -1,0 +1,293 @@
+{
+  "title": "Beispielhafte Bildstrecken an sichtbaren hellen Zonen",
+  "not_grain_size": true,
+  "selection": "Je drei ausgewählte helle, im gewählten Bildfeld visuell abgrenzbare Zonen von S2 und S3. Bewusste Auswahl zur Demonstration, keine Zufallsauswahl oder vollständige Erfassung. Rand des kreisförmigen Felds, sehr lange Kratzer und das große zentrale dunkle Oberflächenmerkmal von S2 wurden nicht als Zonen ausgewählt.",
+  "measurement": "Zwei orthogonale, bildachsenparallele Strecken pro Zone durch den angegebenen Anker. Endpunkte manuell an den äußeren Kontrastübergang gesetzt. Die Strecken sind weder maximale Feretdurchmesser noch normgerechte Kornsehnen. Innere dunkle Punkte in hellen Zonen werden nicht als nachgewiesene Korngrenzen behandelt.",
+  "calibration": {
+    "scale_um": 50,
+    "black_end_strokes_px": [
+      [
+        1490,
+        977
+      ],
+      [
+        1632,
+        977
+      ]
+    ],
+    "length_px": 142,
+    "um_per_px": 0.352112676056338,
+    "source_resolution": [
+      1920,
+      1080
+    ],
+    "screen_zoom": "79,3 %, nicht nochmals mitmultipliziert",
+    "note": "Abstand zwischen den schwarzen Endstrichen des Maßstabs, nicht Breite der weißen Beschriftungsbox. Maßstab als gültige Abbildungsskala angenommen; kein unabhängiger Objektmikrometerabgleich im Datensatz."
+  },
+  "uncertainty": "Keine formale Messunsicherheit ermittelt. Beispiel einer Endpunkt-Sensitivität: ±5 Pixel je Ende ergeben ungünstig ±10 Pixel bzw. ±3,52 µm für eine Strecke. Dies ist eine Sensitivitätsannahme, keine nachgewiesene Wiederholpräzision. Ein Pixel am Maßstab entspricht etwa0,7 % relativem Skalierungsunterschied. Systematische Unsicherheit der Mikroskopkalibrierung unbekannt.",
+  "source_ids": [
+    "M-029",
+    "M-033"
+  ],
+  "measurements": [
+    {
+      "id": "S2-A",
+      "source": "M-029",
+      "anchor": [
+        650,
+        530
+      ],
+      "horizontal": [
+        [
+          613,
+          530
+        ],
+        [
+          699,
+          530
+        ]
+      ],
+      "vertical": [
+        [
+          650,
+          499
+        ],
+        [
+          650,
+          565
+        ]
+      ],
+      "label": [
+        575,
+        470
+      ],
+      "horizontal_px": 86.0,
+      "horizontal_um": 30.281690140845072,
+      "horizontal_rounded_um": 30.3,
+      "vertical_px": 66.0,
+      "vertical_um": 23.239436619718308,
+      "vertical_rounded_um": 23.2
+    },
+    {
+      "id": "S2-B",
+      "source": "M-029",
+      "anchor": [
+        930,
+        355
+      ],
+      "horizontal": [
+        [
+          862,
+          355
+        ],
+        [
+          971,
+          355
+        ]
+      ],
+      "vertical": [
+        [
+          930,
+          297
+        ],
+        [
+          930,
+          413
+        ]
+      ],
+      "label": [
+        996,
+        268
+      ],
+      "horizontal_px": 109.0,
+      "horizontal_um": 38.38028169014085,
+      "horizontal_rounded_um": 38.4,
+      "vertical_px": 116.0,
+      "vertical_um": 40.84507042253521,
+      "vertical_rounded_um": 40.8
+    },
+    {
+      "id": "S2-C",
+      "source": "M-029",
+      "anchor": [
+        1010,
+        754
+      ],
+      "horizontal": [
+        [
+          950,
+          754
+        ],
+        [
+          1067,
+          754
+        ]
+      ],
+      "vertical": [
+        [
+          1010,
+          729
+        ],
+        [
+          1010,
+          784
+        ]
+      ],
+      "label": [
+        1090,
+        708
+      ],
+      "horizontal_px": 117.0,
+      "horizontal_um": 41.19718309859155,
+      "horizontal_rounded_um": 41.2,
+      "vertical_px": 55.0,
+      "vertical_um": 19.366197183098592,
+      "vertical_rounded_um": 19.4
+    },
+    {
+      "id": "S3-A",
+      "source": "M-033",
+      "anchor": [
+        442,
+        350
+      ],
+      "horizontal": [
+        [
+          423,
+          350
+        ],
+        [
+          487,
+          350
+        ]
+      ],
+      "vertical": [
+        [
+          442,
+          330
+        ],
+        [
+          442,
+          391
+        ]
+      ],
+      "label": [
+        350,
+        280
+      ],
+      "horizontal_px": 64.0,
+      "horizontal_um": 22.535211267605632,
+      "horizontal_rounded_um": 22.5,
+      "vertical_px": 61.0,
+      "vertical_um": 21.47887323943662,
+      "vertical_rounded_um": 21.5
+    },
+    {
+      "id": "S3-B",
+      "source": "M-033",
+      "anchor": [
+        550,
+        585
+      ],
+      "horizontal": [
+        [
+          509,
+          585
+        ],
+        [
+          602,
+          585
+        ]
+      ],
+      "vertical": [
+        [
+          550,
+          535
+        ],
+        [
+          550,
+          624
+        ]
+      ],
+      "label": [
+        605,
+        528
+      ],
+      "horizontal_px": 93.0,
+      "horizontal_um": 32.74647887323944,
+      "horizontal_rounded_um": 32.7,
+      "vertical_px": 89.0,
+      "vertical_um": 31.338028169014084,
+      "vertical_rounded_um": 31.3
+    },
+    {
+      "id": "S3-C",
+      "source": "M-033",
+      "anchor": [
+        925,
+        750
+      ],
+      "horizontal": [
+        [
+          884,
+          750
+        ],
+        [
+          955,
+          750
+        ]
+      ],
+      "vertical": [
+        [
+          925,
+          719
+        ],
+        [
+          925,
+          767
+        ]
+      ],
+      "label": [
+        988,
+        698
+      ],
+      "horizontal_px": 71.0,
+      "horizontal_um": 25.0,
+      "horizontal_rounded_um": 25.0,
+      "vertical_px": 48.0,
+      "vertical_um": 16.901408450704224,
+      "vertical_rounded_um": 16.9
+    }
+  ],
+  "existing_software_measurement": {
+    "source": "M-031",
+    "reported_length_um": 201.49,
+    "approx_endpoints_px": [
+      [
+        543,
+        835
+      ],
+      [
+        930,
+        412
+      ]
+    ],
+    "raster_length_px": 573.3218991107875,
+    "raster_length_um": 201.87390813760123,
+    "note": "Originalwert aus der Laborsoftware unverändert übernommen. Rasterprüfung ungefähr201,9µm plausibel; Endpunkte nur näherungsweise im Screenshot. Nicht als Korndurchmesser identifiziert."
+  },
+  "references": [
+    {
+      "title": "Evident: Grain Size Analysis in Metals and Alloys",
+      "url": "https://evidentscientific.com/en/applications/grain-size-analysis",
+      "accessed": "2026-11-27",
+      "web_ref": "turn385117292view0"
+    },
+    {
+      "title": "ASTM E112: Standard Test Methods for Determining Average Grain Size, öffentliche Scope-/Significance-Seite",
+      "url": "https://store.astm.org/standards/e112",
+      "accessed": "2026-11-27",
+      "web_ref": "turn385117292view1"
+    }
+  ]
+}

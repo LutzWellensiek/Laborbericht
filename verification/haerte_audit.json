@@ -1,0 +1,676 @@
+[
+  {
+    "id": "H-001",
+    "reviewed": true,
+    "name": "20261125_131818031_iOS.heic",
+    "observation": "Fotografierte Kursunterlagen zu Praktikumsorganisation, Messstationen und Proben. Der auf der Stationsübersicht genannte HV10-Modus ist eine Geräte-/Stationsbezeichnung und kein Nachweis der tatsächlichen HV1-Prüfkraft. Die abgebildete Nital-Flasche ist Teil der Anleitung, kein Nachweis einer eigenen Ätzung.",
+    "read_values": {
+      "Versuchstermine": [
+        "22.10.2026",
+        "25.11.2026"
+      ],
+      "Abgabe": "1 Laborbericht je Gruppe; LaTeX-Projekt und PDF bis 01.12.2026",
+      "Kurzvortrag": "02.12.2026",
+      "Stationen": [
+        "Qness HV10",
+        "Olympus STM-UM",
+        "LeCube 250",
+        "SPECTROMAXx",
+        "Zwick 250 kN",
+        "XRF"
+      ]
+    },
+    "new_vs_v7": "Zusätzliche Absicherung des Kursrahmens; keine abweichenden tatsächlichen Versuchseinstellungen.",
+    "certainty": "hoch",
+    "report_action": "Für Einleitung/Gliederung und Quellenregister verwendbar; Kurs- und Versuchsvorgaben unterscheiden."
+  },
+  {
+    "id": "H-002",
+    "reviewed": true,
+    "name": "20261125_131836607_iOS.heic",
+    "observation": "Dreieckiger metallischer Referenzkörper auf dem Prüftisch; Spiegelungen und mehrere Oberflächenmarken. Keine lesbare Nennhärte oder Seriennummer. Der Körper ähnelt dem in H-006 eindeutig mit 870HV1 gekennzeichneten Referenzblock.",
+    "read_values": {},
+    "new_vs_v7": "Bestätigung; kein zusätzlicher Messwert gegenüber V7.",
+    "certainty": "hoch",
+    "report_action": "Im Bildprüfprotokoll dokumentieren; nicht zusätzlich im Hauptbericht abbilden."
+  },
+  {
+    "id": "H-003",
+    "reviewed": true,
+    "name": "20261125_132159737_iOS.heic",
+    "observation": "Monitorfoto mit zwei rautenförmigen Eindrücken und deutlichen Oberflächen-/Schleifspuren. Oben ist 10x als Ansichtsreiter markiert, unten steht das vorbereitete Prüfprogramm HV1, 5 Sekunden, 20x. Keine Ergebniszahl oder Punktzuordnung.",
+    "read_values": {
+      "Ansichtsreiter": "10x",
+      "Prüfprogramm": "HV1 / 5 s / 20x"
+    },
+    "new_vs_v7": "Prüfprogrammanzeige ergänzt; nicht mit Ergebnisobjektiven der späteren Messpunkte verwechseln.",
+    "certainty": "hoch",
+    "report_action": "Programmanzeige als Zusatzbeleg; für quantitative Messwerte die Ergebnisansichten verwenden."
+  },
+  {
+    "id": "H-004",
+    "reviewed": true,
+    "name": "20261125_134452808_iOS.heic",
+    "observation": "Nahaufnahme des Eindringkörpers über einem rechteckigen Metallstück in dunkler zylindrischer Einbettung; Objektivrevolver seitlich sichtbar. Ein seitliches Objektiv trägt 100X, ist in dieser Aufnahme jedoch nicht das über der Probe arbeitende Element. Kein Härtewert. Die Probengeometrie entspricht der später als P4_S5 fotografierten Probe.",
+    "read_values": {
+      "seitlich sichtbares Objektiv": "100X"
+    },
+    "new_vs_v7": "Zusätzlicher Durchführungsbeleg, kein Nachweis einer Messung bei 100x.",
+    "certainty": "hoch",
+    "report_action": "Keine Geräteabbildung; allenfalls Probenaufbau im Text berücksichtigen."
+  },
+  {
+    "id": "H-005",
+    "reviewed": true,
+    "name": "20261125_134535369_iOS.heic",
+    "observation": "Nahaufnahme eines Objektivs über der rechteckigen eingebetteten Metallprobe. 40x ist am Objektiv lesbar; keine Messwertanzeige oder direkt sichtbare Proben-ID.",
+    "read_values": {
+      "Objektiv": "40x"
+    },
+    "new_vs_v7": "Optisches Objektiv bestätigt, keine neue quantitative Härte.",
+    "certainty": "hoch",
+    "report_action": "Keine Geräteabbildung; Prüfbedingungen aus Ergebnisansichten zitieren."
+  },
+  {
+    "id": "H-006",
+    "reviewed": true,
+    "name": "870 HV1 prüf ding.heic",
+    "observation": "Dreieckiger Referenzblock mit gut sichtbarer Gravur 870HV1; zahlreiche frühere Eindrücke/Oberflächenpunkte. Die Anzahl sichtbarer Marken ist kein Nachweis der Zahl eigener Referenzmessungen.",
+    "read_values": {
+      "Gravur": "870HV1"
+    },
+    "new_vs_v7": "Nennwert der Referenz visuell bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Nennwert im Text zitieren; optional enger Referenzblockausschnitt, kein Maschinenfoto."
+  },
+  {
+    "id": "H-007",
+    "reviewed": true,
+    "name": "Beide proben auf einem bild.heic",
+    "observation": "Zwei eingebettete Proben in beschrifteten Tüten auf dem Tisch. Links rechteckige Metallfläche in dunkler Einbettung, rechts größere runde gelbe Metallfläche in dunkler Einbettung. Tütenbeschriftungen entsprechen P4_S5 und P4_S3; obere Bildkante enthält fremde Zugproben.",
+    "read_values": {
+      "links": "P4_S5; rechteckige Metallfläche",
+      "rechts": "P4_S3; große runde Metallfläche"
+    },
+    "new_vs_v7": "Probenmorphologie und Beschriftung bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Bei Bedarf beschriftete Probenübersicht eng zuschneiden; kein Maßstab und keine Werkstoffbestimmung aus der Farbe."
+  },
+  {
+    "id": "H-008",
+    "reviewed": true,
+    "name": "Export.pdf",
+    "observation": "Export.pdf vollständig geprüft: Seite 1 enthält den einzigen Punkt 1 mit 257 HV10 und Eindrucksbild; Seite 2 nur das Unterschriftsfeld. Das exportierte Bild entspricht H-009/H-010. Das Exportdatum 25.11.2026 ist nicht das Messdatum: H-027 weist den 23.11.2026 aus. Statistikfelder mit 0 sind keine gemessene Nullhärte.",
+    "read_values": {
+      "pages_reviewed": [
+        1,
+        2
+      ],
+      "Punkt": 1,
+      "Härte": 257,
+      "Methode": "HV10 / 5 s",
+      "Objektiv": "10x",
+      "d1_um": 264.11,
+      "d2_um": 273.18,
+      "Exportdatum": "25.11.2026 14:42",
+      "Statistik": "alle Felder 0, Ergebnisse OK 0"
+    },
+    "new_vs_v7": "Originalexport und Zuordnung des separaten Eindrucksbilds zum älteren HV10-Punkt nachgewiesen.",
+    "certainty": "hoch",
+    "report_action": "Aus den eigenen HV1-Ergebnissen ausschließen; im Audit erhalten."
+  },
+  {
+    "id": "H-009",
+    "reviewed": true,
+    "name": "Image.jpg",
+    "observation": "Unbeschriftetes Schwarzweißbild eines großen, dunklen Vickers-Eindrucks auf strukturierter Oberfläche. Im Bild selbst kein Maßstab, keine Proben-ID, kein Messwert. Das Motiv ist identisch mit Punkt 1 des Exports H-008, also dem älteren Ergebnis 257 HV10.",
+    "read_values": {},
+    "new_vs_v7": "Bildzuordnung zum alten HV10-Eintrag geklärt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als Eindruck einer der eigenen HV1-Proben verwenden."
+  },
+  {
+    "id": "H-010",
+    "reviewed": true,
+    "name": "Image_ev.jpg",
+    "observation": "Dasselbe Eindrucksbild wie H-009 mit grünen Auswertelinien, QAI-Zeichen und 50-µm-Maßstab. Export H-008 ordnet es Punkt 1 mit 257 HV10 zu. Keine neue unabhängige Messung.",
+    "read_values": {
+      "Maßstabsbalken_um": 50,
+      "zugehöriger Punkt": "1 / 257HV10 laut H-008"
+    },
+    "new_vs_v7": "Separat exportiertes Bild gehört zur alten HV10-Messung, nicht P4_S2/S3/S5.",
+    "certainty": "hoch",
+    "report_action": "Nicht zur Illustration eigener HV1-Ergebnisse verwenden."
+  },
+  {
+    "id": "H-011",
+    "reviewed": true,
+    "name": "Info.txt",
+    "observation": "Textnotiz nennt 100x Gesamtvergrößerung bei 10x wegen eines 10x-Okulars. Die Notiz ist kein Messgeräteprotokoll und rechtfertigt keine Umrechnung digitaler Screenshot-Abmessungen. In den Ergebnistabellen werden die tatsächlich ausgewiesenen Objektivstufen 10x, 40x oder 20x verwendet.",
+    "read_values": {
+      "Notiz": "100x Vergrößerung bei Härte Messung bei 10x da Ocular oben auch 10x"
+    },
+    "new_vs_v7": "Bedeutung der Vergrößerungsnotiz eingeordnet.",
+    "certainty": "hoch für Notiz; keine unabhängige Prüfung der Kamera-/Okularkonfiguration",
+    "report_action": "Im Hauptbericht Objektivstufe statt einer behaupteten digitalen Gesamtvergrößerung angeben."
+  },
+  {
+    "id": "H-012",
+    "reviewed": true,
+    "name": "info1.heic",
+    "observation": "Info1: Auftrag zu P4_S2 oder P4_S3 verlangt Härte-, XRF- und Funkenspektrometermessung sowie Zeugnisvergleich, anschließend Gefügebeschreibung einschließlich Phasenanteilen/Korngröße/Gussmerkmalen. Orange Box beschränkt Härte und Lichtmikroskopie auf polierte eingebettete Proben und untersagt Funkenanalyse an diesen eingebetteten Präparaten. Darunter Zugversuchauftrag mit fünf Polymerdatenblättern in Geräteordner4.",
+    "read_values": {
+      "Probenauftrag": [
+        "P4_S2",
+        "P4_S3"
+      ],
+      "Ausweichproben": [
+        "P4_S4",
+        "P4_S5"
+      ],
+      "Wichtiger Bezug": "Keine Funkenanalyse an den polierten, eingebetteten Präparaten; kein pauschaler Ausschluss separater ungebetteter S2/S3-Rohstücke.",
+      "Zugversuch": "Drei verschiedene Zugproben; fünf typische Polymerdatenblätter in Ordner4"
+    },
+    "new_vs_v7": "V7 formuliert den Funkenspektrometrie-Ausschluss zu pauschal; sprachlichen Bezug auf eingebettete Präparate korrigieren.",
+    "certainty": "hoch",
+    "report_action": "Kursauftrag und OES-Diskussion präzisieren; keine Durchführung einer Ätzung oder anderer Zusatzprüfungen daraus ableiten."
+  },
+  {
+    "id": "H-013",
+    "reviewed": true,
+    "name": "info2.heic",
+    "observation": "Info2 zeigt im Kursmaterial Rohproben P4_S3 und P4_S2 sowie separate Muttern P4_S6 und P4_S4 (M8). Abgebildete Etiketten und Zuordnungspfeile sind erkennbar. Es handelt sich um eine Kursillustration.",
+    "read_values": {
+      "Rohproben": [
+        "P4_S3",
+        "P4_S2"
+      ],
+      "Muttern": [
+        "P4_S6",
+        "P4_S4/M8"
+      ],
+      "Laborbericht": "22.10.2026 + 25.11.2026 = 1 Laborbericht je Gruppe"
+    },
+    "new_vs_v7": "Kursseitige Probenzuordnung ergänzt.",
+    "certainty": "hoch",
+    "report_action": "Als Probenreferenz nutzen, nicht als eigener Messbeleg."
+  },
+  {
+    "id": "H-014",
+    "reviewed": true,
+    "name": "info3.heic",
+    "observation": "Info 3 zeigt Kursabbildungen: P4_S2 mit kleiner runder gelber Fläche in heller Einbettung; P4_S3 mit großer runder Fläche in dunkler Einbettung; P4_S4 als eingebettete M8-Mutter; P4_S5 mit rechteckiger Fläche in dunkler Einbettung. Das untere Lehrfoto zeigt Salpetersäure 5 % (Nital), ohne eine eigene Durchführung zu belegen.",
+    "read_values": {
+      "P4_S2": "kleine runde Metallfläche, helle Einbettung",
+      "P4_S3": "große runde Metallfläche, dunkle Einbettung",
+      "P4_S4": "M8-Mutter",
+      "P4_S5": "rechteckige Metallfläche, dunkle Einbettung",
+      "nur im Lehrfoto": "Salpetersäure 5% (Nital)"
+    },
+    "new_vs_v7": "Probenform abgesichert; das Nital-Foto belegt keine eigene Ätzung.",
+    "certainty": "hoch",
+    "report_action": "Probenform in der Zuordnung berücksichtigen; ausdrücklich kein Ätzen gemäß Nutzerkorrektur."
+  },
+  {
+    "id": "H-015",
+    "reviewed": true,
+    "name": "kalibrir bereich maschine.heic",
+    "observation": "Detailliertes Foto der Prüf- und Kalibrieraufkleber. HV1 steht ausdrücklich im notierten Kalibrierbereich. Ein alter Prüfvermerk vom 26.06.2019 und ein weiterer gbd-Aufkleber 2023-03 sind sichtbar. Daraus folgt weder eine aktuell bestätigte Kalibrierung noch allein die Ungültigkeit der Prüfung; Kalibrierschein, Unsicherheiten und aktuelle Freigabe liegen nicht vor.",
+    "read_values": {
+      "Kalibrierbereiche": [
+        "HV10",
+        "HV1",
+        "HV0,01"
+      ],
+      "letzte Prüfung laut altem Aufkleber": "26.06.2019",
+      "Kögel-Schein": "24790 / D-K-15009-01-00 / 2019-06",
+      "weiterer gbd-Aufkleber": "L23/0452_01 / 0637 / 2023-03"
+    },
+    "new_vs_v7": "Zusätzliche Kalibrierhistorie und dokumentierter HV1-Bereich, in V7 nicht ausgewertet.",
+    "certainty": "hoch",
+    "report_action": "Kurzer Hinweis zur Aussagegrenze; keine Maschinenabbildung und keine unbelegte Behauptung über den aktuellen Kalibrierstatus."
+  },
+  {
+    "id": "H-016",
+    "reviewed": true,
+    "name": "maschine.heic",
+    "observation": "Gesamtansicht des Qness-Härteprüfers mit Revolver, Prüftisch und Monitor. Auf dem Monitor ist das alte Ergebnis 257 HV10 sichtbar. Allgemeines Maschinenfoto ohne zusätzliche eigene HV1-Messwerte.",
+    "read_values": {
+      "Hersteller": "Qness",
+      "Inventar-/Stationsschild": "9100"
+    },
+    "new_vs_v7": "Gerät bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Auf Nutzerwunsch nicht im Bericht abbilden."
+  },
+  {
+    "id": "H-017",
+    "reviewed": true,
+    "name": "P4_S2.heic",
+    "observation": "Tüte klar mit P4_S2 beschriftet. Kleine gelbe runde Metallfläche in heller beziehungsweise transluzenter zylindrischer Einbettung. Keine Maßstabsinformation.",
+    "read_values": {
+      "Probe": "P4_S2"
+    },
+    "new_vs_v7": "Fotografische Zuordnung der dritten Härteprobe zusätzlich abgesichert.",
+    "certainty": "hoch",
+    "report_action": "Für den Probenvergleich verwendbar; Materialart nicht allein aus der Farbe ableiten."
+  },
+  {
+    "id": "H-018",
+    "reviewed": true,
+    "name": "P4_S2.pdf",
+    "observation": "P4_S2.pdf vollständig geprüft, 2 Seiten. Punkt 6 ist laut bestätigter Nutzerkorrektur P4_S3 trotz des falschen Dateinamens. Punkte 2, 4 und 5 sind Fehlmessungen mit 0 in der Exporttabelle und Strichen im Bildbereich. Punkt 3 (Referenz, 877 HV1) und Punkt 6 (160 HV1) bilden gemeinsam die Softwarestatistik 518,50. Seite 2 enthält den Eindruck von Punkt 6 und leere Fehlerfelder.",
+    "read_values": {
+      "pages_reviewed": [
+        1,
+        2
+      ],
+      "Punkt1": {
+        "HV": 257,
+        "Last": "HV10",
+        "t_s": 5,
+        "Objektiv": "10x",
+        "d1_um": 264.11,
+        "d2_um": 273.18
+      },
+      "Punkt3": {
+        "HV": 877,
+        "Last": "HV1",
+        "t_s": 5,
+        "Objektiv": "40x",
+        "d1_um": 46.12,
+        "d2_um": 45.87
+      },
+      "Punkt6": {
+        "Probe": "P4_S3",
+        "HV": 160,
+        "Last": "HV1",
+        "t_s": 5,
+        "Objektiv": "40x",
+        "d1_um": 110.36,
+        "d2_um": 105.1
+      },
+      "Fehlerpunkte": [
+        2,
+        4,
+        5
+      ],
+      "Statistik": {
+        "Mittelwert": 518.5,
+        "Spannweite": 717,
+        "Minimum": 160,
+        "Maximum": 877,
+        "Standardabweichung": 507,
+        "n_OK": 2
+      },
+      "Exportdatum": "25.11.2026 14:49"
+    },
+    "new_vs_v7": "Originalwerte bestätigt; falschen Dateinamen nicht in die Probenzuordnung übernehmen.",
+    "certainty": "hoch",
+    "report_action": "Ergebnistabelle aktualisieren und unbrauchbare Gesamtstatistik ausschließen. Die Zuordnung P4_S3 bleibt verbindlich."
+  },
+  {
+    "id": "H-019",
+    "reviewed": true,
+    "name": "P4_S3.heic",
+    "observation": "Beschriftetes Vergleichsfoto mit gedrucktem Etikett P4_S3 vor großer runder gelber Metallfläche in dunkler Einbettung. Die Metalloberfläche ist teilweise verdeckt, die Kennzeichnung eindeutig.",
+    "read_values": {
+      "Probe": "P4_S3"
+    },
+    "new_vs_v7": "Identität des großen runden Präparats bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Quellenbeleg der Probenzuordnung; keine Größenmessung ohne Maßstab."
+  },
+  {
+    "id": "H-020",
+    "reviewed": true,
+    "name": "P4_S5 auf mesgerät.heic",
+    "observation": "P4_S5 laut Dateiname: eingebettetes rechteckiges Metallstück direkt unter dem Eindringkörper. Das rechts sichtbar beschriftete 100X-Objektiv befindet sich seitlich und belegt keine 100x-Auswertung. Keine Kraft- oder Härteanzeige.",
+    "read_values": {
+      "Probe laut Dateiname": "P4_S5",
+      "seitliches Objektiv": "100X"
+    },
+    "new_vs_v7": "Aufbau und Probengeometrie dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Kein Maschinenfoto im Bericht; nur als Beleg zur Positionierung verwenden."
+  },
+  {
+    "id": "H-021",
+    "reviewed": true,
+    "name": "P4_S5.heic",
+    "observation": "P4_S5 ist auf dem gedruckten Etikett klar lesbar. Rechteckige Metallfläche auf dem Etikettfoto; die reale Probe ist weitgehend verdeckt, die dunkle Einbettung sichtbar.",
+    "read_values": {
+      "Probe": "P4_S5"
+    },
+    "new_vs_v7": "Probenkennzeichnung sicher bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Zuordnung absichern; kein zusätzliches Bild im Hauptbericht erforderlich."
+  },
+  {
+    "id": "H-022",
+    "reviewed": true,
+    "name": "prüfding verpackung.heic",
+    "observation": "Aufbewahrungsbox der Referenz mit gbd-Aufkleber. Inventarnummer 8.037; als nächste Prüfung ist Februar 2018 markiert. Ein weiterer blauer Aufkleber ist nur teilweise im Bild: Nummer 7180401 und 2017-02 sind erkennbar, die restliche Kennung ist abgeschnitten. Keine Nennwertunsicherheit und kein aktuelles Zertifikat.",
+    "read_values": {
+      "Inventarnummer": "8.037",
+      "Markierung nächste Prüfung": "02/2018",
+      "Blauer Aufkleber, lesbarer Teil": "7180401; 2017-02"
+    },
+    "new_vs_v7": "Historie der Referenzverpackung ergänzt; kein belastbarer Nachweis des aktuellen Gültigkeitsstatus.",
+    "certainty": "hoch",
+    "report_action": "Im Audit vollständig dokumentieren; im Hauptbericht das fehlende aktuelle Referenzzertifikat kurz erwähnen, keinen aktuellen Status behaupten."
+  },
+  {
+    "id": "H-023",
+    "reviewed": true,
+    "name": "REFERENZ V2.pdf",
+    "observation": "Referenzexport vollständig visuell geprüft: einseitige Kompaktansicht. Enthält dieselben Punkte 1, 2 und 3 sowie dasselbe Eindrucksbild von Punkt 3 wie H-024. Keine zweite unabhängige Referenzmessung.",
+    "read_values": {
+      "pages_reviewed": [
+        1
+      ],
+      "Referenzpunkt": 3,
+      "Härte_HV1": 877,
+      "d1_um": 46.12,
+      "d2_um": 45.87,
+      "Statistik": {
+        "Mittelwert": 877,
+        "Minimum": 877,
+        "Maximum": 877,
+        "Standardabweichung": 0,
+        "n_OK": 1
+      },
+      "Exportdatum": "25.11.2026 14:45"
+    },
+    "new_vs_v7": "Originalbeleg bestätigt; eine Nullstandardabweichung bei n = 1 beschreibt keine Messunsicherheit.",
+    "certainty": "hoch",
+    "report_action": "Ein Referenzergebnis verwenden; die beiden Exporte nicht als Wiederholungen zählen."
+  },
+  {
+    "id": "H-024",
+    "reviewed": true,
+    "name": "REFERENZ.pdf",
+    "observation": "Referenzexport vollständig visuell geprüft. Seite 1 enthält Tabelle und Eindrucksbilder, Seite 2 nur das Unterschriftsfeld. Dieselben Punkte 1, 2 und 3 und dasselbe Eindrucksbild von Punkt 3 wie H-023; keine zweite unabhängige Referenzmessung.",
+    "read_values": {
+      "pages_reviewed": [
+        1,
+        2
+      ],
+      "Referenzpunkt": 3,
+      "Härte_HV1": 877,
+      "d1_um": 46.12,
+      "d2_um": 45.87,
+      "Statistik": {
+        "Mittelwert": 877,
+        "Minimum": 877,
+        "Maximum": 877,
+        "Standardabweichung": 0,
+        "n_OK": 1
+      },
+      "Exportdatum": "25.11.2026 14:44",
+      "Objektiv": "40x",
+      "t_s": 5
+    },
+    "new_vs_v7": "Originalbeleg bestätigt; eine Nullstandardabweichung bei n = 1 beschreibt keine Messunsicherheit.",
+    "certainty": "hoch",
+    "report_action": "Ein Referenzergebnis verwenden; die beiden Exporte nicht als Wiederholungen zählen."
+  },
+  {
+    "id": "H-025",
+    "reviewed": true,
+    "name": "S3.heic",
+    "observation": "Runde gelbe Metallfläche in dunkler grüner Einbettung auf dem Prüftisch, entsprechend P4_S3. Keine Kennzeichnung im Bild; Zuordnung über Dateiname S3 und geometrischen Abgleich mit H-019. Sichtbare Schleifspuren, keine Maßstabs- oder Härteinformation.",
+    "read_values": {
+      "Probe laut Dateiname": "S3 / P4_S3"
+    },
+    "new_vs_v7": "Weitere Ansicht der S3-Oberfläche.",
+    "certainty": "hoch",
+    "report_action": "Keine zusätzliche Maschinenabbildung; Oberflächenzustand qualitativ berücksichtigen."
+  },
+  {
+    "id": "H-026",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 143123.png",
+    "observation": "Direkter Screenshot der Prüfprogrammansicht mit zwei großen Eindrücken und starken Oberflächenkontrasten. Oben ist die 10x-Ansicht markiert; unten sind HV1, 5 s und 20x programmiert. Maßstabsanzeige 10 µm. Keine Ergebniszahl.",
+    "read_values": {
+      "Ansichtsreiter": "10x",
+      "Prüfprogramm": "HV1 / 5 s / 20x",
+      "Angezeigter Maßstab, µm": 10
+    },
+    "new_vs_v7": "Klarere Fassung des Monitorfotos H-003; keine gesicherte Probenzuordnung.",
+    "certainty": "hoch",
+    "report_action": "Nicht für die quantitative HV1-Ergebnistabelle verwenden."
+  },
+  {
+    "id": "H-027",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 143354.png",
+    "observation": "Detailansicht von Punkt 1 mit Messdatum 23.11.2026, 08:12:30, und HV10. Der Datensatz ist älter als der Laborlauf vom 25.11.2026. Alle Diagonalen und die Haltezeit von 5 s sind lesbar.",
+    "read_values": {
+      "Punkt": 1,
+      "Datum": "23.11.2026 08:12:30",
+      "HV": 257,
+      "Methode": "HV10",
+      "Objektiv": "10x",
+      "d_mean_um": 268.65,
+      "d1_um": 264.11,
+      "d1_Teil1_um": 136.15,
+      "d1_Teil2_um": 127.96,
+      "d2_um": 273.18,
+      "d2_Teil1_um": 129.43,
+      "d2_Teil2_um": 143.75,
+      "Prüfhauptkraftzeit_s": 5.0,
+      "Eindringtiefe_um": 38.371,
+      "SurfacePosition_um": 579.03
+    },
+    "new_vs_v7": "Zeitliche Abgrenzung des Altwerts und zusätzliche Detaildaten bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als eigene HV1-Messung werten; für Ausschluss und Bildzuordnung zitieren."
+  },
+  {
+    "id": "H-028",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 144032.png",
+    "observation": "Einstellseite Vickers mit hervorgehobenem HV1. Andere Laststufen sind angeboten, aber nicht ausgewählt.",
+    "read_values": {
+      "Ausgewählte Methode": "Vickers HV1"
+    },
+    "new_vs_v7": "Direkter Beleg der Prüflastauswahl.",
+    "certainty": "hoch",
+    "report_action": "Prüfbedingungen belegen; angebotene andere Stufen nicht als durchgeführte Prüfungen werten."
+  },
+  {
+    "id": "H-029",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 144145.png",
+    "observation": "Statistikeinstellungen: untere Grenze 0,0 HV1, obere Grenze 1000,0 HV1, Nennwert 870,0 HV1. Der Schalter für zusätzliche Bewertungsgrenzen erscheint ausgeschaltet. Die breiten Grenzen sind keine belegte Referenztoleranz. Grünes OK ist kein Nachweis normkonformer Kalibrierung.",
+    "read_values": {
+      "Untere Grenze, HV1": 0.0,
+      "Obere Grenze, HV1": 1000.0,
+      "Nennwert_HV1": 870.0,
+      "Zusätzliche Bewertungsgrenzen": "aus"
+    },
+    "new_vs_v7": "Neue Einordnung der grünen OK-Anzeige; eine Referenztoleranz ist nicht belegt.",
+    "certainty": "hoch",
+    "report_action": "Software-OK nicht mit metrologischer Freigabe gleichsetzen."
+  },
+  {
+    "id": "H-030",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 145012.png",
+    "observation": "Ergebnisscreenshot von Punkt 6: 160 HV1, 5 s, 40x. Grüner Auswerterahmen um den Eindruck, 10-µm-Balken. Unschärfe der Eckkontur und Schleifspuren können die Ablesung beeinflussen. Die Liste zeigt Punkte 1 bis 6.",
+    "read_values": {
+      "Punkt": 6,
+      "Probe": "P4_S3 laut Nutzerkorrektur",
+      "Härte_HV1": 160,
+      "Haltezeit_s": 5,
+      "Objektiv": "40x",
+      "Messzeit": "25.11.2026 14:49:16",
+      "Maßstab_um": 10
+    },
+    "new_vs_v7": "Eindruck und Bedingungen HV1 / 5 s bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Engen Eindruckausschnitt mit Maßstab für den Hauptbericht verwenden."
+  },
+  {
+    "id": "H-031",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 145432.png",
+    "observation": "Ergebnisscreenshot von Punkt 7: 145 HV1, 5 s, 40x. 10-µm-Maßstab und grüne Auswertelinien. Um den Eindruck helle Grundfläche mit dunklen Bereichen und Schleifspuren. Die Diagonalen stehen hier nicht als numerische Felder.",
+    "read_values": {
+      "Punkt": 7,
+      "Probe": "P4_S5 laut Nutzerkorrektur",
+      "Härte_HV1": 145,
+      "Haltezeit_s": 5,
+      "Objektiv": "40x",
+      "Messzeit": "25.11.2026 14:54:19",
+      "Maßstab_um": 10,
+      "d1_d2": "numerische Exportwerte fehlen"
+    },
+    "new_vs_v7": "Die Haltezeit für Punkt 7 ist jetzt sicher mit 5 s belegt; in V7 war sie noch als fehlend bezeichnet.",
+    "certainty": "hoch",
+    "report_action": "Haltezeit ergänzen und Bild mit Maßstab zeigen; fehlende Originaldiagonalen nicht erfinden."
+  },
+  {
+    "id": "H-032",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 145801.png",
+    "observation": "Fehlversuch Punkt 8 mit rotem Status und Strichen statt Härtewert. HV1, 5 s, 40x. Großer unscharfer Eindruck mit starken Kontrasten, ohne vollständige grüne Messbegrenzung. Die Ursache ist aus dem Bild allein nicht eindeutig; der folgende Punkt 9 nutzt 20x.",
+    "read_values": {
+      "Punkt": 8,
+      "Ergebnis": "--- / kein gültiger Härtewert",
+      "Methode": "HV1",
+      "Haltezeit_s": 5,
+      "Objektiv": "40x",
+      "Messzeit": "25.11.2026 14:57:06",
+      "Maßstab_um": 10
+    },
+    "new_vs_v7": "Bildlich dokumentierter Fehlversuch vor dem Objektivwechsel; kein Beweis, dass die Größe allein die Ursache war.",
+    "certainty": "hoch",
+    "report_action": "Fehlerstatus beibehalten; Reihenfolge aus fehlgeschlagener 40x- und erfolgreicher 20x-Auswertung beschreiben. Nicht als 0 HV auswerten."
+  },
+  {
+    "id": "H-033",
+    "reviewed": true,
+    "name": "Screenshot 2026-11-25 150053.png",
+    "observation": "Ergebnisscreenshot von Punkt 9: 123 HV1, 5 s, 20x, mit 20-µm-Maßstab. Vollständiger grüner Auswerterahmen um den dunklen Eindruck. Fehlerpunkte 2, 4 und 5 erscheinen hier mit 20x, obwohl frühere Ansichten 40x zeigen; diese Fehlerzeilen liefern keine zuverlässige historische Objektivreihenfolge. Punkte 3, 6 und 7 stehen weiterhin auf 40x.",
+    "read_values": {
+      "Punkt": 9,
+      "Probe": "P4_S2 laut Nutzerkorrektur",
+      "Härte_HV1": 123,
+      "Haltezeit_s": 5,
+      "Objektiv": "20x",
+      "Messzeit": "25.11.2026 15:00:45",
+      "Maßstab_um": 20,
+      "d1_d2": "numerische Exportwerte fehlen",
+      "Fehlerzeilen": "2/4/5: Objektivangabe ändert sich zwischen Screenshots"
+    },
+    "new_vs_v7": "Die Haltezeit für Punkt 9 ist jetzt sicher mit 5 s belegt. Der Wechsel betrifft das Objektiv, nicht die Prüfkraft.",
+    "certainty": "hoch",
+    "report_action": "Ergebnistabelle ergänzen; engen Eindruckausschnitt mit Maßstab für den Vergleich verwenden."
+  },
+  {
+    "id": "H-034",
+    "reviewed": true,
+    "name": "setup.heic",
+    "observation": "Gesamtaufbau Qness mit Monitor; seitlich ist der Gerätetyp Q10 M lesbar. Auf dem Monitor steht der alte Datensatz 257 HV10 / 5 s / 10x mit dem Eindruck aus H-009/H-010.",
+    "read_values": {
+      "Typ": "Qness Q10 M",
+      "Software": "Qpix Control2",
+      "Angezeigter Datensatz": "257HV10, Punkt1"
+    },
+    "new_vs_v7": "Gerätetyp aus Originalaufnahme lesbar.",
+    "certainty": "hoch",
+    "report_action": "Gerätenamen im Methodentext ergänzen; Bild auf Nutzerwunsch nicht abbilden."
+  },
+  {
+    "id": "H-035",
+    "reviewed": true,
+    "name": "20261125_131114647_iOS.heic",
+    "observation": "Im Unterordner unbrauchbar: anderes Zwick/Roell-Tischgerät mit Kennzeichnung ZWICKY, Stationsschild 9200 und Druckplatte. Kein Beleg, dass dieses Gerät für die Vickers-Prüfung benutzt wurde.",
+    "read_values": {
+      "Gerätebeschriftung": "Zwick/Roell; ZWICKY; 9200"
+    },
+    "new_vs_v7": "Fachfremdes Gerätefoto erkannt.",
+    "certainty": "hoch",
+    "report_action": "Nicht im Härtekapitel verwenden."
+  },
+  {
+    "id": "H-036",
+    "reviewed": true,
+    "name": "20261125_134815850_iOS.heic",
+    "observation": "Im Unterordner unbrauchbar, aber die Aufkleber sind gut lesbar: dieselben Kalibrierbereiche und Kennungen wie H-015. Die Aufnahme ist als Metadatenbeleg brauchbar.",
+    "read_values": {
+      "Kalibrierbereiche": [
+        "HV10",
+        "HV1",
+        "HV0,01"
+      ],
+      "letzte Prüfung laut altem Aufkleber": "26.06.2019",
+      "Kögel-Schein": "24790 / D-K-15009-01-00 / 2019-06",
+      "weiterer gbd-Aufkleber": "L23/0452_01 / 0637 / 2023-03"
+    },
+    "new_vs_v7": "Der Ordner unbrauchbar enthält einen nützlichen Kalibrierbeleg; keine zusätzliche Kalibrierung.",
+    "certainty": "hoch",
+    "report_action": "Als Beleg zitierbar; kein Maschinenfoto im Hauptbericht."
+  },
+  {
+    "id": "H-037",
+    "reviewed": true,
+    "name": "20261125_134817596_iOS.heic",
+    "observation": "Personenaufnahme im Labor ohne sichtbare Proben-, Messwert- oder Geräteinformationen für den Bericht.",
+    "read_values": {},
+    "new_vs_v7": "Kein fachlicher Zusatzbefund.",
+    "certainty": "hoch",
+    "report_action": "Nicht in den Laborbericht aufnehmen."
+  },
+  {
+    "id": "H-038",
+    "reviewed": true,
+    "name": "20261125_134819175_iOS.heic",
+    "observation": "Personenaufnahme im Labor ohne sichtbare Proben-, Messwert- oder Geräteinformationen für den Bericht.",
+    "read_values": {},
+    "new_vs_v7": "Kein fachlicher Zusatzbefund.",
+    "certainty": "hoch",
+    "report_action": "Nicht in den Laborbericht aufnehmen."
+  },
+  {
+    "id": "H-039",
+    "reviewed": true,
+    "name": "50CAD460-D413-4390-B120-699215D029BD.heic",
+    "observation": "Weitere Gesamtansicht des Qness-Härteprüfers mit Prüftisch und Monitor. Sichtbar ist der ältere Datensatz 257 HV10, keine weitere eigene HV1-Messung. Die seitliche Typenaufschrift Q10 M ist klar lesbar.",
+    "read_values": {
+      "Gerät": "Qness Q10 M",
+      "Angezeigter Datensatz": "Punkt1, 257HV10"
+    },
+    "new_vs_v7": "Gerätetyp und Altwert bestätigt; keine neuen Ergebnisse.",
+    "certainty": "hoch",
+    "report_action": "Auf Nutzerwunsch nicht im Bericht abbilden."
+  },
+  {
+    "id": "H-040",
+    "reviewed": true,
+    "name": "7AA99457-3E04-4CBE-B11D-96F66EAE8E19.heic",
+    "observation": "Weitere Gesamtansicht des Qness-Härteprüfers mit Prüftisch und Monitor. Sichtbar ist der ältere Datensatz 257 HV10, keine weitere eigene HV1-Messung. Frontansicht mit Qness-Logo.",
+    "read_values": {
+      "Gerät": "Qness Q10 M",
+      "Angezeigter Datensatz": "Punkt1, 257HV10"
+    },
+    "new_vs_v7": "Gerätetyp und Altwert bestätigt; keine neuen Ergebnisse.",
+    "certainty": "hoch",
+    "report_action": "Auf Nutzerwunsch nicht im Bericht abbilden."
+  },
+  {
+    "id": "H-041",
+    "reviewed": true,
+    "name": "A6DA544E-E434-4964-B0B6-BA718DB2454B.heic",
+    "observation": "Weitere Gesamtansicht des Qness-Härteprüfers mit Prüftisch und Monitor. Sichtbar ist der ältere Datensatz 257 HV10, keine weitere eigene HV1-Messung. Die seitliche Typenaufschrift Q10 M ist klar lesbar.",
+    "read_values": {
+      "Gerät": "Qness Q10 M",
+      "Angezeigter Datensatz": "Punkt1, 257HV10"
+    },
+    "new_vs_v7": "Gerätetyp und Altwert bestätigt; keine neuen Ergebnisse.",
+    "certainty": "hoch",
+    "report_action": "Auf Nutzerwunsch nicht im Bericht abbilden."
+  }
+]

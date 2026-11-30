@@ -1,0 +1,102 @@
+\documentclass[a4paper,12pt,twoside]{scrreprt}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[ngerman]{babel}
+
+
+\sisetup{locale = DE}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}    % Silbentrennung bei Sonderzeichen
+\usepackage{graphicx}       % Bilder einbinden
+\usepackage[ngerman]{babel} % Deutsche Sprachanpassungen
+\usepackage{csquotes}       % When using babel or polyglossia with biblatex, loading csquotes is recommended to ensure that quoted texts are typeset according to the rules of your main language.
+\usepackage{acronym}  % für optionales Abkürzungsverzeichnis
+\usepackage{eurosym}  % z. B. \EUR{12345,68}
+% hyperref wird durch pdfx geladen; Optionen danach setzen.
+\usepackage[bindingoffset=8mm]{geometry}% Bindeverlust von 8mm einbeziehen. Mit dem geometry-Paket können Sie die Ränder auch ganz individuell anpassen.
+\usepackage{caption} % Abbildungslegenden
+\captionsetup{format=hang, justification=raggedright}
+
+\usepackage[a-2b,mathxmp]{pdfx}[2018/12/22]
+
+%% Einstellungen:
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}   % Tiefe der Gliederung im In haltsverzeichnis
+
+
+% Ergänzungen für die bereits geprüften Tabellen, Quellenkennungen und Abbildungen.
+% Dokumentklasse, Schriftgröße, zweiseitiger Satz, Geometrie und Caption-Stil
+% stammen aus der bereitgestellten Originalvorlage.
+\usepackage{array,tabularx,longtable,placeins}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\DeclareRobustCommand{\src}[1]{{\normalfont\footnotesize[#1]}}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=10000
+% Verhindert stark gedehnte Absatzabstände vor ganzseitigen Tabellen/Bildern.
+\raggedbottom
+\hypersetup{linktocpage=true,hidelinks}
+\urlstyle{same}
+
+\begin{document}
+\hypersetup{pageanchor=false}
+\cleardoublepage
+\thispagestyle{empty}
+\begin{titlepage}
+  \begin{flushright}
+  \includegraphics[width=0.4\linewidth]{Wort-Bild-Marke-cmyk}
+  \end{flushright}
+  \vspace{0.5cm}
+  \begin{flushleft}
+  \section*{Laborbericht}
+  \subsection*{Zugversuche an Kunststoffen}
+  \subsection*{Charakterisierung metallischer Proben}
+
+  \vspace{2cm}
+  Fachhochschule Vorarlberg\newline
+  Master Mechatronics
+
+  \vspace{2cm}
+  Betreut von Dr.-Ing. Michael Ackers
+
+  \vspace{4cm}
+  Vorgelegt von\newline
+  Lutz Wellensiek, Konstantin Mantel, Lars Zangrele und Michael Wenzl\\
+  Gruppe 1
+
+  \smallskip
+  {\small Nachnamen und Matrikelnummern noch zu ergänzen}
+
+  \vspace{1cm}
+  Dornbirn, 01.12.2026\\
+  Versuchstermine: 22.10. und 25.11.2026
+  \end{flushleft}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\tableofcontents
+\listoftables
+\listoffigures
+
+\input{sections/01_einleitung.tex}
+\input{sections/02_zug.tex}
+\input{sections/03_haerte.tex}
+\input{sections/04_praeparation.tex}
+\input{sections/05_mikro.tex}
+\input{sections/06_oes.tex}
+\input{sections/07_xrf.tex}
+\input{sections/08_vergleich.tex}
+\input{sections/09_fazit.tex}
+\input{sections/quellen.tex}
+\appendix
+\input{sections/anhang.tex}
+\end{document}

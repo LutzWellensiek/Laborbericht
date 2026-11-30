@@ -1,0 +1,326 @@
+[
+  {
+    "id": "O-001",
+    "reviewed": true,
+    "observation": "Gesamtansicht SPECTRO AMETEK SPECTROMAXx; Funkenstand, Niederhalter, Argonflasche und Fe-Ablage sichtbar.",
+    "read_values": "Gerätebezeichnung SPECTROMAXx, Inventarkennung 8100; UN1006 auf Gasflasche.",
+    "new_vs_v7": "Geräteaufbau und Gasversorgung direkt belegt.",
+    "certainty": "hoch",
+    "report_action": "Aufbau beschreiben; keine Messwerte aus leerer Anzeige ableiten."
+  },
+  {
+    "id": "O-002",
+    "reviewed": true,
+    "observation": "Auswahl aus Schublade mit zahlreichen gekennzeichneten metallischen Vergleichskörpern; keine laufende Messung.",
+    "read_values": "Diverse Werkstoffmarkierungen; keine eindeutige Laufzuordnung.",
+    "new_vs_v7": "Auswahlvorgang dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Kein Messnachweis; Foto nicht im Hauptbericht nötig."
+  },
+  {
+    "id": "O-003",
+    "reviewed": true,
+    "observation": "Nahaufnahme des offenen, leeren Funkenstands mit Messöffnung und hochgeklapptem Niederhalter.",
+    "read_values": "Keine Messparameter.",
+    "new_vs_v7": "Einspannung und lokale Messöffnung sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Messprinzip mit Kontaktfläche erklären."
+  },
+  {
+    "id": "O-004",
+    "reviewed": true,
+    "observation": "Weiterer Blick auf offenen Funkenstand, Reinigungstuch, Werkzeug und Argongasversorgung.",
+    "read_values": "SPECTROMAXx; keine Laufwerte.",
+    "new_vs_v7": "Vorbereitung dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Keine zusätzliche Ergebniszahl."
+  },
+  {
+    "id": "O-005",
+    "reviewed": true,
+    "observation": "Handarbeit am geöffneten Funkenstand, Bereich der Elektrode teilweise verdeckt; Vorbereitung/Reinigung erkennbar, keine Messung.",
+    "read_values": "Keine quantitativ ablesbaren Messwerte.",
+    "new_vs_v7": "Bildfolge belegt Arbeiten an der Elektrode und am Funkenstand.",
+    "certainty": "hoch für sichtbare Handlung; genaue Werkzeugfunktion nicht belegt",
+    "report_action": "Vorbereitung präzisieren; keinen Austausch oder Elektrodenabstand ohne Zusatzbeleg behaupten."
+  },
+  {
+    "id": "O-006",
+    "reviewed": true,
+    "observation": "Freigelegte konische Elektrodenspitze und Halterung nach Abnahme der oberen Funkenstandplatte.",
+    "read_values": "Keine quantitativ ablesbaren Messwerte.",
+    "new_vs_v7": "Bildfolge belegt Arbeiten an der Elektrode und am Funkenstand.",
+    "certainty": "hoch für sichtbare Handlung; genaue Werkzeugfunktion nicht belegt",
+    "report_action": "Vorbereitung präzisieren; keinen Austausch oder Elektrodenabstand ohne Zusatzbeleg behaupten."
+  },
+  {
+    "id": "O-007",
+    "reviewed": true,
+    "observation": "Freigelegte Elektrodenbaugruppe, abgenommene Deckplatte liegt rechts; Werkzeug zur Einstellung in Benutzung.",
+    "read_values": "Keine quantitativ ablesbaren Messwerte.",
+    "new_vs_v7": "Bildfolge belegt Arbeiten an der Elektrode und am Funkenstand.",
+    "certainty": "hoch für sichtbare Handlung; genaue Werkzeugfunktion nicht belegt",
+    "report_action": "Vorbereitung präzisieren; keinen Austausch oder Elektrodenabstand ohne Zusatzbeleg behaupten."
+  },
+  {
+    "id": "O-008",
+    "reviewed": true,
+    "observation": "Deckplatte wieder eingesetzt; zylindrischer Aufsatz wird an der Messöffnung gehandhabt, keine numerische Einstellgröße ablesbar.",
+    "read_values": "Keine quantitativ ablesbaren Messwerte.",
+    "new_vs_v7": "Bildfolge belegt Arbeiten an der Elektrode und am Funkenstand.",
+    "certainty": "hoch für sichtbare Handlung; genaue Werkzeugfunktion nicht belegt",
+    "report_action": "Vorbereitung präzisieren; keinen Austausch oder Elektrodenabstand ohne Zusatzbeleg behaupten."
+  },
+  {
+    "id": "O-009",
+    "reviewed": true,
+    "observation": "Nahaufnahme zylindrischer Stahlkörper mit roter Beschriftung 1.7225; bearbeitete Stirnfläche und weitere punktierte Markierungen sichtbar.",
+    "read_values": "Werkstoffnummer 1.7225.",
+    "new_vs_v7": "Vergleichskörper unmittelbar vor Messung dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "In Ablauf bzw. Qualitätsbewertung aufnehmen."
+  },
+  {
+    "id": "O-010",
+    "reviewed": true,
+    "observation": "Derselbe zylindrische Körper liegt unter Niederhalter auf der Funkenöffnung, Starttaster wird gezeigt.",
+    "read_values": "Keine Konzentrationen.",
+    "new_vs_v7": "Stahlkörper mit Funkenstand gekoppelt.",
+    "certainty": "hoch",
+    "report_action": "In Ablauf bzw. Qualitätsbewertung aufnehmen."
+  },
+  {
+    "id": "O-011",
+    "reviewed": true,
+    "observation": "Referenzüberwachung meldet: Mindestens eine Referenzintensität ist außerhalb der Grenzen. Hintergrund zeigt weitere farbig markierte Grenzwerte; zu diesem Bild keine belastbare Proben-ID.",
+    "read_values": "Fe >6,60%; Warnung.",
+    "new_vs_v7": "Warnzustand nicht als erfolgreiche Referenzmessung werten.",
+    "certainty": "hoch",
+    "report_action": "In Ablauf bzw. Qualitätsbewertung aufnehmen."
+  },
+  {
+    "id": "O-012",
+    "reviewed": true,
+    "observation": "Spüldialog der Software, Fortschrittsbalken erst kurz gefüllt; Proben-ID-Feld leer.",
+    "read_values": "Spülen für 3,3 Minuten; Spark Analyzer Pro Max 161309 im Titel angeschnitten.",
+    "new_vs_v7": "Konkrete angezeigte Spülzeit ergänzt; Abschluss nicht belegt.",
+    "certainty": "hoch",
+    "report_action": "In Ablauf bzw. Qualitätsbewertung aufnehmen."
+  },
+  {
+    "id": "O-013",
+    "reviewed": true,
+    "observation": "Nahaufnahme SPECTRO/AMETEK-Gerätegehäuse und Inventaretikett.",
+    "read_values": "Inventar 8100.",
+    "new_vs_v7": "Gerätekennung bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Keine zusätzliche Ergebniszahl."
+  },
+  {
+    "id": "O-014",
+    "reviewed": true,
+    "observation": "Große Mutter mit seitlicher äußerer Fläche über der Funkenöffnung, unter Niederhalter eingespannt; zuvor bearbeitete Oberfläche und ältere Brennstelle sichtbar.",
+    "read_values": "Keine Messwerte.",
+    "new_vs_v7": "Probenlage und Vorbenutzung dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Auflagefläche und Oberflächenzustand im OES-Ablauf beschreiben."
+  },
+  {
+    "id": "O-015",
+    "reviewed": true,
+    "observation": "Software-Gerätestatus mit Schnittbild und Meldung zum geöffneten Niederhalter.",
+    "read_values": "Spark Analyzer Pro Max – 161309; Meldung: Der Niederhalter ist oben! Bitte schließen Sie den Niederhalter. Statusleiste Fe-Programm, FHV Vorarlberg, Quantitative Analyse.",
+    "new_vs_v7": "Fe-Betrieb und geräteeigene Verriegelungsmeldung dokumentiert.",
+    "certainty": "hoch; genaue Programmkennung am Original zu prüfen",
+    "report_action": "Fe-Matrixwechsel bestätigen, Statusmeldung nicht als Messergebnis verwenden."
+  },
+  {
+    "id": "O-016",
+    "reviewed": true,
+    "observation": "Große Mutter in Nahaufnahme mit geradlinigen Schleifriefen und zwei kreisförmigen Funkenstellen auf benachbarten Außenflächen.",
+    "read_values": "Keine Skala.",
+    "new_vs_v7": "Lokaler Materialabtrag und bearbeitete Flächen direkt sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Oberflächenvorbereitung und lokale Schädigung illustrieren; nicht zwei neue Einzelmessungen behaupten."
+  },
+  {
+    "id": "O-017",
+    "reviewed": true,
+    "observation": "Hantieren mit zylindrischem Aufsatz am Funkenstand; Probe und Kontaktfläche sind durch Hände weitgehend verdeckt.",
+    "read_values": "Keine Messwerte.",
+    "new_vs_v7": "Vorbereitung einer Abdeckung/Probenaufnahme; genaue Funktion allein nicht erkennbar.",
+    "certainty": "mittel",
+    "report_action": "Mit O-032 vergleichen, nicht aus diesem Bild allein identifizieren."
+  },
+  {
+    "id": "O-018",
+    "reviewed": true,
+    "observation": "Gelber zylindrischer Cu-Legierungskörper mit gravierter Oberseite unter Niederhalter; Cu-Ablageschale daneben.",
+    "read_values": "Kennzeichnung in Nahaufnahme O-025 prüfen.",
+    "new_vs_v7": "Cu-Körper tatsächlich am Funkenstand dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Gemessenen Cu-Körper getrennt von der ungesicherten Dateibenennung CU_p4_s3 behandeln."
+  },
+  {
+    "id": "O-019",
+    "reviewed": true,
+    "observation": "Ungebetteter gelber Metallzylinder mit geschliffener Stirnfläche neben Beutel, grün eindeutig mit P4_S3 beschriftet; Foto 16:25:46.",
+    "read_values": "P4_S3 (an nativer Nahaufnahme bestätigt).",
+    "new_vs_v7": "Zusätzlicher Probenzuordnungshinweis zum Dateinamen CU_p4_s3.pdf; Körper noch ohne erkennbare Brennstelle auf der sichtbaren Seite.",
+    "certainty": "hoch für Beschriftung und räumliche Nähe; keine lückenlose Zuordnung eines einzelnen Auswertezeilenlaufs",
+    "report_action": "Cu2 als mit P4_S3 bezeichneten Lauf diskutieren; Diskrepanz zu XRF/Zertifikat offen auswerten."
+  },
+  {
+    "id": "O-021",
+    "reviewed": true,
+    "observation": "Geöffneter Funkenstand mit zentraler konischer Elektrodenspitze, Montagebohrungen und Warnaufkleber.",
+    "read_values": "Keine Einstellmaße.",
+    "new_vs_v7": "Elektrodenform und Zugänglichkeit gut sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Vorbereitung mit Notiz über gereinigte Wolframelektrode verknüpfen."
+  },
+  {
+    "id": "O-023",
+    "reviewed": true,
+    "observation": "Natives Cu-Screenshot mit einem Einzelwertsatz und identischem Softwaremittel; Werkstoffsuche schlägt 2.0410/CuZn44Pb2 vor.",
+    "read_values": "Cu55,98%; Zn40,46%; Pb2,91%; interne Pb-Grenzen1,000–2,50%, Pb rot markiert; alle29Elementwerte wie O-020.",
+    "new_vs_v7": "Werkstoffvorschlag ist sichtbar außerhalb eigener Pb-Grenze, keine gesicherte Werkstoffidentifikation.",
+    "certainty": "hoch",
+    "report_action": "Vollständige Elementtabelle setzen; Suchvorschlag samt Widerspruch diskutieren."
+  },
+  {
+    "id": "O-025",
+    "reviewed": true,
+    "observation": "Nahaufnahme des tatsächlich eingespannten Cu-Legierungskörpers mit Punktgravur.",
+    "read_values": "2.0401.",
+    "new_vs_v7": "Kennzeichnung2.0401 unabhängig von Dateiname direkt lesbar; nicht identisch mit Softwarevorschlag2.0410.",
+    "certainty": "hoch",
+    "report_action": "Beschriftung und Softwarevorschlag ausdrücklich unterscheiden."
+  },
+  {
+    "id": "O-026",
+    "reviewed": true,
+    "observation": "Natives Fe-Screenshot enthält Zeile1 Stahlkörper und hinzugekommene Zeile2 dicke Mutter, unten Softwaremittelwert.",
+    "read_values": "Zeile2 C0,298%; Mn0,663%; Cr0,035%; Mo0,0035%; Fe98,72%. Methode Fe-01+N. Alle34Elementwerte im PDF O-031.",
+    "new_vs_v7": "Einzelwertzuordnung anhand stufenweiser Screenshots abgesichert.",
+    "certainty": "hoch",
+    "report_action": "Keinen Mittelwert über unterschiedliche Proben verwenden."
+  },
+  {
+    "id": "O-027",
+    "reviewed": true,
+    "observation": "Natives Fe-Screenshot mit erster Messung des als1.7225 bezeichneten Körpers, kein weiterer Probenlauf enthalten.",
+    "read_values": "C0,372%; Cr0,968%; Mo0,193%; Mn0,757%; Fe97,25%; Programm Fe-01+N. Alle34Elementwerte wie O-031Zeile1.",
+    "new_vs_v7": "Zeile1 unabhängig verifiziert.",
+    "certainty": "hoch",
+    "report_action": "Als Einzelmessung vergleichen, nicht Kalibrierung behaupten."
+  },
+  {
+    "id": "O-028",
+    "reviewed": true,
+    "observation": "Unterseite der abgenommenen Funkenstandplatte, umlaufende grüne Dichtung und geführter Kanal um die Messöffnung gut sichtbar.",
+    "read_values": "Keine Parameter oder Abmessungen.",
+    "new_vs_v7": "Dichtflächen der Argonatmosphäre erkennbar.",
+    "certainty": "hoch",
+    "report_action": "Reinigung und Wiederzusammenbau des Funkenstands im Ablauf ergänzen."
+  },
+  {
+    "id": "O-030",
+    "reviewed": true,
+    "observation": "Natives Fe-Screenshot mit drei unterschiedlichen Probenzeilen, dritter Lauf kleine Mutter; Softwaremittelwert und Werkstoffsuchliste C25/S690QL/C35.",
+    "read_values": "Zeile3 C0,181%; Mn0,779%; Cr0,0083%; Mo0,0031%; Zn>0,045% rot; Fe98,78%. Suchvergleich nutzt C0,284%=Softwaremittel.",
+    "new_vs_v7": "Offensichtliche Mischmittelwert-Fehlinterpretation lässt sich vermeiden; Zn-Obergrenze sichtbar.",
+    "certainty": "hoch",
+    "report_action": "C25/S690QL/C35 nicht als Probenidentifikation übernehmen; >Zeichen erhalten."
+  },
+  {
+    "id": "O-032",
+    "reviewed": true,
+    "observation": "Zylindrische Glocke/Abdeckung am Funkenstand; Niederhalter drückt oben auf, Probe selbst vollständig verdeckt. Dateiname nennt Mutter unter Glocke.",
+    "read_values": "Keine Maße oder Parameter.",
+    "new_vs_v7": "Sonderaufnahme für Mutter dokumentiert.",
+    "certainty": "hoch für Aufbau; Zuordnung über Dateiname",
+    "report_action": "Abgedeckte Probenaufnahme erwähnen, keine Abdichtqualität quantifizieren."
+  },
+  {
+    "id": "O-033",
+    "reviewed": true,
+    "observation": "Elektrodenbaugruppe ausgebaut; Metallstab mit Spitze in Hand, weißer Isolator und freigelegte Öffnung im Funkenstand.",
+    "read_values": "Keine numerischen Parameter.",
+    "new_vs_v7": "Ausbau ist sichtbar; Austausch gegen ein anderes Teil nicht beweisbar.",
+    "certainty": "hoch",
+    "report_action": "Ausbau/Reinigung/Wiedereinsetzen dokumentieren; Dateiname Austausch nicht als Neuteilnachweis lesen."
+  },
+  {
+    "id": "O-034",
+    "reviewed": true,
+    "observation": "Cu-Programm aktiv, Spüldialog mit laufendem Fortschrittsbalken. Seitenmonitor zeigt separate Zn-Schichtdickenanzeige ohne identifizierte Probe.",
+    "read_values": "Spüldialog: Das Gerät wird gespült für97Sekunden. Methode Cu-01+. Seitenmonitor Zn1(µm)7,947 und6,908, Zuordnung offen.",
+    "new_vs_v7": "Spülen vor Cu-Messung direkt belegt; pauschale Behauptung alle Läufe ohneSpülen wäre falsch.",
+    "certainty": "hoch für Anzeige; Spülabschluss nicht belegt",
+    "report_action": "3,3min- und97s-Anzeigen als Momentaufnahmen nennen, nicht addieren. Seitenmonitorwerte mangels Probenbezug nur im Audit."
+  },
+  {
+    "id": "O-035",
+    "reviewed": true,
+    "observation": "Verpackung eines TAZ-Referenzkörpers mit Werkstoffbezeichnung und Zertifikatcode.",
+    "read_values": "TAZ-002a; 42CrMo4; 1.7225; Stange A3.",
+    "new_vs_v7": "Auch als unbrauchbar abgelegt ist die Materialkennzeichnung lesbar; fotografierter Körper unterscheidet sich vom tatsächlich gezeigten rot beschrifteten Körper O-009.",
+    "certainty": "hoch",
+    "report_action": "Gemäß Erläuterung nicht als benutzte Referenz zählen. Keine Zertifikatswerte aus unzugänglichem QR-Code erfinden."
+  },
+  {
+    "id": "O-036",
+    "reviewed": true,
+    "observation": "TAZ-Referenzkörper noch in Verpackung, gravierte Kennzeichnung lesbar.",
+    "read_values": "TAZ-002a; 42CrMo4; 1.7225; Stange A3.",
+    "new_vs_v7": "Auch als unbrauchbar abgelegt ist die Materialkennzeichnung lesbar; fotografierter Körper unterscheidet sich vom tatsächlich gezeigten rot beschrifteten Körper O-009.",
+    "certainty": "hoch",
+    "report_action": "Gemäß Erläuterung nicht als benutzte Referenz zählen. Keine Zertifikatswerte aus unzugänglichem QR-Code erfinden."
+  },
+  {
+    "id": "O-022",
+    "reviewed": true,
+    "observation": "Begleitnotiz nennt aus Zeitgründen ohne Spülen sowie noch vorhandene Folie als Verfälschung.",
+    "read_values": "Keine genaue Proben-/Laufnummer.",
+    "new_vs_v7": "Qualitätshinweise bleiben relevant, lassen sich aber keinem Einzelwert eindeutig zuweisen.",
+    "certainty": "hoch für Notizinhalt; Zuordnung offen",
+    "report_action": "Mit fotografierten Spülvorgängen differenzieren; kein pauschales ohneSpülen für alle Läufe."
+  },
+  {
+    "id": "O-029",
+    "reviewed": true,
+    "observation": "Begleitnotiz nennt gereinigte Wolframspitze; Mutter1 war schon geschliffen und einmal befunkt.",
+    "read_values": "Wolfram; eine vorangegangene Funkenstelle.",
+    "new_vs_v7": "Vorbereitung und Vorbenutzung konkretisiert.",
+    "certainty": "hoch",
+    "report_action": "Direkt neutral als Versuchsablauf formulieren."
+  },
+  {
+    "id": "O-020",
+    "reviewed": true,
+    "observation": "Einseitiger Cu-Prüfbericht vollständig textlich und visuell geprüft, ein Einzelwertsatz29Elemente.",
+    "read_values": "Cu-01+;25.11.2026 16:24:43;Cu55,98/Zn40,46/Pb2,91%;alle Werte in oes_data.json.",
+    "new_vs_v7": "Vollständige Primärdatentabelle als editierbarer Tabellensatz.",
+    "certainty": "hoch",
+    "report_action": "Cu1 einzeln darstellen; keine zusätzliche Referenzmessung durch Screenshotduplikat zählen."
+  },
+  {
+    "id": "O-024",
+    "reviewed": true,
+    "observation": "Einseitiger Cu-Prüfbericht mit demselben ersten und einem zweiten Einzelwertsatz,29Elemente; Dateiname CU_p4_s3.pdf.",
+    "read_values": "Cu-01+;Kopf25.11.2026 16:24:43;Zeile2 Cu55,79/Zn40,38/Pb3,17%.",
+    "new_vs_v7": "Zwei getrennte Läufe, leer gelasseneProben-ID; Mittelwert nicht als S3-Ergebnis verwenden.",
+    "certainty": "hoch für Werte; Zuordnung siehe O-019",
+    "report_action": "Cu2 getrennt, Herkunft und Widerspruch besprechen."
+  },
+  {
+    "id": "O-031",
+    "reviewed": true,
+    "observation": "Einseitiger Fe-Prüfbericht vollständig geprüft; drei Einzelwertsätze und Softwaremittel,34Elemente.",
+    "read_values": "Fe-01+N;Kopf25.11.2026 16:02:35;alleWerte in oes_data.json.",
+    "new_vs_v7": "Vollständige Elementtabelle und chronologischeZuordnung anhand Screenshots möglich.",
+    "certainty": "hoch",
+    "report_action": "Die drei Einzelwertsätze ohne unzulässigeProbenmittelung übernehmen."
+  }
+]

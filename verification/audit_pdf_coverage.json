@@ -1,0 +1,1780 @@
+{
+  "pdf": "Bildpruefung_V8.pdf",
+  "pages": 45,
+  "archive_entries": 250,
+  "images": 227,
+  "image_thumbnails": 227,
+  "non_image_entries": 23,
+  "slide_entries": 11,
+  "missing_ids": [],
+  "missing_slides": [],
+  "missing_slide_values": [],
+  "section_pages": {
+    "01_Zugversuch": 2,
+    "02_Haerte": 11,
+    "03_Lichtmikroskopie": 18,
+    "04_OES": 25,
+    "05_XRF": 31,
+    "07_Zusatzversuche": 37,
+    "xrf_slides": 42,
+    "v6_comments": 45
+  },
+  "entries": [
+    {
+      "id": "Z-001",
+      "page": 2,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-002",
+      "page": 2,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-003",
+      "page": 2,
+      "height_pt": 114.05,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-004",
+      "page": 2,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-005",
+      "page": 2,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-006",
+      "page": 2,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-007",
+      "page": 3,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-008",
+      "page": 3,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-009",
+      "page": 3,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-010",
+      "page": 3,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-011",
+      "page": 3,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-012",
+      "page": 3,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-013",
+      "page": 3,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-014",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-015",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-016",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-017",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-018",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-019",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-020",
+      "page": 4,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-021",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-022",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-023",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-024",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-025",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-026",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-027",
+      "page": 5,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-028",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-029",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-030",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-031",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-032",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-033",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-034",
+      "page": 6,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-035",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-036",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-037",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-038",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-039",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-040",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-041",
+      "page": 7,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-042",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-043",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-044",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-045",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-046",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-047",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-048",
+      "page": 8,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-049",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-050",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-051",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-052",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "Z-053",
+      "page": 9,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-054",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-055",
+      "page": 9,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-056",
+      "page": 10,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-057",
+      "page": 10,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-058",
+      "page": 10,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-059",
+      "page": 10,
+      "height_pt": 111.7,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "Z-060",
+      "page": 10,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "Z-061",
+      "page": 10,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "Z-062",
+      "page": 10,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "H-001",
+      "page": 11,
+      "height_pt": 145.45,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-002",
+      "page": 11,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-003",
+      "page": 11,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-004",
+      "page": 11,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-005",
+      "page": 11,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-006",
+      "page": 11,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-007",
+      "page": 12,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-008",
+      "page": 12,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "H-009",
+      "page": 12,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-010",
+      "page": 12,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-011",
+      "page": 12,
+      "height_pt": 115.3,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "H-012",
+      "page": 12,
+      "height_pt": 165.55,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-013",
+      "page": 13,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-014",
+      "page": 13,
+      "height_pt": 135.4,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-015",
+      "page": 13,
+      "height_pt": 135.4,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-016",
+      "page": 13,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-017",
+      "page": 13,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-018",
+      "page": 13,
+      "height_pt": 155.5,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "H-019",
+      "page": 14,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-020",
+      "page": 14,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-021",
+      "page": 14,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-022",
+      "page": 14,
+      "height_pt": 135.4,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-023",
+      "page": 14,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "H-024",
+      "page": 14,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "H-025",
+      "page": 15,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-026",
+      "page": 15,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-027",
+      "page": 15,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-028",
+      "page": 15,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-029",
+      "page": 15,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-030",
+      "page": 15,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-031",
+      "page": 15,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-032",
+      "page": 16,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-033",
+      "page": 16,
+      "height_pt": 145.45,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-034",
+      "page": 16,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-035",
+      "page": 16,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-036",
+      "page": 16,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-037",
+      "page": 16,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-038",
+      "page": 17,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-039",
+      "page": 17,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-040",
+      "page": 17,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "H-041",
+      "page": 17,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-001",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-002",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-003",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-004",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-005",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-006",
+      "page": 18,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-007",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-008",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-009",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-010",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-011",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-012",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-013",
+      "page": 19,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-014",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-015",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-016",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-017",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-018",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-019",
+      "page": 20,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-020",
+      "page": 20,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-021",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-022",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-023",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-024",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "M-025",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-026",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "M-027",
+      "page": 21,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-028",
+      "page": 22,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-029",
+      "page": 22,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-030",
+      "page": 22,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-031",
+      "page": 22,
+      "height_pt": 135.4,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-032",
+      "page": 22,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-033",
+      "page": 22,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-034",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-035",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-036",
+      "page": 23,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-037",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-038",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-039",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-040",
+      "page": 23,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-041",
+      "page": 24,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "M-042",
+      "page": 24,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "O-001",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-002",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-003",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-004",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-005",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-006",
+      "page": 25,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-007",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-008",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-009",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-010",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-011",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-012",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-013",
+      "page": 26,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-014",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-015",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-016",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-017",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-018",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-019",
+      "page": 27,
+      "height_pt": 114.05,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-020",
+      "page": 27,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "O-021",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-022",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "O-023",
+      "page": 28,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-024",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "O-025",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-026",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-027",
+      "page": 28,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-028",
+      "page": 29,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-029",
+      "page": 29,
+      "height_pt": 102.9,
+      "has_thumbnail": false,
+      "is_image": false
+    },
+    {
+      "id": "O-030",
+      "page": 29,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-031",
+      "page": 29,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "O-032",
+      "page": 29,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-033",
+      "page": 29,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-034",
+      "page": 29,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-035",
+      "page": 30,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "O-036",
+      "page": 30,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-001",
+      "page": 31,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-002",
+      "page": 31,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-003",
+      "page": 31,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-004",
+      "page": 31,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-005",
+      "page": 31,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-006",
+      "page": 31,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-007",
+      "page": 32,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-008",
+      "page": 32,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-009",
+      "page": 32,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-010",
+      "page": 32,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-011",
+      "page": 32,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-012",
+      "page": 32,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-013",
+      "page": 32,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-014",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-015",
+      "page": 33,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-016",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-017",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-018",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-019",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-020",
+      "page": 33,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-021",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-022",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-023",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-024",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-025",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-026",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-027",
+      "page": 34,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-028",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-029",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-030",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-031",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-032",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-033",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-034",
+      "page": 35,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-035",
+      "page": 36,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-036",
+      "page": 36,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "X-037",
+      "page": 36,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": false
+    },
+    {
+      "id": "P-001",
+      "page": 37,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-002",
+      "page": 37,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-003",
+      "page": 37,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-004",
+      "page": 37,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-005",
+      "page": 37,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-006",
+      "page": 37,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-007",
+      "page": 38,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-008",
+      "page": 38,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-009",
+      "page": 38,
+      "height_pt": 125.35,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-010",
+      "page": 38,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-011",
+      "page": 38,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-012",
+      "page": 38,
+      "height_pt": 134.15,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-013",
+      "page": 39,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-014",
+      "page": 39,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-015",
+      "page": 39,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-016",
+      "page": 39,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-017",
+      "page": 39,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-018",
+      "page": 39,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-019",
+      "page": 39,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-020",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-021",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-022",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-023",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-024",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-025",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-026",
+      "page": 40,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-027",
+      "page": 41,
+      "height_pt": 115.3,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-028",
+      "page": 41,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-029",
+      "page": 41,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-030",
+      "page": 41,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-031",
+      "page": 41,
+      "height_pt": 102.9,
+      "has_thumbnail": true,
+      "is_image": true
+    },
+    {
+      "id": "P-032",
+      "page": 41,
+      "height_pt": 105.25,
+      "has_thumbnail": true,
+      "is_image": true
+    }
+  ],
+  "v6_content_comments": 11,
+  "v6_annotation_objects": 12,
+  "final_value_checks": {
+    "F07_mq": 0.6,
+    "F10_Mn_percent": "0,05"
+  }
+}

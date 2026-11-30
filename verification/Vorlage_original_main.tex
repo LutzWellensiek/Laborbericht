@@ -1,0 +1,769 @@
+\documentclass[a4paper,12pt,twoside]{scrreprt}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[ngerman]{babel}
+
+
+\sisetup{locale = DE}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}    % Silbentrennung bei Sonderzeichen
+\usepackage{graphicx}       % Bilder einbinden
+\usepackage[ngerman]{babel} % Deutsche Sprachanpassungen
+\usepackage{csquotes}       % When using babel or polyglossia with biblatex, loading csquotes is recommended to ensure that quoted texts are typeset according to the rules of your main language.
+\usepackage{acronym}  % für optionales Abkürzungsverzeichnis
+\usepackage{eurosym}  % z. B. \EUR{12345,68}
+\usepackage[linktocpage=true]{hyperref} % Links z. B. \href{https://www.wikibooks.org}{Wikibooks home}
+\usepackage[bindingoffset=8mm]{geometry}% Bindeverlust von 8mm einbeziehen. Mit dem geometry-Paket können Sie die Ränder auch ganz individuell anpassen.
+\usepackage{caption} % Abbildungslegenden
+\captionsetup{format=hang, justification=raggedright}
+
+\usepackage[a-2b,mathxmp]{pdfx}[2018/12/22]
+
+%% Einstellungen:
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}   % Tiefe der Gliederung im In haltsverzeichnis
+
+\begin{document}
+
+% Titelblatt:
+% \newpage\mbox{}\newpage
+\cleardoublepage   % force output to a right page
+\thispagestyle{empty}
+\begin{titlepage}
+  \begin{flushright}
+  \includegraphics[width=0.4\linewidth]{Wort-Bild-Marke-cmyk}  % https://www.fhv.at/fh/presse/logo-bildmaterial
+  \end{flushright}
+  \vspace{0.5cm}
+  \begin{flushleft}
+  \section*{Laborbericht}
+  \subsection*{Pulveranalyse von Strahl-Korund}
+  \subsection*{Werkstoffcharakterisierung – AlSi10Mg}
+
+  \vspace{2cm}
+  Fachhochschule Vorarlberg\newline
+  Master Mechatronics
+
+  \vspace{2cm}
+	Betreut von Dr.-Ing. Michael Ackers
+
+  \vspace{4cm}
+
+  Vorgelegt von\newline
+  Florian XXXX\\
+  Robin XXXX
+  
+  \vspace{1cm}
+  
+  Dornbirn, 11.11.2026
+  \date{\today}
+  
+  \end{flushleft}
+\end{titlepage}
+
+% Inhaltsverzeichnis
+\tableofcontents
+
+% Tabellenverzeichnis
+\listoftables
+
+% Abbildungsverzeichnis
+\listoffigures
+
+\part{Pulvercharakterisierung – Strahlkorund}
+\chapter{Einleitung}
+
+Die physikalische Charakterisierung von Pulvern stellt einen zentralen Bestandteil zahlreicher industrieller und wissenschaftlicher Anwendungen dar. Insbesondere in der pharmazeutischen, chemischen sowie lebensmitteltechnischen Verfahrenstechnik beeinflussen die Eigenschaften von Schüttgütern maßgeblich deren Verarbeitbarkeit, Lagerfähigkeit und Dosiergenauigkeit.
+
+Ziel des vorliegenden Versuchs war die Analyse von Korund als Strahlmittel hinsichtlich seiner Schüttdichte, Rütteldichte, Korngrößenverteilung sowie Fließeigenschaften.
+
+
+\chapter{Theoretische Grundlagen}
+
+\section{Schüttdichte}
+
+\begin{equation}
+\rho_{\text{Schütt}} = \frac{m}{V_{\text{Schütt}}}
+\end{equation}
+
+\section{Rütteldichte}
+
+\begin{equation}
+\rho_{\text{Rüttel}} = \frac{m}{V_{\text{Rüttel}}}
+\end{equation}
+
+\section{Fließeigenschaften}
+
+\begin{equation}
+H = \frac{\rho_{\text{Rüttel}}}{\rho_{\text{Schütt}}}
+\end{equation}
+
+\begin{equation}
+C = \frac{\rho_{\text{Rüttel}} - \rho_{\text{Schütt}}}{\rho_{\text{Rüttel}}} \cdot 100
+\end{equation}
+
+\chapter{Materialien und Methoden}
+
+Die verwendeten Materialien sind in Abbildung~\ref{fig:material} dargestellt.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{Material.jpeg}
+\caption{Materialkiste mit allen für den Versuch benötigten Geräten und Hilfsmitteln}
+\label{fig:material}
+\end{figure}
+
+\chapter{Durchführung}
+
+\section{Probenahme und Probenvorbereitung} Die Entnahme der Pulverprobe erfolgt manuell aus einem Behälter wobei ca. 200 ml des Pulvers in einen verschließbaren Behälter abgefüllt wurden. Idealerweise soll eine Probenentnahme mittels einem sogenannten Keystone-Sampler durchgeführt werden, um eine möglichst homogene Probe zu erhalten. Im vorliegenden Fall steht dieser jedoch nicht zur verfügung, dies wird bei der Auswertung berücksichtigt.
+
+\section{Bestimmung der Schüttdichte} 
+Das Pulver wird vorsichtig unter einwirkung des Eigengewichts in einen Messzylinder eingefüllt (siehe Abbildung~\ref{fig:einfuellen}). Dabei wird darauf geachtet, jegliche Verdichtung durch Klopfen oder Schütteln zu vermeiden. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{Einfüllen.jpeg}
+\caption{Einfüllen des Pulvers in den Messzylinder}
+\label{fig:einfuellen}
+\end{figure}
+
+\begin{equation}
+V_{\text{Schütt}} = \SI{100}{\milli\liter}
+\end{equation}
+
+\section{Umgebungsbedingungen}
+
+Die Umgebungsbedingungen können die Messwerte deutlich beeinflussen. Zentrale Parameter stellen hierbei die Raumtemperatur und Luftfeuchte dar: diese beeinflussen Eigenschaften des Feststoffs selbst als auch die Wechselwirkungen zwischen den Partikeln. Insbesondere können temperaturabhängige Effekte wie thermische Ausdehnung, Änderungen der Luftdichte sowie variierende Adhäsionskräfte zwischen den Partikeln auftreten. Die Luftfeuchte wirkt sich auf die Kohäsionskräfte zwischen den Partikeln aus und beeinflusst somit das Fließverhalten.
+
+Für reproduzierbare Versuchsergebnisse wird daher die Luftemperatur und die Luftfeuchte direkt vor der Versuchsdurchführung gemessen und dokumentiert.
+Die Durchführung der Temperaturmessung ist in Abbildung~\ref{fig:temp} dargestellt.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{Temperatur.jpeg}
+\caption{Erfassung der Raumtemperatur zur Kontrolle der Umgebungsbedingungen während des Versuchs}
+\label{fig:temp}
+\end{figure}
+
+Die Berücksichtigung der Umgebungsbedingungen ist insbesondere im Hinblick auf die Vergleichbarkeit der Ergebnisse von Bedeutung, da Abweichungen in Temperatur und Luftfeuchtigkeit zu veränderten Messergebnissen führen können. Dies gilt vor allem für fein dispers verteilte Pulver, bei denen intermolekulare Kräfte und elektrostatische Effekte eine entscheidende Rolle spielen.
+
+Im Rahmen der Auswertung wird davon ausgegangen, dass die während des Versuchs vorherrschenden Umgebungsbedingungen hinreichend konstant sind, sodass der Einfluss der Änderungsrate auf die Messergebnisse als gering angesehen werden kann. Dennoch stellen sie eine potenzielle Unsicherheitsquelle dar und sind daher bei der Interpretation der Ergebnisse zu berücksichtigen.
+
+\section{Bestimmung der Rütteldichte} 
+Zur bestimmung der Rütteldichte wird der Messzylinder 20 mal aus gleicher höhe mit gleichem Kraftaufwand auf eine unnachgiebige Unterlage geschlagen. Die Änderung des Volumens wir dabei an der Skala auf dem Messzylinder abgelesen.
+Dieser Versuch wird dreimal wiederholt und der Mittelwert des Volumens nach den Klopfvorgängen zur bestimmung er Rütteldichte herangezogen.
+
+\begin{equation}
+V_{\text{Rüttel}} = \SI{88}{\milli\liter}
+\end{equation}
+
+\section{Massenbestimmung}
+
+Die Probenmasse stellt für alle nachfolgenden Analysen die Basis dar. Die Bestimmung dieser Probenmasse erfolgt mittels einer  Feinwagen welche über eine Auflösung von 0.01 g verfügt.
+Zur Sicherstellung von kontrollierten und wiederholbaren Messergebnissen wird die Waage zunächst mittels einem Zertifizierten und Bekannten Gewicht, welches als Normal dient, kalibriert.
+
+Die Überprüfung der Waage ist in Abbildung~\ref{fig:waagecheck} dargestellt.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{Waage.jpeg}
+\caption{Überprüfung der Analysenwaage mithilfe eines zertifizierten Normgewichts zur Kontrolle der Messgenauigkeit}
+\label{fig:waagecheck}
+\end{figure}
+
+Im Anschluss an die Kalibrierung wird die eigentliche Wägung der Pulverprobe durchgeführt. Dabei wird das Pulver vorsichtig in ein geeignetes Wägegefäß überführt. Besondere Sorgfalt wurde darauf verwendet, Materialverluste zu vermeiden, da bereits geringe Mengenverluste zu signifikanten relativen Fehlern in der späteren Dichteberechnung führen können.
+
+Darüber hinaus müssen mögliche Störeinflüsse während der Messung minimiert werden. Insbesondere wird darauf geachtet, dass keine Luftströmungen, Temperaturschwankungen oder mechanischen Erschütterungen auf die Waage einwirkten, da diese die Messstabilität und damit die Genauigkeit der Messung beeinträchtigen können.
+
+Die Durchführung der Wägung ist in Abbildung~\ref{fig:wiegung} dargestellt.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{Waage_Einfüllen.jpeg}
+\caption{Bestimmung der Probenmasse durch vorsichtiges Einbringen des Pulvers in das Wägegefäß auf der Analysenwaage}
+\label{fig:wiegung}
+\end{figure}
+
+Die gemessene Masse stellt eine zentrale Eingangsgröße für die Berechnung der Schütt- und Rütteldichte dar und geht direkt in die entsprechenden Gleichungen ein. Eine hohe genauigkeit der Massenbestimmung ist daher entscheidend für die Qualität der Auswertung.
+
+\begin{equation}
+m = 176,35 \si{\gram}
+\end{equation}
+
+Abschließend ist anzumerken, dass die Unsicherheit der Massenbestimmung sowohl durch die Gerätegenauigkeit der Waage als auch durch stochastische Effekte wie Handhabungsverluste bestimmt wird. Diese Unsicherheiten muss bei der späteren Interpretation der Ergebnisse berücksichtigt werden.
+\section{Siebanalyse}
+
+Zur Bestimmung der Korngrößenverteilung wird eine Siebanalyse gemäß DIN ISO 3310-1 durchgeführt. Hierzu wird die Pulverprobe in einen Siebsatz eingebracht, der aus fünf Sieben mit verschiedenen Maschenweiten sowie einem Auffangbehälter für die Feinfraktion bestand.
+
+Die Siebung erfolgt mittels einer mechanischen Rüttelanlage über eine Dauer von \SI{2}{\minute}. Durch die mechanische Anregung wird eine Trennung der Partikel entsprechend ihrer Größe erreicht. Die gewählte Siebdauer ist für eine aussagekräftige Versuchsdurchführung zu gering, somit ist damit zu rechnen, dass die Korngröße in diesem Versuch überschatzt wird.
+
+Nach Abschluss des Siebvorgangs werden die auf den einzelnen Sieben sowie im Auffangbehälter verbliebenen Fraktionen sorgfältig entnommen und separat gewogen. Die so ermittelten Massen bilden die Grundlage zur Bestimmung der Korngrößenverteilung.
+
+\section{Bestimmung der Fließeigenschaften}
+
+Die Fließeigenschaften des untersuchten Pulvers werden mithilfe einer Versuchsanordnung zur Bestimmung des Ausflussverhaltens analysiert. Hierbei wird das Pulver in einen definierten Behälter überführt und durch eine Öffnung zum Ausfließen gebracht.
+
+Während des Versuchs wird das Fließverhalten sowohl qualitativ als auch quantitativ erfasst. Insbesondere wird die Zeit gemessen, die eine definierte Pulvermenge zum vollständigen Ausfluss benötigt.
+
+\begin{itemize}
+    \item Mittelwert der Fließzeit: 78,8\si{\second}
+    \item Charakter des Fließverhaltens (z. B. gleichmäßig, pulsierend, stockend): gleichmäßig
+\end{itemize}
+
+\chapter{Ergebnisse}
+
+\section{Dichtebestimmung}
+
+\begin{equation}
+\rho_{\text{Schütt}} = \_\_\_\_
+\end{equation}
+
+\begin{equation}
+\rho_{\text{Rüttel}} = \_\_\_\_
+\end{equation}
+
+\section{Fließeigenschaften}
+
+\begin{equation}
+H = \_\_\_\_
+\end{equation}
+
+\begin{equation}
+C = \_\_\_\_
+\end{equation}
+
+\section{Siebanalyse}
+
+Die im Rahmen der Siebanalyse bestimmten Massenanteile der einzelnen Korngrößenfraktionen sind in Tabelle~\ref{tab:siebanalyse} dargestellt.
+
+\begin{table}[H]
+\centering
+\caption{Korngrößenverteilung des untersuchten Pulvers}
+\label{tab:siebanalyse}
+\begin{tabular}{ccc}
+\toprule
+Siebgröße [$\mu$m] & Masse [g] & Anteil [\%] \\
+\midrule
+\_\_\_\_ & \_\_\_\_ & \_\_\_\_ \\
+\_\_\_\_ & \_\_\_\_ & \_\_\_\_ \\
+\_\_\_\_ & \_\_\_\_ & \_\_\_\_ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\chapter{Diskussion}
+
+Die Differenz zwischen Schütt- und Rütteldichte deutet auf die Verdichtbarkeit des Pulvers hin. Eine starke Differenz weist auf eine schlechte Fließfähigkeit hin.
+
+\chapter{Fazit}
+
+Die Untersuchung zeigt, dass die charakteristischen Eigenschaften des Pulvers durch Schütt- und Rütteldichte sowie Korngrößenverteilung beschrieben werden können.
+
+\cleardoublepage
+\part{Werkstoffcharakterisierung – AlSi10Mg / 316L}
+\setcounter{chapter}{0}
+
+\chapter{Einbetten, Schleifen und Polieren}
+\textit{Werkstoff: 1.4404 / 316L (austenitischer Edelstahl)}
+\vspace{0.5cm}
+
+\section{Theoretische Grundlagen}
+Die metallografische Probenpräparation ist die unverzichtbare Grundlage für eine zuverlässige
+lichtmikroskopische Analyse des Gefüges und der Porosität. Das Ziel besteht darin, eine ebene,
+kratzerfreie und verformungsarme Querschliffoberfläche herzustellen, die eine repräsentative
+Aussage über die Porenverteilung, die Phasenzusammensetzung und den Gefügezustand des Werkstoffs
+ermöglicht.
+
+Der verwendete Werkstoff ist ein austenitischer Edelstahl der Güte 1.4404 (AISI 316L). Aufgrund
+seiner austenitischen Gefügestruktur ist er empfindlich gegenüber übermäßigem mechanischem Eintrag
+während der Präparation. Deshalb ist eine sorgfältige, stufenweise Vorgehensweise besonders wichtig.
+
+Das Kalteinbetten in ein Epoxidharzsystem ermöglicht eine sichere Handhabung der Probe und
+verhindert Kantenabrundungen während des anschließenden Schleifens. Gegenüber dem Warmeinbetten hat
+das Kalteinbetten den entscheidenden Vorteil, dass kein thermischer Einfluss auf das Gefüge
+entsteht. Als Einbettmittel wurde das acrylbasierte Kaltharzsystem PRESI KM-U verwendet. Es besteht
+aus einem Pulverharz (Dibenzoylperoxid/Methyl Methacrylat) und einem flüssigen Katalysator-Härter
+(Abbildung~\ref{fig:km-u-komponenten}), die im Verhältnis 2:1 (Pulver zu Härter) gemischt werden.
+Nach vollständiger Aushärtung liegt eine planparallele, mechanisch handhabbare Einheit vor.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Powder_Resin.jpeg}
+        \caption{Pulverharz KM-U (1\,kg)}
+        \label{fig:km-u-pulver}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Liquid.jpeg}
+        \caption{Flüssiger Katalysator-Härter KM-U (500\,ml)}
+        \label{fig:km-u-haerter}
+    \end{subfigure}
+    \caption{Komponenten des Kaltharzsystems PRESI KM-U: Pulverharz und Flüssigkatalysator.}
+    \label{fig:km-u-komponenten}
+\end{figure}
+
+Die theoretische Grundlage des Schleifens ist die sukzessive Verringerung der Rautiefe durch
+Abrasion mit zunehmend feinerem Schleifmittel. Jede Schleifphase beseitigt die Kratzer der
+vorherigen Körnung und hinterlässt feinere, gleichgerichtete Schleifspuren. Durch das abschließende
+Polieren wird die Oberfläche in einen nahezu kratzerfreien, spiegelglatten Zustand überführt.
+
+\section{Durchführung}
+Vor dem Einbetten wurde die 316L-Probe mit einer Winkelschleifer-Trennscheibe (Hilti Cutting Disc
+AC-D SP, $125 \times \SI{1.9}{\milli\meter}$, für Edelstahl/Inox geeignet) auf das gewünschte
+Format abgelängt (Abbildung~\ref{fig:flex}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Flex}
+    \caption{Winkelschleifer mit Hilti Cutting Disc AC-D SP zum Ablängen der 316L-Probe.}
+    \label{fig:flex}
+\end{figure}
+
+Anschließend wurde die Probe in das Kaltharzsystem PRESI KM-U (Pulver-Härter-Verhältnis 2:1)
+eingegossen und nach vollständiger Aushärtung für die weitere Bearbeitung vorbereitet. Vor Beginn
+des Schleifprozesses wurden die Gießkanten gebrochen, um ein gleichmäßiges, planares Aufliegen auf
+dem Schleifpapier sicherzustellen.
+
+Das Schleifen erfolgte stufenweise in Anlehnung an ASTM E3-11 auf einer
+Presi Le Cube Schleifmaschine mit SiC-Papier unter Wasserkühlung. Die verwendete
+Schleifsequenz sowie der abschließende Polierschritt sind in Tabelle~\ref{tab:schleifsequenz}
+zusammengefasst.
+
+\begin{table}[H]
+\centering
+\caption{Schleif- und Poliersequenz der metallografischen Probenpräparation}
+\label{tab:schleifsequenz}
+\begin{tabular}{clll}
+\toprule
+Schritt & Körnung / Mittel & Unterlage & Kühlmittel \\
+\midrule
+1 & 320 Grit (SiC)                       & Schleifpapier & Wasser  \\
+2 & 600 Grit (SiC)                       & Schleifpapier & Wasser  \\
+3 & 1000 Grit (SiC)                      & Schleifpapier & Wasser  \\
+4 & 2400 Grit (SiC)                      & Schleifpapier & Wasser  \\
+5 & 4000 Grit (SiC)                      & Schleifpapier & Wasser  \\
+6 & \SI{1}{\micro\meter} Diamantsuspension & Poliertuch   & trocken \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.28\textwidth]{Polier.jpeg}
+    \caption{Verwendete Diamantsuspension für den Polierprozess.}
+    \label{fig:polier}
+\end{figure}
+
+Bei jedem Wechsel der Körnung wurde die Probe um 90° gedreht und so lange geschliffen, bis die
+Schleifspuren der vorherigen Körnung vollständig beseitigt waren. Zwischen den einzelnen Schritten
+erfolgte eine gründliche Reinigung mit Wasser. Der abschließende Polierschritt wurde mit einer
+\SI{1}{\micro\meter} Diamantsuspension auf einem Poliertuch durchgeführt
+(Abbildung~\ref{fig:schleifen}). Das Ergebnis ist eine spiegelglatte Oberfläche, auf der
+Gefügebestandteile und Poren im Lichtmikroskop klar unterscheidbar sind.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Schleifen.jpeg}
+    \caption{Abschließender Polierschritt der eingebetteten Probe auf dem Polierteller.}
+    \label{fig:schleifen}
+\end{figure}
+
+\chapter{Bestimmung der Porosität mittels Lichtmikroskopie}
+\textit{Werkstoff: AlSi10Mg (SLM-Bauteil)}
+\vspace{0.5cm}
+\section{Theoretische Grundlagen}
+
+Poren stellen in SLM-gefertigten Bauteilen eine prozessimmanente Defektklasse dar. Ihre Entstehung ist auf drei physikalisch distinkte Mechanismen zurückzuführen, die von der eingebrachten Volumenenergiedichte (VED) abhängen \cite{DeTerris2019}.
+
+Bei zu niedriger VED kommt es zu unvollständigem Aufschmelzen benachbarter Schmelzbahnen (Lack of Fusion, LOF). Die resultierenden Poren sind irregulär geformt, vergleichsweise groß ($> \SI{100}{\micro\meter}$) und enthalten häufig unaufgeschmolzenes Pulver. Im optimierten Prozessfenster verbleiben kugelförmige Gaseinschlussporen (Blowholes), die durch im Pulverbett eingeschlossenes Schutzgas oder Feuchtigkeit entstehen und typischerweise kleiner als $\SI{10}{\micro\meter}$ sind. Bei überhöhter VED wechselt der Schmelzbadmodus in den Keyhole-Modus: Dampfkapillaren bilden sich und kollabieren beim Erstarren zu großen, kugelförmigen Poren nahe der Schmelzbahnwurzel \cite{DeTerris2019}.
+
+Die lichtmikroskopische Porositätsbestimmung basiert auf dem Delesse-Prinzip, das besagt, dass der flächenbezogene Anteil einer Phase in einem 2D-Schliffbild dem Volumenanteil dieser Phase im dreidimensionalen Gefüge entspricht \cite{DeTerris2019}. Die Methode ist in Anlehnung an ASTM E1245 standardisiert und liefert eine ortsaufgelöste, qualitative und quantitative Aussage über die Porenverteilung, unterschätzt jedoch systematisch die wahre Porosität.
+
+De Terris et al.\ konnten in einem direkten Methodenvergleich an SLM-gefertigten 316L-Stahlproben quantitativ nachweisen, dass die lichtmikroskopische Methode die Porosität gegenüber der Archimedischen Methode und der Heliumpyknometrie systematisch unterschätzt, und empfehlen für Porositätswerte $> 1\,\%$ die Auswertung von mindestens 20 bis 45 Bildfeldern bei 100-facher Vergrößerung für stabile Ergebnisse \cite{DeTerris2019}.
+
+\section{Durchführung}
+
+Die polierte AlSi10Mg-Probe wurde ohne Ätzung im Lichtmikroskop (Olympus STM-UM,
+Abbildung~\ref{fig:mikroskop}) im Auflichtmodus (Hellfeld) untersucht. An fünf repräsentativen,
+gleichmäßig über die Probenfläche verteilten Positionen wurden Aufnahmen bei
+100-facher Vergrößerung erstellt.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Mikroskop.jpeg}
+    \caption{Olympus STM-UM Messmikroskop mit montierter Probe und digitaler Bilderfassung,
+             verwendet für die lichtmikroskopische Porositätsanalyse.}
+    \label{fig:mikroskop}
+\end{figure}
+
+Die Bildauswertung erfolgte mittels eines eigens entwickelten Python-Skripts auf Basis einer
+Schwellenwertbinarisierung (Thresholding) in Anlehnung an ASTM E1245. Alle Pixel unterhalb eines
+definierten Grauwertschwellenwerts wurden als Pore klassifiziert, da Poren im Hellfeld kein Licht
+reflektieren und als dunkle Bereiche erscheinen. Das kreisförmige Sichtfeld des Mikroskops wurde
+durch eine entsprechende Kreismaske berücksichtigt, um Randeffekte des optischen Systems
+auszuschließen. Das Skript gibt für jedes Bildfeld den Porenflächenanteil $P_A$ aus und berechnet
+automatisch Mittelwert und Standardabweichung. Zusätzlich wird eine Übersichtsgrafik erzeugt, die
+für jedes Bildfeld das Originalbild, das binarisierte Bild sowie ein Balkendiagramm der
+Einzelporositäten mit eingezeichnetem Mittelwert und Streuband gegenüberstellt
+(Abbildung~\ref{fig:porositaet_auswertung}).
+
+Die Ergebnisse der Bildanalyse sind in Tabelle~\ref{tab:porositaet_mikroskopie} zusammengefasst.
+
+\begin{table}[H]
+\centering
+\caption{Porosität -- Lichtmikroskopische Bildanalyse (AlSi10Mg, SLM)}
+\label{tab:porositaet_mikroskopie}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Bildfeld} & \textbf{Datei} & \textbf{$P_A$ [\%]} \\
+\midrule
+Bildfeld 1 & \texttt{Poroes1.png} & 2{,}37 \\
+Bildfeld 2 & \texttt{Poroes2.png} & 2{,}09 \\
+Bildfeld 3 & \texttt{Poroes3.png} & 2{,}04 \\
+Bildfeld 4 & \texttt{Poroes4.png} & 1{,}90 \\
+Bildfeld 5 & \texttt{Poroes5.png} & 2{,}47 \\
+\midrule
+\textbf{Mittelwert}        & & \textbf{2{,}17} \\
+Standardabweichung $s$     & & 0{,}24 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Aus der ermittelten mittleren Porosität und der theoretischen Dichte von AlSi10Mg
+($\rho_\text{theoretisch} = \SI{2.67}{\gram\per\cubic\centi\meter}$) ergibt sich die Probendichte
+näherungsweise zu:
+
+\begin{equation}
+    \rho_{\text{Probe, Mikro}} = \rho_{\text{theoretisch}} \cdot
+    \left(1 - \frac{\bar{P}_A}{100}\right)
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Porosity.jpg}
+    \caption{Auswertungsübersicht der Python-basierten Porositätsanalyse: Originalbilder (links)
+             und binarisierte Bilder (rechts) aller fünf Bildfelder sowie Balkendiagramm der
+             Einzelporositäten mit Mittelwert ($\bar{P}_A = 2{,}17\,\%$) und Streuband
+             ($\pm s = \pm 0{,}24\,\%$).}
+    \label{fig:porositaet_auswertung}
+\end{figure}
+
+
+\section{Kritische Bewertung der Methodik}
+
+Die Streuung der Einzelmesswerte zwischen den fünf Bildfeldern ist ein direkter Indikator für die Homogenität der Porenverteilung im Bauteil. Eine hohe Standardabweichung deutet auf eine inhomogene Porositätsverteilung hin, wie sie für SLM-Teile aufgrund lokaler Prozessinstabilitäten typisch ist. Jedes Bildfeld erfasst nur einen kleinen Ausschnitt der gesamten Probenfläche; die Repräsentativität steigt mit der Anzahl der ausgewerteten Felder.
+
+Zusätzlich besteht die Gefahr von sogenannten Pull-outs — dem Herausreißen von Poren- oder Partikelmaterial während des Polierens — was zu einer Überschätzung des Porenanteils führen kann. De Terris et al.\ weisen darauf hin, dass bei Proben mit LOF-Porosität das in den Poren enthaltene unaufgeschmolzene Pulver während der Schliffpräparation herausgespült wird, was ebenfalls zu einer Verfälschung des gemessenen Porenvolumens führt \cite{DeTerris2019}.
+
+\chapter{Dichtigkeitsprüfung mittels Eindringmittel (WEICON)}
+\textit{Werkstoff: AlSi10Mg (SLM-Bauteil)}
+\vspace{0.5cm}
+
+\section{Theoretische Grundlagen}
+Die Eindringprüfung (Penetrant Testing, PT) ist ein zerstörungsfreies Prüfverfahren zur Detektion
+von oberflächenoffenen Diskontinuitäten, wie beispielsweise Rissen, Poren, Kaltschweißstellen und
+Bindefehlern. Das physikalische Wirkprinzip beruht auf der Kapillarwirkung: Ein niedrigviskoses,
+farbiges Eindringmittel dringt durch Kapillarkräfte in alle oberflächenoffenen Hohlräume ein. Nach
+einer definierten Einwirkzeit wird das überschüssige Eindringmittel entfernt. Ein saugfähiger
+Entwickler zieht das verbliebene Eindringmittel durch Kapillarrückwirkung wieder an die Oberfläche,
+wo es als verbreiterter, farbiger Indikator sichtbar wird \cite{Schiebold2015}.
+
+Das verwendete WEICON Farbkontrastsystem (Rissprüfmittel, Diffusionsmittel/Penetrant Nr.~2 und
+Entwickler Nr.~4) arbeitet nach dem Rot-Weiß-Prinzip ohne UV-Licht in Anlehnung an
+EN~ISO~3452-1.
+
+Ein grundlegendes Limit der Eindringprüfung ist, dass ausschließlich oberflächenoffene Fehlstellen
+detektiert werden. Bei hochporösen Bauteilen besteht das Problem, dass das Eindringmittel flächig
+in das gesamte poröse Gefüge eindringt und keine diskreten Rissindikatoren mehr erkennbar sind.
+
+\section{Durchführung}
+Das AlSi10Mg-SLM-Bauteil wurde zunächst in einer Strahlkabine mit Korund gestrahlt, um die
+Oberfläche von anhaftendem Pulver und Oxidschichten zu befreien und eine saubere Prüfoberfläche
+herzustellen. Anschließend wurde der rote WEICON-Penetrant gleichmäßig auf die gesamte
+Bauteiloberfläche aufgesprüht (Abbildung~\ref{fig:einspruehen}) und eine Einwirkzeit von 10 bis
+15~Minuten eingehalten.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Einspruhen.jpg}
+    \caption{WEICON Crack Testing Agent Penetrant (Nr.\,2) und Aufsprühen des roten Eindringmittels
+             auf das AlSi10Mg-SLM-Bauteil.}
+    \label{fig:einspruehen}
+\end{figure}
+
+Nach der Zwischenreinigung wurde der weiße WEICON-Entwickler in einer dünnen, gleichmäßigen
+Schicht aufgetragen (Abbildung~\ref{fig:entwickler}) und ebenfalls ca.~10~Minuten zur Entwicklung
+belassen. Die Auswertung erfolgte unter Weißlicht.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Risspm.jpg}
+    \caption{WEICON Crack Testing Agent Entwickler (Nr.\,4) und Aufsprühen des weißen Entwicklers
+             auf das Bauteil nach der Zwischenreinigung.}
+    \label{fig:entwickler}
+\end{figure}
+
+\section{Ergebnisse und Bewertung}
+Die Ergebnisse sind in den beigefügten Abbildungen dokumentiert. Nach dem Auftrag des Entwicklers
+zeigte sich eine großflächige, diffuse Rotfärbung über weite Teile der Bauteiloberfläche
+(Abbildung~\ref{fig:ergebnis_pt}). Diskrete, linienförmige Rissindikatoren waren nicht eindeutig
+identifizierbar. Dieses Bild ist charakteristisch für eine ausgeprägte, vernetzte
+Oberflächenporosität, wie sie für im as-built Zustand befindliche SLM-gefertigte AlSi10Mg-Bauteile
+typisch ist.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{Ergebnis.jpg}
+    \caption{Bauteiloberfläche nach Entwicklerauftrag: diffuse Rotfärbung als Indikator für
+             flächige, oberflächenoffene Porosität.}
+    \label{fig:ergebnis_pt}
+\end{figure}
+
+Ein besonders signifikanter Befund ergab sich beim anschließenden Drucklufttest der
+innenliegenden Kühlkanäle. Beim Einblasen von Druckluft in die Kühlkanalöffnungen trat an der
+Bauteilaußenfläche sichtbar Schaum bzw.\ Flüssigkeit aus. Dies ist ein eindeutiger makroskopischer
+Nachweis durchgehender, verbundener Porositätspfade zwischen Kanalinnenraum und Außenoberfläche.
+Das Bauteil ist in diesem Zustand nicht druckdicht und für den Einsatz als
+flüssigkeitsdurchströmtes Kühlsystem ohne Nachbehandlung nicht geeignet.
+
+Dieser Befund deckt sich mit den Erwartungen an SLM-gefertigte Bauteile mit prozessbedingter
+Lack-of-Fusion- oder Keyhole-Porosität, bei der einzelne Poren zu durchgehenden Kanälen vernetzt
+sein können \cite{Schiebold2015}. Für eine quantitative Dichtigkeitsbewertung und Lokalisierung
+der Leckagepfade wären weiterführende Methoden wie ein Heliumlecktest oder eine
+Computertomographie besser geeignet.
+
+\subsection{Mikroskopische Verifikation an einer entnommenen Probe}
+
+Zur mikroskopischen Verifikation des Befundes wurde nach der Eindringprüfung ein hohles,
+zylindrisches Röhrchen-Segment mittels Winkelschleifer aus dem Bauteil herausgetrennt
+(Abbildung~\ref{fig:probe_pt}). Bei der anschließenden metallografischen Präparation wurden die
+gekrümmten Seitenwände des Segments von links und rechts abgeschliffen und poliert. Die innere
+Oberfläche des Hohlzylinders in der Mitte blieb dabei vollständig unberührt und liegt als
+originale, unbearbeitete as-built Oberfläche vor.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Probe}
+    \caption{Aus dem Bauteil herausgetrenntes hohles Röhrchen-Segment; gut erkennbar ist der
+             kreisrunde Hohlquerschnitt sowie die noch anhaftende Eindringmittelbenetzung der
+             Bauteiloberfläche.}
+    \label{fig:probe_pt}
+\end{figure}
+
+Im Lichtmikroskop zeigt sich im mittleren Bereich — der unberührten Innenoberfläche des
+Hohlzylinders — noch deutlich rotes Eindringmittel in den oberflächenoffenen Poren
+(Abbildung~\ref{fig:mikro_pt}). Links und rechts davon sind die metallografisch geschliffenen
+und polierten Querschnittsflächen erkennbar, die keine Penetrantbenetzung aufweisen. Dieser
+Befund belegt mikroskopisch, dass das Eindringmittel während der Prüfung tatsächlich in die
+Oberflächenporen der as-built Kanalwand eingedrungen ist und dort auch nach der Präparation
+nachweisbar bleibt.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Mikro}
+    \caption{Lichtmikroskopische Aufnahme (10$\times$) des präparierten Röhrchen-Segments: Links
+             und rechts die polierten Querschnittsflächen; in der Mitte die unberührte as-built
+             Innenoberfläche des Hohlzylinders mit sichtbarem rotem Eindringmittel in den
+             oberflächenoffenen Poren.}
+    \label{fig:mikro_pt}
+\end{figure}
+
+\chapter{Dichtebestimmung nach dem Archimedischen Prinzip}
+\textit{Werkstoff: AlSi10Mg, Probe BJ1 L (SLM-Bauteil)}
+\vspace{0.5cm}
+
+\section{Theoretische Grundlagen}
+
+Die gravimetrische Dichtebestimmung nach dem Archimedischen Prinzip ist ein schnelles und
+zuverlässiges Verfahren zur Bestimmung der scheinbaren Dichte kompakter und poröser Festkörper.
+Es basiert auf dem Auftriebsgesetz: Ein in eine Flüssigkeit eingetauchter Körper erfährt einen
+Auftrieb, der dem Gewicht der verdrängten Flüssigkeit entspricht. Die Dichte des Prüfkörpers
+ergibt sich \cite{DeTerris2019}:
+
+\begin{equation}
+\rho_{\text{Probe}} = \frac{m_{\text{Luft}}}{m_{\text{Luft}} - m_{\text{Flüssigkeit}}}
+\cdot \rho_{\text{Flüssigkeit}}(T)
+\end{equation}
+
+Dabei ist $m_{\text{Luft}}$ die Masse in Luft, $m_{\text{Flüssigkeit}}$ die scheinbare Masse in
+der Prüfflüssigkeit und $\rho_{\text{Flüssigkeit}}(T)$ die temperaturabhängige Dichte der
+Prüfflüssigkeit.
+
+De Terris et al.\ (2019) verglichen destilliertes Wasser, Ethanol und Aceton als Prüfflüssigkeiten
+für SLM-Proben und stellten fest, dass Wasser aufgrund seiner geringen Temperatursensitivität der
+Dichte ($\Delta\rho \approx 0{,}20\,\%$ im Bereich 15–25\,°C) die stabilsten Ergebnisse liefert.
+Ethanol hingegen ist aufgrund seiner hohen Temperatursensitivität
+($\Delta\rho \approx 1{,}09\,\%$) selbst bei geringen Temperaturmessfehlern anfällig für
+erhebliche Porositätsfehler \cite{DeTerris2019}.
+
+Die aus der gemessenen Dichte berechnete Gesamtporosität ist:
+
+\begin{equation}
+P_{\text{gesamt}} = \left(1 - \frac{\rho_{\text{gemessen}}}{\rho_{\text{theoretisch}}}\right)
+\times 100 \quad [\%]
+\end{equation}
+
+\section{Durchführung}
+
+Die verwendete Probe (Bezeichnung BJ1~L) ist ein quaderförmiges AlSi10Mg-SLM-Probenstück mit
+as-built Oberfläche (Abbildung~\ref{fig:probe_bj1}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\textwidth]{Probe_BJ1.jpg}
+    \caption{Probe BJ1~L in beschrifteter Aufbewahrungstasche vor der Dichtemessung.}
+    \label{fig:probe_bj1}
+\end{figure}
+
+Die Messung erfolgte in Anlehnung an die Normen EN~ISO~2738 und DIN~EN~ISO~3369 mit einer
+Sartorius Entris II Essential Line und dem Auftriebskit YDK03. Vor der Messung wurden die Kanten
+der Probe leicht angeschliffen, um scharfe Kanten zu entfernen. An diesen würden sich sonst
+bevorzugt Luftblasen anlagern, was das Gewicht im Wasser verfälschen würde. Die Probenmasse wurde
+zusätzlich mit einer Feinwaage (Kern CM 60-2N) kontrolliert.
+
+Die Dichte der Prüfflüssigkeit wurde experimentell über einen normierten Glasreferenzkörper
+bestimmt. Dabei wird ausgenutzt, dass die wahre Dichte des Glasreferenzkörpers bekannt ist. Durch
+das Wiegen des Referenzkörpers in Luft ($m_{\text{Ref,Luft}}$) und in der Prüfflüssigkeit
+($m_{\text{Ref,nass}}$) lässt sich die Dichte der Prüfflüssigkeit wie folgt berechnen:
+
+\begin{equation}
+\rho_{\text{Wasser}} = \rho_{\text{Ref}} \cdot
+\frac{m_{\text{Ref,Luft}} - m_{\text{Ref,nass}}}{m_{\text{Ref,Luft}}}
+\end{equation}
+
+Da die Sartorius YDK03-Einheit diesen Schritt geräteintegriert durchführt – der Glasreferenzkörper
+wird an der Waage eingehängt und in die Flüssigkeit getaucht, woraufhin die Waage automatisch den
+Wert für die Dichte des Wassers berechnet – wurde der Wert von
+$\rho_{\text{Wasser}} = \SI{0.959}{\gram\per\cubic\centi\meter}$ direkt vom Gerät ausgegeben und
+als Eingangsgröße für alle weiteren Berechnungen verwendet. Als Prüfflüssigkeit wurde
+Leitungswasser bei einer gemessenen Wassertemperatur von 18\,°C verwendet.
+
+Anschließend wurde die Probe in Luft gewogen ($m_{\text{Luft}}$) und danach in die Prüfflüssigkeit
+eingetaucht ($m_{\text{nass}}$). Beide Messwerte sind in Abbildung~\ref{fig:waegung} dokumentiert.
+Um Luftblasen an der Probenoberfläche zu minimieren, wurde die Probe vor der Messung im Wasserbad
+bewegt und sichtbare Blasen wurden entfernt. Der Auftrieb der Probe in Luft wurde vernachlässigt.
+Die Umgebungsbedingungen während der Messung waren wie folgt: Raumtemperatur 21{,}9\,°C,
+Wassertemperatur 18\,°C.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{wasser.jpg}
+        \caption{Wägung in Luft: $m_{\text{Luft}} = \SI{1.647}{\gram}$}
+        \label{fig:waegung_luft}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{messen.jpg}
+        \caption{Wägung in Wasser: $m_{\text{nass}} = \SI{1.068}{\gram}$}
+        \label{fig:waegung_nass}
+    \end{subfigure}
+    \caption{Sartorius Entris II mit Auftriebskit YDK03: Wägung der Probe BJ1~L in Luft (links)
+             und eingetaucht in Leitungswasser (rechts).}
+    \label{fig:waegung}
+\end{figure}
+
+\section{Ergebnisse}
+
+Die vorliegenden Messwerte betragen $m_{\text{Luft}} = \SI{1.647}{\gram}$ und
+$m_{\text{nass}} = \SI{1.068}{\gram}$ bei einer experimentell bestimmten Wasserdichte von
+$\rho_{\text{Wasser}} = \SI{0.959}{\gram\per\cubic\centi\meter}$.
+
+Die Probendichte lässt sich wie folgt berechnen:
+
+\begin{equation}
+\rho_{\text{Probe}} = \frac{m_{\text{Luft}}}{m_{\text{Luft}} - m_{\text{nass}}}
+\cdot \rho_{\text{Wasser}}
+= \frac{1{,}647}{1{,}647 - 1{,}068} \cdot 0{,}959
+= \frac{1{,}647}{0{,}579} \cdot 0{,}959
+\end{equation}
+\begin{equation*}
+= 2{,}843 \cdot 0{,}959 = \SI{2.55}{\gram\per\cubic\centi\meter}
+\end{equation*}
+
+Das Probenvolumen lässt sich wie folgt berechnen:
+
+\begin{equation}
+V = \frac{m_{\text{Luft}}}{\rho_{\text{Probe}}} = \frac{1{,}647}{2{,}55}
+= \SI{0.646}{\cubic\centi\meter}
+\end{equation}
+
+Als theoretische Dichte von AlSi10Mg wird gemäß Materialdatenblatt
+$\rho_{\text{theoretisch}} = \SI{2.67}{\gram\per\cubic\centi\meter}$ verwendet. Da ein gedrucktes
+Bauteil konstruktionsbedingt keine höhere Dichte als das Ausgangsmaterial erreichen kann, hält
+der gemessene Wert dieser Plausibilitätsprüfung stand.
+
+\begin{equation}
+P_{\text{gesamt}} = \left(1 - \frac{2{,}55}{2{,}67}\right) \times 100 = 4{,}49\,\%
+\end{equation}
+
+\begin{table}[H]
+\centering
+\caption{Zusammenfassung der Messergebnisse -- Archimedische Dichtebestimmung
+         (AlSi10Mg, Probe BJ1~L)}
+\label{tab:archimedes}
+\begin{tabular}{lc}
+\toprule
+\textbf{Messgröße} & \textbf{Wert} \\
+\midrule
+$m_{\text{Luft}}$ [g]                               & 1{,}647 \\
+$m_{\text{nass}}$ [g]                               & 1{,}068 \\
+$T_{\text{Wasser}}$ [°C]                            & 18      \\
+$\rho_{\text{Wasser}}$ (experimentell) [g/cm³]      & 0{,}959 \\
+$\rho_{\text{Probe}}$ (berechnet) [g/cm³]           & 2{,}55  \\
+Volumen Probe [cm³]                                 & 0{,}646 \\
+$\rho_{\text{theoretisch, AlSi10Mg}}$ [g/cm³]       & 2{,}67  \\
+$P_{\text{gesamt}}$ [\%]                            & 4{,}49  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Kritische Bewertung}
+
+Die Dichte der Prüfflüssigkeit wurde experimentell korrekt über einen normierten Glasreferenzkörper bestimmt. Dazu wurde dessen Masse in Luft und die scheinbare Masse im Wasser gemessen und daraus die Dichte des Wassers ($\rho_{\text{Wasser}} = \SI{0.959}{\gram\per\cubic\centi\meter}$) berechnet. Dies entspricht dem in De Terris et al.\ (2019) empfohlenen Vorgehen \cite{DeTerris2019}.
+
+Die Abweichung vom tabellierten Reinwasserwert bei 18\,°C (ca.\ $\SI{0.9986}{\gram\per\cubic\centi\meter}$) ist auf die Verwendung von Leitungswasser statt destilliertem Wasser zurückzuführen. Leitungswasser enthält gelöste Mineralien und Gase, die die Dichte messbar beeinflussen. Dies stellt eine verbleibende Fehlerquelle dar, da De Terris et al.\ destilliertes Wasser als Prüfflüssigkeit empfehlen, um reproduzierbare und vergleichbare Ergebnisse zu gewährleisten \cite{DeTerris2019}.
+
+Die ermittelte Porosität von 4{,}49\,\% liegt im für SLM-gefertigte AlSi10Mg-Bauteile typischen Bereich und ist konsistent mit dem qualitativen Befund der Eindringprüfung, der ebenfalls auf eine ausgeprägte, vernetzte Porosität hindeutete.
+
+\chapter{Vergleichende Diskussion und Einordnung}
+
+Die vier durchgeführten Versuche liefern komplementäre Informationen über die Qualität und Eigenschaften des untersuchten SLM-Bauteils aus AlSi10Mg und ergänzen sich gegenseitig. Dabei ist zu beachten, dass Abschnitt 1 (Präparation) an einer Edelstahlprobe (1.4404/316L) durchgeführt wurde, während die Abschnitte 2 bis 4 den SLM-gefertigten Werkstoff AlSi10Mg betreffen. Diese Trennung der Werkstoffe hat keine Auswirkung auf die methodische Aussagekraft der einzelnen Versuche, muss bei der Interpretation jedoch berücksichtigt werden.
+
+Die Probenpräparation (Einbetten, Schleifen, Polieren) ist die methodische Voraussetzung für alle mikroskopischen Folgeuntersuchungen und bildet somit die Grundlage des gesamten Analyseablaufs. Fehler in dieser Stufe – etwa unzureichend beseitigte Schleifkratzer, Kantenverrundungen oder präparationsbedingte Pull-outs – pflanzen sich direkt als systematische Fehler in die Bildanalyse fort und verfälschen den gemessenen Porositätswert. Obwohl die Präparation an 316L-Edelstahl durchgeführt wurde, sind die Prinzipien vollständig auf AlSi10Mg übertragbar. Die Stärke dieser Methode liegt in der kontrollierten, reproduzierbaren Oberflächenvorbereitung. Ihre Grenzen liegen in der Anfälligkeit für präparationsbedingte Artefakte wie Pull-outs, die zu einer Überschätzung der Porosität führen können.
+
+Die lichtmikroskopische Bildanalyse liefert eine ortsaufgelöste, zweidimensionale Aussage über die Porenverteilung und ermöglicht die morphologische Klassifikation der Poren in \glqq rund\grqq{} (Gaseinschlüsse, Keyhole) und \glqq irregulär\grqq{} (LOF). Mit einem mittleren Porositätswert von 2{,}17\,\% liefert sie eine quantitative Aussage. Allerdings unterschätzt sie die wahre volumetrische Porosität, da der Schnitt nur eine einzige Ebene des dreidimensionalen Gefüges repräsentiert \cite{DeTerris2019}. Für eine statistisch belastbare Aussage wären deutlich mehr als die hier ausgewerteten fünf Bildfelder notwendig. Die Methode ist gut zur Lokalisierung und Klassifikation von Poren geeignet, jedoch weniger als alleinige quantitative Referenzmethode.
+
+Die archimedische Dichtebestimmung integriert das gesamte Probenvolumen und liefert mit 4{,}49\,\% einen höheren, volumetrisch gemittelten Porositätswert. De Terris et al.\ zeigten, dass die archimedische Methode und die Heliumpyknometrie sehr gut übereinstimmende Werte liefern, während die Bildanalyse die Porosität systematisch unterschätzt \cite{DeTerris2019}. Die Differenz zwischen den beiden eigenen Messwerten (2{,}17\,\% vs.\ 4{,}49\,\%) ist daher methodisch zu erwarten und stellt keinen Widerspruch dar, sondern ist ein Beleg für die unterschiedlichen Erfassungsprinzipien. Die Stärke der Methode liegt in der schnellen, volumetrisch repräsentativen Gesamtaussage. Ihre Schwäche liegt darin, dass sie keine Informationen über die Lage, die Größe oder die Morphologie einzelner Poren liefert und dass sie bei offener Porosität durch eindringendes Wasser verfälscht werden kann.
+
+Die Eindringprüfung ergänzt beide quantitativen Methoden um eine qualitative, oberflächennahe Aussage und ist besonders relevant für die Bewertung der Bauteilintegrität. Der Drucklufttest lieferte dabei den anschaulichsten Einzelbefund des gesamten Praktikums: Das sichtbare Austreten von Flüssigkeit an der Bauteilaußenfläche beim Einblasen von Druckluft in die Kühlkanäle ist ein direkter, makroskopischer Nachweis durchgehender Porositätspfade. Bei hochporösen SLM-Bauteilen stößt die Eindringprüfung jedoch an ihre methodischen Grenzen, da das Eindringmittel flächig in das gesamte Porennetzwerk eindringt und die Identifikation diskreter Einzelfehler erschwert \cite{Schiebold2015}. Sie ist daher gut geeignet als qualitative Erstbewertung und Dichtigkeitsnachweis, weniger geeignet als quantitative Methode.
+
+Zusammenfassend ergibt sich folgendes Bild: Die drei Methoden ergänzen sich sinnvoll und decken unterschiedliche Aspekte der Bauteilqualität ab. Für eine vollständige Qualitätsbewertung von SLM-Bauteilen empfiehlt sich eine Kombination aus archimedischer Methode als schnelle volumetrische Referenz, lichtmikroskopischer Bildanalyse zur Klassifikation der Porenart und Eindringprüfung als Dichtigkeitsnachweis. Bei weitergehenden Anforderungen, etwa bei sicherheitsrelevanten Bauteilen oder zur genauen Lokalisierung von Leckagepfaden, ist eine Computertomographie die konsequente Ergänzung. Denn sie ist die einzige Methode, die eine dreidimensionale, ortsaufgelöste und quantitative Porositätsaussage ohne Präparation ermöglicht \cite{DeTerris2019}.
+
+\begin{thebibliography}{99}
+
+\bibitem{DeTerris2019}
+T.~De Terris, O.~Andreau, P.~Peyre, F.~Adamski, I.~Koutiri, C.~Gorny und C.~Dupuy,
+``Optimization and comparison of porosity rate measurement methods of Selective Laser Melted metallic parts,''
+\textit{Additive Manufacturing}, Bd.~28, S.~802--813, 2019.
+\url{https://doi.org/10.1016/j.addma.2019.05.035}
+
+\bibitem{Schiebold2015}
+K.~Schiebold,
+\textit{Zerstörungsfreie Werkstoffprüfung – Eindring- und Magnetpulverprüfung}.
+Springer Vieweg, Berlin, 2015.
+
+\end{thebibliography}
+\end{document}

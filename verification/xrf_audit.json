@@ -1,0 +1,336 @@
+[
+  {
+    "id": "X-001",
+    "reviewed": true,
+    "observation": "Fotografierte Zusammensetzungstabelle auf Telefon, Normhinweis EN573-3; eigentliche Legierungsbezeichnung abgeschnitten.",
+    "read_values": "Massen-%:Si0,40–0,80;Fe0,70;Cu0,15–0,40;Mn0,15;Mg0,80–1,2;Cr0,04–0,35;Ni–;Zn0,25;RestAl.",
+    "new_vs_v7": "Zusätzliche Soll-Zusammensetzung einer Al-Legierung, passend zum späteren6061-Modell, aber Foto allein nennt6061 nicht.",
+    "certainty": "hoch für Werte; nur Vergleichstabelle",
+    "report_action": "Als recherchierte/angezeigte Vergleichswerte, keine gemessene Zusammensetzung verwenden."
+  },
+  {
+    "id": "X-002",
+    "reviewed": true,
+    "observation": "Zylindrischer Metallkörper auf XRF-Messöffnung, geschliffene Oberseite mit schwarzer Probenmarkierung; Deckel offen.",
+    "read_values": "Markierung nicht ausreichend eindeutig lesbar.",
+    "new_vs_v7": "Direkte Probenlage der Vollmaterialmessung dokumentiert.",
+    "certainty": "hoch für Aufbau; ID offen",
+    "report_action": "Keine zusätzliche Probenidentität aus Form/Farbe ableiten."
+  },
+  {
+    "id": "X-003",
+    "reviewed": true,
+    "observation": "Pulverbeutel direkt auf XRF-Öffnung, Folie verbleibt zwischen Pulver und Messstelle.",
+    "read_values": "Beutelbeschriftung Al6061; weitere Kennungen vorhanden, teilweise unscharf.",
+    "new_vs_v7": "Pulvermaterialbezeichnung und durch Folie beeinflusste Geometrie direkt belegt.",
+    "certainty": "hoch",
+    "report_action": "Al6061 als Beutelkennzeichnung, nicht als bestätigte Analyse behandeln; Folie/Pulverdichte als Einflussgrößen nennen."
+  },
+  {
+    "id": "X-004",
+    "reviewed": true,
+    "observation": "Leerer Beutel mit grüner Probenkennung.",
+    "read_values": "P4_S2.",
+    "new_vs_v7": "Originalbezeichnung S2 sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Bestätigte Schreibweise im Bericht verwenden."
+  },
+  {
+    "id": "X-005",
+    "reviewed": true,
+    "observation": "Foto des Abnahmeprüfzeugnisses von Trafilerie Carlo Gnutti, Teilbereiche spiegeln.",
+    "read_values": "CW510L-DW, EN12164:24, RND20, Datum03.04.2025; Cu58,4/58,1%;Pb0,1%;Rm523/529MPa;Rp0,2 379/394MPa;A19/20%;HBW2,5/62,5 145/148.",
+    "new_vs_v7": "Härteskala des Zertifikats explizit HBW; nicht mit HV1 gleichsetzen.",
+    "certainty": "hoch für lesbare Tabellen; Abgleich mit ILIASSeite34",
+    "report_action": "Zertifikatsvergleich quellengetreu mit Brinellbezeichnung."
+  },
+  {
+    "id": "X-006",
+    "reviewed": true,
+    "observation": "Gesamtansicht FISCHERSCOPE X-RAY XAN mit geschlossenem Messraum und WinFTM-Monitor, aufgenommen am zweiten Labortag.",
+    "read_values": "Inventar8200; FISCHERSCOPE X-RAY XAN.",
+    "new_vs_v7": "Gerätemodell direkt dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Gerätebezeichnung und geschlossener Aufbau verwenden."
+  },
+  {
+    "id": "X-007",
+    "reviewed": true,
+    "observation": "WinFTM-Spektrenanzeige mit überlagerten Elementlinien bzw. Modellkomponenten und negativen Bereichen nach Verarbeitung.",
+    "read_values": "Total2403cps;30s; Beschriftungen Mg,Si,Cr,Fe,Cu,Zn.",
+    "new_vs_v7": "Spektrum zum Pulverlauf zeigt Auswahl/Modellierung; Elementmarker allein kein Gehaltsnachweis.",
+    "certainty": "hoch",
+    "report_action": "30s/2403cps mit PPT-Folien9–10 verbinden; negative Konzentrationen als ungültige Auswertung benennen."
+  },
+  {
+    "id": "X-008",
+    "reviewed": true,
+    "observation": "Zertifikat TAZ-006 Seite1 mit zertifizierten Massenanteilen und95%-Vertrauensbereichen sowie separaten Informationswerten.",
+    "read_values": "X6CrNiMoTi17-12-2/1.4571;kompaktØ40×25mm;Cr16,63;Ni10,99;Mo2,112;Ti0,137%; vollständige Daten in xrf_reference.json.",
+    "new_vs_v7": "Referenzunsicherheiten und weitere14zertifizierteElemente lesbar.",
+    "certainty": "hoch",
+    "report_action": "Referenzabweichungen quantifizieren; Informationswerte nicht als zertifizierte Werte behandeln."
+  },
+  {
+    "id": "X-009",
+    "reviewed": true,
+    "observation": "Übersicht über Arbeitsplatz mit XRF-Spektrum, Probenbeuteln und ringförmigen Bauteilen; Anzeige schräg und unvollständig.",
+    "read_values": "Keine zusätzlichen sicher ablesbaren Zahlen.",
+    "new_vs_v7": "Parallel vorhandene Proben und Arbeitsplatz erkennbar.",
+    "certainty": "hoch",
+    "report_action": "Keine neue Ergebniszahl; Personenfoto für Hauptbericht entbehrlich."
+  },
+  {
+    "id": "X-010",
+    "reviewed": true,
+    "observation": "Kleiner zylindrischer Metallkörper mittig auf Messöffnung; offener Deckel, dunkle Markierung auf Oberseite.",
+    "read_values": "Keine eindeutige Proben-ID.",
+    "new_vs_v7": "Positionierung einer weiteren Metallprobe dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Zuordnung nur in Verbindung mit Dateifolge und Probenkennzeichnungen, nicht allein nach Form."
+  },
+  {
+    "id": "X-011",
+    "reviewed": true,
+    "observation": "Draufsicht eines ringförmigen Bauteils mit kupferfarbener Vertiefung, zentraler Bohrung und silbrigem Außenring.",
+    "read_values": "Keine Skala.",
+    "new_vs_v7": "Heterogener Aufbau des Rollkontakts sichtbar.",
+    "certainty": "hoch für sichtbare Bereiche; chemische Zuordnung aus Foto nicht möglich",
+    "report_action": "Ag/Cu-Messung als lokalen Bereich, nicht homogenen Gesamtbauteilgehalt bewerten."
+  },
+  {
+    "id": "X-012",
+    "reviewed": true,
+    "observation": "WinFTM-Kamerabild zeigt beschriftete/gravierte Metalloberfläche im Zielkreis; Spektrum rechts noch leer.",
+    "read_values": "Skala in mm; kein Analysewert.",
+    "new_vs_v7": "Kameragestützte Positionierung sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Keine Konzentrationsanalyse aus leerem Spektrum ableiten."
+  },
+  {
+    "id": "X-013",
+    "reviewed": true,
+    "observation": "Weiterer Blick auf WinFTM-Kamerabild der gravierten Probe; Spektrum noch leer, daneben leere OES-Tabelle.",
+    "read_values": "Keine neuen Parameter.",
+    "new_vs_v7": "Keine zusätzlichen Messwerte.",
+    "certainty": "hoch",
+    "report_action": "Als Aufbau-/Positionierungsbild im Audit."
+  },
+  {
+    "id": "X-014",
+    "reviewed": true,
+    "observation": "Zweite Draufsicht des ringförmigen Rollkontakts mit Kupferfarbe und silbrigem Rand.",
+    "read_values": "Keine Skala oder Probe-ID.",
+    "new_vs_v7": "Weitere Perspektive desselben Bauteiltyps.",
+    "certainty": "hoch",
+    "report_action": "Heterogenen lokalen Messbereich berücksichtigen."
+  },
+  {
+    "id": "X-015",
+    "reviewed": true,
+    "observation": "TAZ-006-Zertifikat Seite2; Laborvergleich, Definitionen der Statistik, Verwendung und Lagerung.",
+    "read_values": "C95: halbe Breite des Vertrauensbereichs bei95%; Revision23.05.2024. Beschriftete Oberfläche erst nach Anschleifen verwenden. MittigeØ6mm-Fläche fürOES ausnehmen. AusreißertestGrubbs99%.",
+    "new_vs_v7": "Zertifikatsunsicherheit ist Vertrauensbereich der zertifizierten Werte, kein vollständiger Messunsicherheitsnachweis des XRF-Laufs.",
+    "certainty": "hoch für lesbaren Erläuterungstext; kleine Laboreinzelwerte nicht durchgängig lesbar",
+    "report_action": "C95 korrekt benennen, Probenvorbereitung als mögliche Einflussgröße; keine eigene Unsicherheit daraus ableiten."
+  },
+  {
+    "id": "X-016",
+    "reviewed": true,
+    "observation": "Nahaufnahme des Pulverbeutels mit handschriftlicher Material- und Chargenkennzeichnung.",
+    "read_values": "IMR;Al6061; weitere Plomben-/Chargennummern teilweise uneindeutig.",
+    "new_vs_v7": "Al6061-Bezeichnung klarer als X-003.",
+    "certainty": "hoch für Materialetikett",
+    "report_action": "Kennzeichnung in Probenliste aufnehmen; Herstelleranalyse liegt nicht vor."
+  },
+  {
+    "id": "X-017",
+    "reviewed": true,
+    "observation": "WinFTM-Spektrum mit dominanter Linie im unteren Kanalbereich und Kameraansicht gravierter Oberfläche.",
+    "read_values": "Spektrum vorhanden; Zahlen zu klein für sichere Zusatzablesung, zugehöriger Ti-Scan besser X-020/X-036.",
+    "new_vs_v7": "Qualitativer Scan dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Keinen quantitativen Ti-Gehalt daraus ableiten."
+  },
+  {
+    "id": "X-018",
+    "reviewed": true,
+    "observation": "Draufsicht eines dunklen/angelaufenen ringförmigen Kontaktbauteils, silbriger Ring und verschmutzte Vertiefung.",
+    "read_values": "Keine Skala.",
+    "new_vs_v7": "Oberflächenzustände der Kontaktproben unterscheiden sich sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Oberflächenheterogenität als Einfluss nennen; keine Korrosionsart aus Farbe bestimmen."
+  },
+  {
+    "id": "X-019",
+    "reviewed": true,
+    "observation": "Metallzylinder mit geschliffener Stirnfläche und dunkler zentraler Stelle im beschrifteten Beutel.",
+    "read_values": "P4_S2.",
+    "new_vs_v7": "S2-Körper im Beutel direkt dokumentiert.",
+    "certainty": "hoch",
+    "report_action": "Probenzuordnung stützen; vorhandene dunkle Stelle nicht einer XRF-Schädigung zuschreiben."
+  },
+  {
+    "id": "X-020",
+    "reviewed": true,
+    "observation": "Messparameterdialog zum Spektrum mit Ti- und V-Linienmarkern.",
+    "read_values": "50kV;PrimärfilterAl1000;Kollimator4=2,00mm;I_Anode146 ohne eingeblendete Einheit;Messzeit60s;RatioMethode undDriftkompensation aktiv;ROI1–1023.",
+    "new_vs_v7": "Tatsächlich gewählte Parameter plus aktivierte Auswerteoptionen lesbar.",
+    "certainty": "hoch",
+    "report_action": "Nur diesem Ti-Scan zuweisen; Anodenstrom nur mit sichererEinheit angeben."
+  },
+  {
+    "id": "X-021",
+    "reviewed": true,
+    "observation": "Weitere Nahaufnahme Al6061-Pulverbeutel, Material ungleichmäßig am Beutelboden verteilt.",
+    "read_values": "Al6061;Plomben- undChargennummer nicht zweifelsfrei vollständig transkribierbar.",
+    "new_vs_v7": "Ungleichmäßige Packung sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Pulverbeutelgeometrie und Folie als qualitativeEinflüsse, keine Korrekturzahl erfinden."
+  },
+  {
+    "id": "X-022",
+    "reviewed": true,
+    "observation": "Geräteetikett der FachhochschuleVorarlberg.",
+    "read_values": "RFS;000001692100;Röntgenfluoreszenzmessgerät.",
+    "new_vs_v7": "Zusätzliche Inventarkennung nebenQR8200.",
+    "certainty": "hoch",
+    "report_action": "Im vollständigen Geräte-/Bildregister auflisten."
+  },
+  {
+    "id": "X-023",
+    "reviewed": true,
+    "observation": "Ungebetteter Metallzylinder im eindeutig beschrifteten Beutel mit drei vorhandenen dunklen Brennflecken auf geschliffener Stirnfläche.",
+    "read_values": "P4_S3.",
+    "new_vs_v7": "S3-Rohprobe direkt zuordenbar, drei vorbestehende Funkenstellen sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Probenzuordnung und Zustand aufnehmen; Funkenanalyseverbot der eingebettetenSchliffe nicht auf diesen Rohkörper übertragen."
+  },
+  {
+    "id": "X-024",
+    "reviewed": true,
+    "observation": "Referenzmaterial-Verpackung.",
+    "read_values": "TAZ-006;X6CrNiMoTi17-12-2;1.4571;Stange.",
+    "new_vs_v7": "Referenzidentität unabhängig von Screenshot bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Mit Zertifikat X-008/015 und Screenshotläufen verbinden."
+  },
+  {
+    "id": "X-025",
+    "reviewed": true,
+    "observation": "Zylindrischer silberner Referenzkörper auf Messöffnung, obere Fläche mit vielen vorhandenen Funkenstellen.",
+    "read_values": "Keine eigene ID auf sichtbarer Seite; zeitnah zur TAZ-006-Box.",
+    "new_vs_v7": "Oberflächenzustand und Probenlage des Referenzversuchs dokumentiert.",
+    "certainty": "hoch für sichtbaren Zustand; Zuordnung aus Bildfolge",
+    "report_action": "Lokale Oberflächenqualität als Einfluss, vorhandeneFunkenstellen nicht als XRF-Schaden bezeichnen."
+  },
+  {
+    "id": "X-026",
+    "reviewed": true,
+    "observation": "Prüf-/Inventaretikett und Herstellerkontakt am Gerät.",
+    "read_values": "gbdLAB;Inventar1.005;nächstePrüfung03/2018;TypenbewilligungA-211784-96;HelmutFischerAG.",
+    "new_vs_v7": "Historischer Prüfaufkleber lesbar; keine aktuelle Kalibrierunsicherheit angegeben.",
+    "certainty": "hoch",
+    "report_action": "Aktuelle Kalibrierung aus Foto nicht belegt, keine Aussage zur heutigen Betriebserlaubnis."
+  },
+  {
+    "id": "X-027",
+    "reviewed": true,
+    "observation": "TAZ-006-Spektrum mitFe/Cr/Mo/Ni-Komponenten und Parameterdialog.",
+    "read_values": "50kV;Al1000;Kollimator2,00mm;I_Anode146;Sollzeit60s;Anzeige58s/1141cps;RatioMethode/Driftkompensation an.",
+    "new_vs_v7": "Referenzlauf hat ebenfalls konkrete Messparameter; tatsächliche Spektrumdauer58s statt eingestellter60s.",
+    "certainty": "hoch",
+    "report_action": "Sollzeit und Spektrumzeit getrennt berichten."
+  },
+  {
+    "id": "X-028",
+    "reviewed": true,
+    "observation": "Besser zentrierte Ansicht desselben Referenzspektrums mit Elementtabelle.",
+    "read_values": "Fe68,17%;Cr18,30%;Mo2,11%;Ni10,83%;Co0,21%;Cu0,22%;Nb0,02%;Ti0,10%;V0,04%;58s/1141cps.",
+    "new_vs_v7": "Vollständige Referenztabelle, nicht nur4Hauptelemente.",
+    "certainty": "hoch",
+    "report_action": "Mit PPT-Folie1 verifizieren und als vollständigeMessung auflisten."
+  },
+  {
+    "id": "X-029",
+    "reviewed": true,
+    "observation": "Nahaufnahme XRF-Elementtabelle in ppm für die später als S2 bezeichnete Auswertevariante.",
+    "read_values": "Cu970448,8;Sn8960,0;Pb5983,8;Ni10096,9;Fe4510,5ppm.",
+    "new_vs_v7": "Vollständige5-Element-Auswertung, nicht nur Cu/Pb.",
+    "certainty": "hoch",
+    "report_action": "Exakt inppm bzw.korrekt/10000 inMassen-%umrechnen; Modellabhängigkeit erklären."
+  },
+  {
+    "id": "X-030",
+    "reviewed": true,
+    "observation": "Nahaufnahme Status zum vorigen S2-Spektrum.",
+    "read_values": "Total3443cps;mq1,2;t28s.",
+    "new_vs_v7": "Aufnahmedauer und Zählrate gesichert.",
+    "certainty": "hoch",
+    "report_action": "Mit X-029/PPTFolien4–5 verbinden;mq ohneDefinition nicht alsUnsicherheit auslegen."
+  },
+  {
+    "id": "X-031",
+    "reviewed": true,
+    "observation": "Messparameterdialog vor metallischem Zweipeakspektrum.",
+    "read_values": "50kV;Primärfilter--(keinFilter)ausgewählt;Kollimator2,00mm;I_Anode128;Messzeit60s;RatioMethode/Driftkompensation an.",
+    "new_vs_v7": "Filterwahl und Anodenstrom wurden verändert; nicht pauschal50kV/146/Al1000füralleLäufe.",
+    "certainty": "hoch für Dialog; unmittelbareLaufzuordnung offen",
+    "report_action": "Als zusätzlichen dokumentierten Einstellzustand mit unklarerEinzelzuordnung nennen."
+  },
+  {
+    "id": "X-032",
+    "reviewed": true,
+    "observation": "Zweite schärfere Ansicht desselben Parameterdialogs, Bestätigungstaste markiert.",
+    "read_values": "50kV;keinPrimärfilter;2,00mm;I_Anode128;Soll60s;ROI1–1023.",
+    "new_vs_v7": "X-031 unabhängig lesbar bestätigt.",
+    "certainty": "hoch",
+    "report_action": "Nicht als separaten Messlauf zählen."
+  },
+  {
+    "id": "X-033",
+    "reviewed": true,
+    "observation": "Verwackelte Aufnahme des Arbeitsplatzes mit Telefon; keine lesbaren Messergebnisse.",
+    "read_values": "Keine.",
+    "new_vs_v7": "Keine verwertbare zusätzliche Information.",
+    "certainty": "hoch",
+    "report_action": "Aus Hauptbericht ausschließen; Einzelprüfung dokumentiert."
+  },
+  {
+    "id": "X-034",
+    "reviewed": true,
+    "observation": "Foto der in Bearbeitung befindlichen PowerPoint-Folie8 mit S3-Auswertung; unten Notiz 'Alufilter', Folientitel der Datei nennt Ni-Filter.",
+    "read_values": "P4_53;Cu23743,4;Zn14783,6;Al961038,1;Sn−7,8;Pb264,0;Fe178,5ppm (mitnativerFolieabgleichen).",
+    "new_vs_v7": "Widerspruch Filterbezeichnung zwischen Folientitel und Notiz sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Filter für diese Auswertung nicht als eindeutig bestätigt darstellen."
+  },
+  {
+    "id": "X-035",
+    "reviewed": true,
+    "observation": "Rollkontakt seitlich versetzt auf XRF-Öffnung; lokale Außen-/Randfläche kann statt ganzerRingmitte erfasst werden.",
+    "read_values": "Keine quantitativen Abmessungen.",
+    "new_vs_v7": "Lokaler, geometrieabhängiger Messort direkt sichtbar.",
+    "certainty": "hoch",
+    "report_action": "Ag/Cu-Ergebnis auf erfasstenBereich begrenzen."
+  },
+  {
+    "id": "X-036",
+    "reviewed": true,
+    "observation": "Exportierter Ti-Scan mit vollständigem Spektrum und Parameterausdruck.",
+    "read_values": "22.10.2026 13:57:01(Gerätezeit);50kV;Al1000;Kollimator4=2,00mm;Anodenstrom146µA;Messdistanz−0,00mm;60s;526,6cps;Ti-/V-Marker.",
+    "new_vs_v7": "Anodenstrom-EinheitµA und Totalzählrate direkt belegt; Zeit weicht vonFotometadaten ab.",
+    "certainty": "hoch",
+    "report_action": "Qualitatives Spektrum mit vollständigenParametern; keineV-Legierung ausMarkerallein identifizieren."
+  },
+  {
+    "id": "X-037",
+    "reviewed": true,
+    "observation": "Alle11PowerPoint-Folien einzeln visuell geprüft; Original-Screenshotbilder aus Präsentation verlustfrei extrahiert; alleFoliennotizen tragen denselben Eintrag Alufilter, trotz abweichenderTitel.",
+    "read_values": "Vollständige Elementtabellen/Zeiten/Zählraten in xrf_data.json; F1/F2TAZ006,F3–6S2,F7–8S3,F9–10Pulver,F11Rollkontakt.",
+    "new_vs_v7": "Alle Elementwerte stattAuswahl; mehrfach dasselbeSpektrum mit geändertemElementmodell;Beschriftungswidersprüche undnegativeWerte erfasst.",
+    "certainty": "hoch für abgeleseneWerte; Filterlabel außerhalb F1 nur Beschriftung",
+    "report_action": "AlleAuswertungen erhalten, keine11unabhängigenMessungen behaupten; keine Mittelwerte über verschiedeneModelle bilden.",
+    "pages_reviewed": 11
+  }
+]

@@ -1,0 +1,26 @@
+{
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.latex.recipe.default": "first",
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "pdfLaTeX (MiKTeX, latexmk)",
+            "tools": ["miktex-latexmk"]
+        }
+    ],
+    "latex-workshop.latex.tools": [
+        {
+            "name": "miktex-latexmk",
+            "command": "C:/Users/lutz/AppData/Local/Programs/MiKTeX/miktex/bin/x64/latexmk.exe",
+            "args": [
+                "-pdf",
+                "-pdflatex=C:/Users/lutz/AppData/Local/Programs/MiKTeX/miktex/bin/x64/pdflatex.exe -enable-installer %O %S",
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-halt-on-error",
+                "-file-line-error",
+                "-outdir=%OUTDIR%",
+                "%DOC%"
+            ]
+        }
+    ]
+}

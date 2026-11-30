@@ -1,0 +1,49 @@
+[
+  {
+    "id": "W-Z1",
+    "title": "INEOS Styrolution: Styrolution PS 158N, Materialdatenblatt, bereitgestellt durch ALBIS",
+    "url": "https://www.albis.com/en/products/download/doc/de/SI/styrolution/StyrolutionPS158N.pdf",
+    "retrieved": "2026-11-27",
+    "ref": "turn297457978view0",
+    "type": "Technisches Produktdatenblatt, Herstellerdaten über den Distributor",
+    "facts": "Bruchspannung 55 MPa; Bruchdehnung 3 %; ISO 527; konkreter PS-Typ, keine allgemeine Grenze für PS.",
+    "location": "Seite 1/4"
+  },
+  {
+    "id": "W-Z2",
+    "title": "POLYVANTIS: PLEXIGLAS Rohr und Stab, Technische Informationen, Kenn-Nr. 211-12, 07/24",
+    "url": "https://roehmschweiz.ch/fileadmin/Roehm/PDF_Plexiglas/211-12-PLEXIGLAS-Rohre-und-Staebe.pdf",
+    "retrieved": "2026-11-27",
+    "ref": "turn861317269view1",
+    "type": "Primärdokument des Herstellers, öffentlich gespiegelte PDF",
+    "facts": "PMMA GS: Zugfestigkeit 80 MPa; PMMA XT: Zugfestigkeit 72 MPa bei 23 °C; ISO 527-2/1B/5.",
+    "location": "Seite 6/10"
+  },
+  {
+    "id": "W-Z3",
+    "title": "Ensinger: TECAMID 6 natural, technische Eigenschaften",
+    "url": "https://www.ensingerplastics.com/de-at/halbzeuge/pa6-tecamid-6-natural",
+    "retrieved": "2026-11-27",
+    "ref": "turn753554359search1",
+    "type": "Herstellerseite",
+    "facts": "PA6, elfenbeinfarben; Zugfestigkeit 79 MPa; Streckspannung 78 MPa; Bruchdehnung 130 % bei 50 mm/min; DIN EN ISO 527-2."
+  },
+  {
+    "id": "W-Z4",
+    "title": "Ensinger: TECANAT natural, technische Eigenschaften",
+    "url": "https://www.ensingerplastics.com/de-at/halbzeuge/polycarbonat-tecanat-natural",
+    "retrieved": "2026-11-27",
+    "ref": "turn861317269view2",
+    "type": "Herstellerseite",
+    "facts": "PC, transparent; Zugfestigkeit 69 MPa; Streckspannung 69 MPa; Bruchdehnung 90 % bei 50 mm/min; DIN EN ISO 527-2."
+  },
+  {
+    "id": "W-Z5",
+    "title": "Röchling: Polystone G natur, technische Daten",
+    "url": "https://www.roechling.com/de/industrial/werkstoffe/thermoplastics/industrial-plastics/pe/pe-hd-pe-300/polystone-g-natural-591262",
+    "retrieved": "2026-11-27",
+    "ref": "turn297457978view1",
+    "type": "Herstellerseite",
+    "facts": "PE-HD; Streckspannung 25 MPa; Reißdehnung >50 %; DIN EN ISO 527; Dichte 0,95 g/cm³."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "report_pages": 32,
+  "report_sha256": "946cce78cf436bfbaa0aa7078853b77de795bb44088fd01b5b522b4b7f1750e9",
+  "all_pages_rendered": 32,
+  "out_of_page_text_spans": [],
+  "latex_warnings": [],
+  "missing_latex_dependencies": [],
+  "archive_entries": 250,
+  "images_individually_reviewed": 227,
+  "original_test_pdfs": 10,
+  "xrf_slides": 11,
+  "oes_element_values": 160,
+  "audit_pages": 45,
+  "independent_review": "Zug, Haerte/Praeparation, Mikroskopie, OES/XRF und Zeugnisvergleich geprüft; identifizierte Bildquelle und Umbrüche korrigiert.",
+  "portable_scripts": "Zug und Mikroskopie separat ausgeführt; Grafiken identisch. Tabellenskript separat ausgeführt; alle sechs TeX-Tabellen identisch."
+}

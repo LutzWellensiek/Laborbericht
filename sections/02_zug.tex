@@ -1,0 +1,129 @@
+\chapter{Zugversuch}
+\label{sec:zug}
+
+\section{Ziel, Messprinzip und Gerät}
+An drei unbekannten Kunststoffproben wurde untersucht, wie sich die Zugkraft bis zum Bruch entwickelt. Ergänzend wurden zwei Vergleichsstücke von Hand gebogen und eine Bruchfläche qualitativ unter einem Mikroskop betrachtet. Im Mittelpunkt stehen der Vergleich von sprödem und stark verformbarem Verhalten sowie begründete Vermutungen zur Kunststoffart.
+
+Die Zugprüfung erfolgte an einer Zwick/Roell Z250 mit Flachspannbacken und der Software testXpert III, Prüfprogramm \texttt{FMAX Zug.zp2}. Die Typbezeichnung des Rahmens ist auf dem Gerätefoto lesbar; der tatsächlich eingesetzte Kraftaufnehmerbereich ist daraus nicht bestimmbar. Die Software bezeichnet den Prüfplatz als \glqq ohne Wegaufnehmer\grqq{}, das Normfeld der exportierten Prüfprotokolle ist leer. Die folgenden Ergebnisse werden deshalb als dokumentierte Laborversuche ausgewertet. \src{Z-004, Z-014, Z-049, Z-060--Z-062}
+
+Die maximale technische Spannung wird aus Höchstkraft und Anfangsquerschnitt berechnet:
+\[
+ \sigma_{\max}=\frac{F_{\max}}{A_0},\qquad A_0=b_0a_0.
+\]
+Für eine lokale technische Dehnung wäre zusätzlich eine definierte und gemessene Anfangsmesslänge $L_0$ erforderlich: $\varepsilon=(L-L_0)/L_0$. Der von der Maschine erfasste Weg kann auch Einspann- und Maschinennachgiebigkeit enthalten. Die exportierten Wegwerte werden daher direkt als $\Delta L$ in Millimetern angegeben. Die Prozentachse der Softwaregrafik wird als solche kenntlich gemacht; aus ihr wird kein normgerecht bestimmter E-Modul oder lokaler Bruchdehnungswert abgeleitet. \src{P-004, Z-014, Z-060--Z-062}
+
+\section{Proben und Versuchsbedingungen}
+P1 und P3 waren durchsichtig, P2 war milchig. Das Foto vor der Prüfung zeigt alle drei ungebrochenen taillierten Proben. Aus der Versuchsdokumentation und den späteren Kennzeichnungen ergibt sich die Zuordnung links P2, Mitte P1 und rechts P3. P1 weist einen dunklen, als angeschmort dokumentierten Bereich auf. Auf P3 verblieb bei der Zugprüfung eine Schutzfolie. Die blaue Folie am zusätzlich geprüften Handstück ist für sich allein kein eindeutiges Kennzeichen der Zugprobe P1. \src{Z-003, Z-011, Z-023--Z-025, Z-054, Z-055}
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[height=7.6cm,width=.40\linewidth,keepaspectratio]{figures/zug_proben_vorher.jpg}\hfill
+ \includegraphics[height=7.6cm,width=.55\linewidth,keepaspectratio]{figures/zug_proben_nachher.jpg}
+ \caption[Zugproben vor und nach der Prüfung]{Links: alle drei Proben vor dem Zugversuch, von links P2, P1 und P3 nach der dokumentierten Zuordnung. Rechts: beschriftete Bruchstücke nach den Versuchen, von oben P2, P1 und P3. Originalfotos zugeschnitten. \src{Z-003, Z-041}}
+ \label{fig:zug-vorher-nachher}
+\end{figure}
+
+An P1 wurde eine Breite von $b_0=16{,}13\,\mathrm{mm}$ abgelesen. Eine weitere Aufnahme zeigt den Messschieber mit $2{,}52\,\mathrm{mm}$ neben der mit P1 beschrifteten Probe; die eigentliche Kontaktstelle der Dickenmessung ist dabei nicht festgehalten. Als ausdrücklich ergänzte Auswerteannahme werden für alle drei Proben näherungsweise $b_0=16{,}13\,\mathrm{mm}$ und $a_0=2{,}52\,\mathrm{mm}$ verwendet. Daraus folgt $A_0=40{,}6476\,\mathrm{mm^2}\approx40{,}65\,\mathrm{mm^2}$. P2 und P3 wurden nicht einzeln vermessen. Die Softwareeingabe betrug abweichend gerundet $16{,}1\,\mathrm{mm}\times2{,}5\,\mathrm{mm}$; ihr Querschnitt von $40{,}25\,\mathrm{mm^2}$ würde um rund $1\,\%$ höhere Spannungen ergeben. \src{Z-005, Z-024, Z-027, Z-049, Z-053, Z-057}
+
+Die Vorkraft betrug $1\,\mathrm{N}$, die Geschwindigkeit zum Anfahren der Vorkraft $20\,\mathrm{mm/min}$. Die eigentliche Prüfgeschwindigkeit war bei P1 und P3 $2\,\mathrm{mm/min}$ und bei P2 $100\,\mathrm{mm/min}$. Die Umstellung auf die 50-fache Geschwindigkeit ist in den Originalprotokollen belegt. Als Raumklima werden als ergänzende Annahme etwa $20\,^{\circ}\mathrm C$ und $50\,\%$ relative Luftfeuchte angesetzt; gemessene Klimawerte oder eine Konditionierungsdauer liegen nicht vor. Die ursprünglichen Textnotizen nennen lediglich Raumtemperatur und Raumfeuchte. \src{Z-010, Z-011, Z-014, Z-015, Z-060--Z-062}
+
+Das Einspannfoto von P1 zeigt, dass der verbreiterte untere Bereich nur teilweise in der Spannbacke liegt. Bei P3 ist die verbliebene Folie auch nach dem Bruch sichtbar. Diese konkreten Beobachtungen werden bei der Bewertung berücksichtigt; ein numerischer Korrekturfaktor für Einspannung oder Folie lässt sich aus den Bildern nicht bestimmen. \src{Z-046, Z-054, Z-056}
+
+\section{Messwerte und Zuordnung der Prüfprotokolle}
+Die Zahlenwerte in Tabelle~\ref{tab:zug-messwerte} stammen aus den drei Originalexporten und stimmen mit den zugehörigen Softwareaufnahmen überein. Die Probenbezeichnung im Programm wurde nicht durchgehend aktualisiert: Der P2-Export enthält noch die frühere P1-Zeile, der P3-Export die frühere P2-Zeile. Im letzten Export stehen die $2130\,\mathrm N$ unter der softwareseitigen Nummer 1; der ausdrücklich korrigierte Dateiname und die ergänzende Versuchsdokumentation ordnen diesen Lauf P3 zu. Die in den Exporten berechneten Statistiken mit $n=2$ mischen damit verschiedene Proben. Sie sind keine Wiederholungsstatistik eines Materials und werden nicht als solche verwendet. \src{Z-049, Z-053, Z-057, Z-060--Z-062}
+
+\begin{table}[htbp]
+ \centering\small
+ \caption[Einzelergebnisse der Zugversuche]{Einzelergebnisse und maximale Spannung unter der gemeinsamen Querschnittsannahme $A_0\approx40{,}65\,\mathrm{mm^2}$. $\Delta L$ ist die Wegangabe aus der Ergebnistabelle.}
+ \label{tab:zug-messwerte}
+ \begin{tabular}{lrrrrrr}
+ \toprule
+ Probe & $v$ & $F_{\max}$ & $\Delta L(F_{\max})$ & $F_{\mathrm B}$ & $\Delta L_{\mathrm B}$ & $\sigma_{\max,\mathrm{approx}}$\\
+ & mm/min & N & mm & N & mm & MPa\\
+ \midrule
+ P1 & 2 & 321 & 0,4 & 321 & 0,4 & 7,9\\
+ P2 & 100 & 2010 & 27,1 & 854 & 68,5 & 49,5\\
+ P3 & 2 & 2130 & 3,2 & 2130 & 3,2 & 52,4\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\begin{samepage}
+\section{Kurvenverläufe und Bruchbilder}
+Die drei Diagramme wurden aus den tatsächlich vorhandenen Vektorpfaden der Original-PDFs gewonnen, pro Probe getrennt und neu skaliert. Es handelt sich um die exportierten Kurvenverläufe, nicht um eine Rekonstruktion aus einzelnen Endpunkten und auch nicht um originale Messreihen der Prüfmaschine. Die Achse \glqq Dehnung in \%\grqq{} wird aus dem Export übernommen. Die bei starker Vergrößerung sichtbaren Stufen von P1 und P3 sind durch die begrenzte Auflösung des PDF-Kurvenpfads geprägt; daraus folgt kein Nachweis eines ruckartigen Material- oder Maschinenverhaltens. Für die Zahlenwerte hat die Ergebnistabelle Vorrang. \src{Z-060--Z-062}
+\par
+\end{samepage}
+
+\begin{figure}[!htbp]
+ \centering\includegraphics[width=.88\linewidth]{figures/zug_P1_kurve.pdf}
+ \caption[Kurvenverlauf von P1]{P1: separater, neu skalierter Kurvenpfad aus dem Originalprotokoll. Die Grafik endet bei der als Bruchkraft ausgewiesenen Höchstkraft von $321\,\mathrm N$. \src{Z-061}}
+ \label{fig:zug-p1}
+\end{figure}
+\begin{figure}[!htbp]
+ \centering\includegraphics[width=.88\linewidth]{figures/zug_P2_kurve.pdf}
+ \caption[Kurvenverlauf von P2]{P2: vollständiger exportierter Verlauf mit breitem Maximum, anschließendem Kraftabfall, flacher Zwischenphase und abschließendem steilem Abfall. \src{Z-060}}
+ \label{fig:zug-p2}
+\end{figure}
+\begin{figure}[!htbp]
+ \centering\includegraphics[width=.88\linewidth]{figures/zug_P3_kurve.pdf}
+ \caption[Kurvenverlauf von P3]{P3: aus der Mischgrafik getrennte Kurve des $2130\,\mathrm N$-Laufs. Individuelle Achsenskalierung wie bei P1 und P2; Steigungen der abgebildeten Diagramme sind deshalb nicht unmittelbar optisch vergleichbar. \src{Z-062}}
+ \label{fig:zug-p3}
+\end{figure}
+
+\FloatBarrier
+
+P1 brach nach der dokumentierten Versuchsbeobachtung abrupt. Das passt zur kurzen protokollierten Wegzunahme von $0{,}4\,\mathrm{mm}$ und zum Kurvenende ohne ausgeprägte nachfolgende Verformungsphase. Die Videostichproben zeigen eine Trennlinie in der schmalen Probenzone; die Nachheraufnahme zeigt zwei Hauptstücke. Die unter dem Mikroskop fotografierte Bruchfläche weist gebogene Rillen und ein streifiges Relief auf. Ein Maßstab oder eine kalibrierte Vergrößerung fehlt, weshalb diese Aufnahme ausschließlich eine qualitative Beschreibung der Oberfläche erlaubt. \src{Z-032, Z-041, Z-047, Z-061}
+
+P2 erreichte $2010\,\mathrm N$ bei $27{,}1\,\mathrm{mm}$ Weg. Anschließend nahm der Weg bis zum ausgewiesenen Bruchpunkt um weitere $41{,}4\,\mathrm{mm}$ zu. Die Kraft am Bruchpunkt liegt $1156\,\mathrm N$ beziehungsweise $57{,}5\,\%$ unter der Höchstkraft. Der vollständige Verlauf zeigt zusätzlich einen kleinen Wiederanstieg vor dem letzten steilen Abfall. Die zwei milchigen Bruchstücke besitzen eine lokale Verjüngung. Diese Kombination stützt die Einordnung als stark verformbares, duktiles Verhalten; die umgangssprachliche Beobachtung \glqq kautschukartig\grqq{} belegt dagegen keine vollständige elastische Rückstellung und keine Zugehörigkeit zu den Elastomeren. \src{Z-038, Z-050, Z-053, Z-060}
+
+P3 erreichte $2130\,\mathrm N$ bei $3{,}2\,\mathrm{mm}$ Weg und zerbrach in mehrere kantige Teile. Das Bild in der Maschine zeigt mehrere Risse und Fragmente unterhalb der oberen Spannbacke; am ausgelegten Probenende sind weitere Bruchstellen erkennbar. Die Folie hielt einzelne Stücke zusammen. Der kleine Weg und das fragmentierte Bruchbild sprechen für sprödes Versagen in diesem Versuch. Die Stärke des Folieneinflusses auf Kraft oder Weg wurde nicht separat ermittelt. \src{Z-054--Z-056, Z-062}
+
+\begin{figure}[!htbp]
+\centering
+\begin{minipage}[t]{.47\linewidth}\centering
+\includegraphics[height=5.4cm,width=\linewidth,keepaspectratio]{figures/zug_mikro_p1.jpg}\\
+\small P1: qualitative Bruchflächenaufnahme
+\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\centering
+\includegraphics[height=5.4cm,width=\linewidth,keepaspectratio]{figures/zug_p3_in_maschine.jpg}\\
+\small P3: Fragmente und verbliebene Folie
+\end{minipage}
+\caption[Ergänzende Bruchbilder von P1 und P3]{Ergänzende Bruchbilder. Die P1-Aufnahme besitzt keinen kalibrierten Maßstab. Das P3-Bild zeigt die fragmentierte Probe in der Maschine. Originalausschnitte ohne Änderung der Bildproportionen. \src{Z-047, Z-056}}
+\end{figure}
+\FloatBarrier
+
+\section{Handbiegeversuch und Materialhypothesen}
+Die beiden zusätzlichen Handstücke sind von den drei taillierten Zugproben zu unterscheiden. Die Notiz \glqq 1 weiß bricht nicht, 2 blau bricht\grqq{} verwendet eine eigene Nummerierung: Das weiße Stück entspricht nach der ergänzten Zuordnung P2, das blau folierte Vergleichsstück P1. Im Video lässt sich das milchige Stück zu einer engen U-Form biegen, ohne dass es sich sichtbar trennt. Das blau folierte Stück wurde dagegen mehrfach zerbrochen. Für P3 ist kein eigener Handbiegeversuch dokumentiert. \src{Z-006, Z-007, Z-019, Z-048, Z-052}
+
+Die fotografierte Laboranleitung von M. Ackers nennt beim Handbruch für Polystyrol (PS) und Polymethylmethacrylat (PMMA) einen Bruch, für Polyethylen (PE), Polyamid (PA) und Polycarbonat (PC) dagegen \glqq bricht nicht\grqq{}; Polyvinylchlorid (PVC) wird mit Weißbruch beschrieben. Die ebenfalls abgebildeten Angaben zu Flammenfarbe, Rußbildung, Tropfen und Bläschen sind Vergleichsmerkmale des Handbuchs. Sie wurden an P1--P3 nicht als eigene vollständige Brennprüfung protokolliert. Der dunkle Bereich von P1 ersetzt diese Beobachtungen nicht. \src{Z-008, Z-009}
+
+Ergänzend wurden typbezogene technische Produktdaten recherchiert. Sie dienen der Plausibilitätsprüfung und gehören nicht zu den tatsächlich gemessenen Proben. Unterschiedliche Prüfgeschwindigkeiten, Herstellung und Konditionierung schränken einen unmittelbaren Zahlenvergleich ein.
+
+\begin{table}[htbp]
+ \centering\footnotesize
+ \caption[Vergleichsdaten ausgewählter Kunststofftypen]{Externe Vergleichsdaten konkreter Kunststofftypen; keine allgemeingültigen Grenzwerte der gesamten Kunststoffart.}
+ \label{tab:zug-literatur}
+ \begin{tabular}{L{.14\linewidth}L{.28\linewidth}L{.24\linewidth}L{.22\linewidth}}
+ \toprule
+ Kunststoff & Beispieltyp / Anbieter & Angegebener Zugkennwert & Weitere Angaben\\
+ \midrule
+ PS & Styrolution PS 158N / INEOS, Datenblatt über ALBIS & Bruchspannung $55\,\mathrm{MPa}$, ISO 527 & Bruchdehnung $3\,\%$. \src{W-Z1}\\
+ PMMA & PLEXIGLAS GS / XT, POLYVANTIS & Zugfestigkeit $80/72\,\mathrm{MPa}$ bei $23\,^{\circ}\mathrm C$ & ISO 527-2/1B/5. \src{W-Z2}\\
+ PA6 & TECAMID 6 natural / Ensinger & Zugfestigkeit $79\,\mathrm{MPa}$ bei $50\,\mathrm{mm/min}$ & Elfenbeinfarben; Bruchdehnung $130\,\%$. \src{W-Z3}\\
+ PC & TECANAT natural / Ensinger & Zugfestigkeit $69\,\mathrm{MPa}$ bei $50\,\mathrm{mm/min}$ & Transparent; Bruchdehnung $90\,\%$. \src{W-Z4}\\
+ PE-HD & Polystone G natur / Röchling & Streckspannung $25\,\mathrm{MPa}$, ISO 527 & Reißdehnung $>50\,\%$. \src{W-Z5}\\
+ \bottomrule
+ \end{tabular}
+\end{table}
+
+\FloatBarrier
+Für P1 grenzen Transparenz und sprödes Handbruchverhalten die Arbeitshypothesen vor allem auf PS und PMMA ein. Der angenäherte Spannungswert von $7{,}9\,\mathrm{MPa}$ liegt deutlich unter beiden aufgeführten Vergleichstypen und liefert daher keine tragfähige Unterscheidung. Die Vorschädigung ist dokumentiert; ihr Anteil am niedrigen Ergebnis wurde nicht gemessen.
+
+Für P2 ist PA, beispielsweise PA6, eine plausible Arbeitshypothese: Die milchige Erscheinung und hohe Biegbarkeit passen zu diesem Kandidaten aus der Handtabelle. Der Vergleichstyp erreicht allerdings mit $79\,\mathrm{MPa}$ eine deutlich höhere Zugfestigkeit als die angenäherten $49{,}5\,\mathrm{MPa}$ des Versuchs. PE und PC bleiben Alternativen. PE passt zur Biegbarkeit, der angeführte PE-HD-Typ liegt aber bei einer deutlich niedrigeren Streckspannung; PC passt zur Zähigkeit, während der Vergleichstyp transparent beschrieben wird. Keine dieser Abweichungen beweist allein einen Ausschluss.
+
+Für P3 ist PS eine naheliegende erste Vermutung aus sprödem Verhalten und der Größenordnung von $52{,}4\,\mathrm{MPa}$ gegenüber $55\,\mathrm{MPa}$ Bruchspannung des Beispieltyps. PMMA bleibt aufgrund des transparenten, spröden Erscheinungsbilds eine Alternative; die aufgeführten PMMA-Typen besitzen höhere Zugfestigkeiten. Die Übereinstimmung eines einzelnen Kennwerts ist kein Werkstoffnachweis. Ebenso erzwingen die Versuche nicht, dass P1 und P3 aus verschiedenen Kunststoffen bestehen. \src{Z-003, Z-008, Z-050, Z-055, W-Z1--W-Z5}
+
+\section{Bewertung}
+Der wesentliche Befund ist der deutliche Unterschied im Verformungsvermögen: P2 trägt über einen großen Weg weiterhin Last, während P1 und P3 nach wesentlich kleinerer Wegzunahme versagen. Die Höchstkräfte von P2 und P3 unterscheiden sich nur um rund $6\,\%$, trotz stark unterschiedlicher Verläufe. Da P2 mit der 50-fachen Prüfgeschwindigkeit belastet wurde, ist dies kein Vergleich unter identischen Bedingungen. \src{Z-060--Z-062}
+
+Für die Spannungswerte ist die gemeinsame Querschnittsannahme die wesentliche geometrische Näherung. Hinzu kommen die dokumentierte Vorschädigung von P1, die Folie auf P3 und fehlende Wiederholungen je Material. Eine numerische Unsicherheit aus Wiederholmessungen oder Kalibrierdaten kann deshalb nicht angegeben werden. Die Kraft- und Wegwerte, die Bruchbilder und der Handvergleich reichen jedoch aus, um den Unterschied zwischen dem duktilen P2-Verhalten und dem spröden Verhalten von P1/P3 nachvollziehbar zu zeigen. Zur Prüfung der Materialhypothesen wären insbesondere eine Messung der Dichte beziehungsweise das im Handbuch vorgesehene Schwimmverhalten sowie eine materialbezogene Analyse an eindeutig gekennzeichneten Stücken geeignet. \src{P-009}

@@ -1,0 +1,86 @@
+[
+  {
+    "page": 1,
+    "station": "allgemein",
+    "read_text": "Kein lesbarer handschriftlicher Inhalt im winzigen Kommentarobjekt oder auf der gerenderten Titelseite.",
+    "action": "Keinen Text erfinden; Deckblattangaben gesondert aus Bericht übernehmen.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 7,
+    "station": "Zugversuch",
+    "read_text": "Absatz ab „Bei den beiden durchsichtigen Proben ist besonders der Bruchort ...“ durchgestrichen. „Es gibt ein Bild, wo alle drei heile drauf sind ... das kann ich dann zuordnen“.",
+    "action": "Übersicht der unbeschädigten Proben ergänzen; allgemeine unbelegte Bruchortursache streichen, direkte Bildbefunde bleiben zulässig.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 9,
+    "station": "Zugversuch",
+    "read_text": "Querschnittsskizze etwa 16,13 x 2,52 mm; gleiche Dimensionen näherungsweise für alle Proben annehmen, Vergleich ermöglichen und ausdrücklich als Approximation kennzeichnen.",
+    "action": "Gemeinsame angenommene Querschnittsfläche verwenden; gemessene und angenommene Maße trennen.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 10,
+    "station": "Zugversuch",
+    "read_text": "„ca. 20 °C und 50 % Luftfeuchtigkeit annehmen“.",
+    "action": "Versuchsbedingungen als Annahme und nicht als gemessene Werte angeben.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 11,
+    "station": "Zugversuch",
+    "read_text": "„passt“ bei der P3-Tabellenzeile; separate passend skalierte Diagramme für alle drei Versuche; Messwerte extrahieren und bessere Diagramme erstellen. Zuordnung und Bruchort anhand der Bilder prüfen.",
+    "action": "Drei Diagramme erstellen, Primärdaten prüfen und Unsicherheit einer Digitalisierung benennen.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 12,
+    "station": "Zugversuch",
+    "read_text": "Material anhand der Zugkräfte im Internet recherchieren und Quellen dokumentieren.",
+    "action": "Materialhypothesen mit Primärquellen und den geometrischen Annahmen begründen; keine eindeutige Identifikation vortäuschen.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 15,
+    "station": "Präparation",
+    "read_text": "„Zuschneiden“ und Umrahmung der beiden fertigen Einbettkörper.",
+    "action": "Foto auf die beiden Einbettkörper zuschneiden.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 16,
+    "station": "Lichtmikroskopie",
+    "read_text": "„Paar mehr Korngröße bestimmen“; zusätzliche Kreuze in hellen S2-Zonen.",
+    "action": "Weitere sichtbare Zonen graphisch vermessen und Grenzen der Gleichsetzung mit Körnern erklären.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 18,
+    "station": "Lichtmikroskopie",
+    "read_text": "„kein Ätzen“; Frage, ob eine Korngrößenbestimmung überhaupt sinnvoll ist; beispielhaft an ein oder zwei Körnern ausprobieren.",
+    "action": "Nicht geätzt als bestätigte Durchführung übernehmen; beispielhafte Strukturgrößen mit Maßstab angeben, keine Normkorngröße behaupten.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 19,
+    "station": "Härteprüfung",
+    "read_text": "Tabellenzuordnung korrigiert: erste Probenzeile vorher „S2 laut Dateiname“ wird P4_S3; folgende offene Zeile wird P4_S5; letzte offene Zeile wird P4_S2.",
+    "action": "Zuordnung Punkt 6 = S3, Punkt 7 = S5, Punkt 9 = S2 anhand der Vollseite und Primärberichte übernehmen.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 21,
+    "station": "OES",
+    "read_text": "Nur „Laut Stationsnotiz wurde“ durchgestrichen.",
+    "action": "Direkte neutrale Beschreibung statt Quellenfloskel; Reinigung der Wolframelektrode erhalten.",
+    "visually_reviewed": true
+  },
+  {
+    "page": 24,
+    "station": "XRF/allgemein",
+    "read_text": "„Nicht die Gruppe, neutral schreiben“; P4_52 bezeichnet P4_S2 und P4_53 bezeichnet P4_S3; bitte korrigieren.",
+    "action": "Neutralen Berichtsstil verwenden; Kennungen vereinheitlichen und bestätigte Zuordnung als solche ausweisen.",
+    "visually_reviewed": true
+  }
+]
