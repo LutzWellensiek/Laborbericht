@@ -1,0 +1,5 @@
+# Preserve PDFs and images byte-for-byte on Windows and other platforms.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
