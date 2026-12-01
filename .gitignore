@@ -17,3 +17,6 @@ __pycache__/
 *.py[cod]
 .DS_Store
 Thumbs.db
+
+# Local compiler paths and VS Code settings for this computer.
+/.vscode/settings.json
